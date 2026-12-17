@@ -1,0 +1,29 @@
+# PhotoBG Job Updates — free GitHub schedule, once a day at 10:00 pm IST (16:30 UTC). Not Railway.
+# Secret: JOBS_SIGNING_KEY (Ed25519 private key PEM). Optional variable: JOBS_ADMIN_URL (Firebase job_admin.json).
+name: daily-job-list
+on:
+  schedule:
+    - cron: '30 16 * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: {group: daily-job-list, cancel-in-progress: false}
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: node scripts/job-updates/scan.mjs . overrides.json
+        env:
+          JOBS_SIGNING_KEY: ${{ secrets.JOBS_SIGNING_KEY }}
+          JOBS_ADMIN_URL: ${{ vars.JOBS_ADMIN_URL }}
+      - run: |
+          git config user.name "photobg-jobs-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jobs.json review.json
+          if git diff --cached --quiet; then echo "No change"; else git commit -m "Daily job list $(date -u +%F)" && git push; fi
+      - name: Refresh the free CDN copy
+        run: curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/jobs.json" "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/review.json" || true
