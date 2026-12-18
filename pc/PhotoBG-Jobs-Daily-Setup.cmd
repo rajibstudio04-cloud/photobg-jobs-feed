@@ -34,6 +34,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "$a=New-ScheduledTask
 
 echo  [4/4] First check now (about 2 minutes)...
 call "%HOME_DIR%\run.cmd" nopause
+findstr /b /c:"live " "%HOME_DIR%\last-run.txt" >nul || (echo. & type "%HOME_DIR%\last-run.txt" & echo. & echo  BLOCKED: the first check did not finish. Send this screen to Claude. & goto :END)
 echo.
 type "%HOME_DIR%\last-run.txt" 2>nul
 echo.

@@ -8,9 +8,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import {fileURLToPath} from 'node:url';
 import {isOfficialUrl, trustScore, signJobs, istToday} from '../../lib/job-updates.mjs';
 
-const here = path.dirname(new URL(import.meta.url).pathname);
+const here = path.dirname(fileURLToPath(import.meta.url));
 const sources = JSON.parse(fs.readFileSync(path.join(here, 'sources.json'), 'utf8'));
 const MONTHS = {jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12};
 const KEYWORDS = /recruit|vacanc|notification|advertisement|advt|posts? of|apply online|engagement of/i;
@@ -112,7 +113,7 @@ export async function scan({fetchPage = get, overrides = {}, autoLive = true, no
   return {live: [...live, ...extra], review: found, errors, pages};
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const outDir = process.argv[2] || 'out';
   let overrides = process.argv[3] && fs.existsSync(process.argv[3]) ? JSON.parse(fs.readFileSync(process.argv[3], 'utf8')) : {};
   // Admin panel choices (Approve / Hide / Auto-live OFF) are kept in Firebase 'job_admin' (public read, admin write).
