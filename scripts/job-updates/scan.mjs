@@ -16,7 +16,7 @@ const sources = JSON.parse(fs.readFileSync(path.join(here, 'sources.json'), 'utf
 const MONTHS = {jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12};
 const KEYWORDS = /recruit|vacanc|notification|advertisement|advt|posts? of|apply online|engagement of/i;
 const ADMIT = /admit card|call letter|hall ticket|e-?admit/i;
-const RESULT = /\bresults?\b|merit list|select(?:ed|ion) list|score ?card|scores of|marks of/i;
+const RESULT = /\bresults?\b|merit list|select(?:ed|ion)? list|score ?card|scores of|marks of|marks list/i;
 /** job / admit / result from the notice's own words. */
 export const kindOf = (t) => ADMIT.test(t) ? 'admit' : RESULT.test(t) ? 'result' : 'job';
 const PER_SOURCE_NOTICES = 8;   // Admit Card / Result: only the newest few from each page
@@ -50,20 +50,33 @@ export function candidatesFrom(html, pageUrl, today) {
     m[3] = m[3].split(/<a\b/i)[0];
     const text = strip(m[2]).replace(/\s*\((?:new|click here)\)\s*$/i, '').trim();
     const core = text.replace(/\([^)]*\)/g, ' ').replace(/[\d./-]+/g, ' ').replace(/\s+/g, ' ').trim();
-    const generic = GENERIC.test(core) && core.split(' ').length <= 3;   // "APPLY ONLINE (30.11.2026 TO 20.12.2026)"   // "APPLY ONLINE (30.11.2026 TO 20.12.2026)"
+    const generic = GENERIC.test(core) && core.split(' ').length <= 3;   // "APPLY ONLINE (30.11.2026 TO 20.12.2026)"
     let url; try { url = new URL(m[1].replace(/&amp;/g, '&'), pageUrl).toString(); } catch { continue; }
-    if (!isOfficialUrl(url)) continue;
+    if (!/^https?:/i.test(url)) continue;
+    // A link from an official page to an outside portal (e.g. SLPRB's admit card portal): the customer is
+    // sent to the official page itself, never to the outside site.
+    if (!isOfficialUrl(url)) url = pageUrl;
     const before = strip(html.slice(Math.max(0, m.index - 2500), m.index));
     const near = strip(m[2] + ' ' + m[3]);
+    const row = rowContext(before);
 
-    // Admit Card / Result: the link itself names it; it must be from this year or dated in the last 45 days.
-    const kind = kindOf(text);
+    // Admit Card / Result: named by the link or by its own table row; must be recent.
+    const kind = kindOf(text) !== 'job' ? kindOf(text) : core.split(' ').length <= 3 && row.text ? kindOf(row.text) : 'job';
     if (kind !== 'job') {
-      if (text.length < 12 || notices[kind] >= PER_SOURCE_NOTICES) continue;
-      const dated = parseDates(near);
-      if (dated.length ? !dated.some((d) => d >= recent) : !text.includes(year) && !near.slice(0, 160).includes(year)) continue;
-      const title = tidyTitle(text);
-      const key = kind + '|' + title.toLowerCase();
+      if (notices[kind] >= PER_SOURCE_NOTICES) continue;
+      let title = tidyTitle(text.length >= 25 || !row.text ? text : (/^(notification|notice)\b/i.test(row.text) ? '' : 'Notification ') + row.text);
+      // A short link ("Main examination result") gets the name of the recruitment it belongs to.
+      if (title.length < 40) { const head = [...strip(html.slice(Math.max(0, m.index - 9000), m.index)).matchAll(TITLE_IN)].map((h) => h[1].trim()).filter((h) => /^(recruitment|engagement)/i.test(h) && h.split(/\s+/).length >= 4).at(-1); if (head) title = tidyTitle(title + ' — ' + head); }
+      if (title.length < 12) continue;
+      // Dates written inside the link are usually the advertisement's old date; use the row date or the text after the link.
+      const urlDates = urlDatesOf(url);
+      const dated = urlDates.length ? urlDates : text.length < 25 && row.date ? [row.date] : parseDates(strip(m[3]));
+      // "Result of CWT-2025 held on 05-01-2025": every date in the link is more than a year old.
+      const own = parseDates(text);
+      if (own.length && own.every((d) => d < plusDays(today, -365)) && !url.includes(year)) continue;
+      const yearOk = [year, String(+year - 1)].some((y) => text.includes(y) || url.includes(y) || near.slice(0, 160).includes(y));
+      if (dated.length ? !dated.some((d) => d >= recent) : !yearOk) continue;
+      const key = kind + '|' + title.toLowerCase().slice(0, 80);
       if (seen.has(key)) continue;
       seen.add(key); notices[kind]++;
       out.push({title, officialUrl: url, kind});
@@ -91,7 +104,30 @@ export function candidatesFrom(html, pageUrl, today) {
   }
   return out;
 }
-const tidyTitle = (t) => { t = t.replace(/\s+/g, ' ').replace(/\s*\((?:new|click here)\)\s*$/i, '').trim(); return (t === t.toUpperCase() ? t.charAt(0) + t.slice(1).toLowerCase() : t).slice(0, 160); };
+/** The notice's own table row just before a short link: "17/12/2026 new SLPRB/DPE/2026/74 List of selected …". */
+export function rowContext(before) {
+  const tail = before.slice(-700);
+  const ms = [...tail.matchAll(/\b(\d{1,2})[./-](\d{1,2})[./-](20\d{2})\b/g)];
+  if (!ms.length) return {text: '', date: ''};
+  // The row's own update date is followed by its reference number ("16/12/2026 new FA/XI-4/2026/3 …");
+  // a date inside the description ("held on 22-11-2026") is not.
+  const last = [...ms].reverse().find((x) => /^\s*(?:\(?new\)?\s+)?\S*\/\S*/i.test(tail.slice(x.index + x[0].length, x.index + x[0].length + 60))) || ms.at(-1);
+  const date = parseDates(last[0])[0] || '';
+  let text = tail.slice(last.index + last[0].length).replace(/\((?:new)\)|\bnew\b/gi, ' ').replace(/\s+/g, ' ').trim();
+  // Skip the reference number ("SLPRB/Conduct of Written Test/464/Vol-III/180") up to where the description starts.
+  const start = text.slice(0, 90).search(/\b(Notification|Notice|List|Result|Admit|Advertisement|Corrigendum|Final|Select|Recruitment)\b/);
+  if (start > 0) text = text.slice(start); else { const ref = text.match(/^\S*\/\S*\s+/); if (ref) text = text.slice(ref[0].length); }
+  text = text.split(/\s(?:download|click here|apply online)\b/i)[0].replace(/\s+(notice|select list|result)\s*\|?$/i, '').replace(/[|\s]+$/, '').trim();
+  return {text: text.length >= 20 && text.length <= 300 ? text.slice(0, 200) : '', date};
+}
+const tidyTitle = (t) => { t = t.replace(/&#\d+;|&[a-z]+;/gi, ' ').replace(/\((?:new|click here)\)/gi, ' ').replace(/^[^A-Za-z0-9]+/, '').replace(/\s+/g, ' ').replace(/\s*\((?:new|click here)\)\s*$/i, '').trim(); return (t === t.toUpperCase() ? t.charAt(0) + t.slice(1).toLowerCase() : t).slice(0, 160); };
+/** Dates written in a file name: "Notification-15-12-2026.pdf", "/16122026/", "27022026_Junior". */
+export function urlDatesOf(url) {
+  let p; try { p = decodeURIComponent(new URL(url).pathname); } catch { return []; }
+  const out = parseDates(p.replace(/[_]/g, ' '));
+  for (const m of p.matchAll(/(?:^|[^\d])(\d{2})(\d{2})(20\d{2})(?!\d)/g)) out.push(...parseDates(`${m[1]}-${m[2]}-${m[3]}`));
+  return [...new Set(out)];
+}
 const plusDays = (day, n) => new Date(Date.parse(day) + n * 864e5).toISOString().slice(0, 10);
 
 /** Firebase {hide:{id:true}, approve:{id:true}, autoLive:false} -> scanner overrides. */
@@ -140,6 +176,7 @@ export async function scan({fetchPage = get, overrides = {}, autoLive = true, no
     pages.push({url: src.url, html});
     for (const c of candidatesFrom(html, src.url, today)) {
       const id = crypto.createHash('sha256').update(c.officialUrl + '|' + c.title).digest('hex').slice(0, 16);
+      if (found.some((f) => f.id === id)) continue;   // the same notice on two pages of one office
       const addedAt = firstSeen[id] || today;
       // Admit Card / Result have no last date: shown for SHOW_DAYS from the day they were first found.
       const lastDate = c.kind === 'job' ? c.lastDate : plusDays(addedAt, SHOW_DAYS);
@@ -172,7 +209,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // Page snapshots (public notices only) so the parser can be tuned to each official site.
   if (process.env.JOBS_DEBUG === '1') {
     const dir = path.join(outDir, 'debug'); fs.rmSync(dir, {recursive: true, force: true}); fs.mkdirSync(dir, {recursive: true});
-    for (const p of pages) fs.writeFileSync(path.join(dir, new URL(p.url).hostname + '.html'), p.html.slice(0, 400000));
+    pages.forEach((p, i) => fs.writeFileSync(path.join(dir, String(i + 1).padStart(2, '0') + '-' + new URL(p.url).hostname + '.html'), p.html.slice(0, 400000)));
   }
   fs.mkdirSync(outDir, {recursive: true});
   fs.writeFileSync(path.join(outDir, 'jobs.json'), JSON.stringify(signJobs(live, key)));
