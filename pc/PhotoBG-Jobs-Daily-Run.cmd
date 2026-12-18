@@ -24,5 +24,5 @@ git diff --cached --quiet || (
 )
 popd
 :DONE
-endlocal
-if /i not "%~1"=="nopause" exit
+rem Keep this daily file up to date from GitHub (one line, so Windows has already read it).
+endlocal & copy /y "%LOCALAPPDATA%\PhotoBG\JobsFeed\repo\pc\PhotoBG-Jobs-Daily-Run.cmd" "%~f0" >nul 2>nul & if /i not "%~1"=="nopause" (exit) else (goto :eof)
