@@ -1,1 +1,14 @@
-{"at":"2026-12-17T18:16:58.184Z","review":[],"errors":[]}
+{
+ "at": "2026-12-18T01:53:41.714Z",
+ "review": [],
+ "errors": [
+  "https://ssc.gov.in/: fetch failed",
+  "https://www.rrbcdg.gov.in/: fetch failed",
+  "https://joinindianarmy.nic.in/: fetch failed",
+  "https://apsc.nic.in/: fetch failed",
+  "https://slprbassam.in/: fetch failed",
+  "https://ghconline.gov.in/index.php/recruitment/: fetch failed",
+  "https://nhm.assam.gov.in/information-services/recruitment: fetch failed",
+  "https://dhs.assam.gov.in/: fetch failed"
+ ]
+}
