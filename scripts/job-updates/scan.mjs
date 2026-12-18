@@ -10,6 +10,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {isOfficialUrl, trustScore, signJobs, istToday, SHOW_DAYS} from '../../lib/job-updates.mjs';
+import {signLayouts, verifyLayouts, cleanLayouts} from '../../lib/card-layouts.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const sources = JSON.parse(fs.readFileSync(path.join(here, 'sources.json'), 'utf8'));
@@ -219,6 +220,30 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
   fs.mkdirSync(outDir, {recursive: true});
   fs.writeFileSync(path.join(outDir, 'jobs.json'), JSON.stringify(signJobs(live, key)));
+  // PVC Card Auto Detect: layouts the owner approved in Admin (Firebase card_layout_approved, layout
+  // only) join the owner's own saves in the signed card-layouts.json for every PhotoBG PC.
+  if (process.env.JOBS_ADMIN_URL) {
+    try {
+      const approvedUrl = process.env.JOBS_ADMIN_URL.replace(/\/job_admin\.json$/, '/card_layout_approved.json');
+      const r = await fetch(approvedUrl, {signal: AbortSignal.timeout(15000)});
+      const tree = r.ok ? await r.json() : null;
+      if (tree && typeof tree === 'object' || tree === null) {
+        const pub = crypto.createPublicKey(key).export({type: 'spki', format: 'pem'}).toString();
+        const file = path.join(outDir, 'card-layouts.json');
+        let current = [];
+        try { current = verifyLayouts(JSON.parse(fs.readFileSync(file, 'utf8')), pub)?.layouts || []; } catch { /* first time */ }
+        const arr = (v) => Array.isArray(v) ? v : v && typeof v === 'object' ? Object.values(v) : [];
+        const approved = cleanLayouts(Object.entries(tree || {}).map(([id, a]) => ({id, origin: 'approved', pages: a?.pages, aspects: arr(a?.aspects).map(Number), grids: arr(a?.grids),
+          front: {page: 0, rect: arr(a?.front).map(Number)}, back: {page: 0, rect: arr(a?.back).map(Number)}, addedAt: istToday()})));
+        const keep = current.filter((l) => l.origin !== 'approved');
+        const before = JSON.stringify(current.filter((l) => l.origin === 'approved').map((l) => l.id).sort());
+        if (before !== JSON.stringify(approved.map((l) => l.id).sort())) {
+          fs.writeFileSync(file, JSON.stringify(signLayouts([...keep, ...approved.map((a) => current.find((c) => c.id === a.id) || a)], key)));
+          console.log(`card layouts: ${keep.length} owner + ${approved.length} approved`);
+        }
+      }
+    } catch (e) { console.error('Approved card layouts not read: ' + e.message); }
+  }
   fs.writeFileSync(path.join(outDir, 'review.json'), JSON.stringify({at: new Date().toISOString(), review, errors}, null, 1));
   console.log(`live ${live.length} · found ${review.length} · page errors ${errors.length}`);
 }
