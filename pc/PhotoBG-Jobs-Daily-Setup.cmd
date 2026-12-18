@@ -1,8 +1,8 @@
 @echo off
 setlocal EnableExtensions
 title PhotoBG Job Updates - PC setup
-rem One-time setup on the owner's PC. Windows then checks the official job websites every day at
-rem 10:00 pm (or as soon as the PC is on after that), signs the list and sends it to GitHub.
+rem One-time setup on the owner's PC. Windows then checks the official job websites twice a day,
+rem 9:00 am and 6:00 pm (or as soon as the PC is on after that), signs the list and sends it to GitHub.
 rem Free: no Railway, no server. The signing key stays only on this PC.
 set "HOME_DIR=%LOCALAPPDATA%\PhotoBG\JobsFeed"
 set "REPO=https://github.com/rajibstudio04-cloud/photobg-jobs-feed.git"
@@ -28,17 +28,17 @@ if exist "%HOME_DIR%\repo\.git" (git -C "%HOME_DIR%\repo" pull -q --ff-only || (
 )
 git -C "%HOME_DIR%\repo" config core.autocrlf false
 
-echo  [3/4] Daily task at 10:00 pm...
+echo  [3/4] Daily task at 9:00 am and 6:00 pm...
 copy /y "%HOME_DIR%\repo\pc\PhotoBG-Jobs-Daily-Run.cmd" "%HOME_DIR%\run.cmd" >nul || (echo  BLOCKED: run file missing. & goto :END)
-powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "$a=New-ScheduledTaskAction -Execute 'cmd.exe' -Argument ('/c start \"\" /min \"' + $env:LOCALAPPDATA + '\PhotoBG\JobsFeed\run.cmd\"');$t=New-ScheduledTaskTrigger -Daily -At '22:00';$s=New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes 20) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries;Register-ScheduledTask -TaskName 'PhotoBG Job Updates' -Action $a -Trigger $t -Settings $s -Force | Out-Null" || (echo  BLOCKED: Could not create the daily task. & goto :END)
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "$a=New-ScheduledTaskAction -Execute 'cmd.exe' -Argument ('/c start \"\" /min \"' + $env:LOCALAPPDATA + '\PhotoBG\JobsFeed\run.cmd\"');$t=@((New-ScheduledTaskTrigger -Daily -At '09:00'),(New-ScheduledTaskTrigger -Daily -At '18:00'));$s=New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes 20) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries;Register-ScheduledTask -TaskName 'PhotoBG Job Updates' -Action $a -Trigger $t -Settings $s -Force | Out-Null" || (echo  BLOCKED: Could not create the daily task. & goto :END)
 
 echo  [4/4] First check now (about 2 minutes)...
 call "%HOME_DIR%\run.cmd" nopause
 echo.
 type "%HOME_DIR%\last-run.txt" 2>nul
 echo.
-echo  DONE. Every day at 10:00 pm this PC checks the official job websites by itself.
-echo  If the PC is off at 10 pm, it runs as soon as the PC is on.
+echo  DONE. Every day at 9:00 am and 6:00 pm this PC checks the official job websites by itself.
+echo  If the PC is off at that time, it runs as soon as the PC is on.
 set "EXITCODE=0"
 goto :END
 
