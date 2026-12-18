@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T02:12:29.530Z",
+ "at": "2026-12-18T02:15:55.321Z",
  "review": [
   {
    "id": "99efc48444bf213b",
@@ -48,9 +48,8 @@
   }
  ],
  "errors": [
-  "https://www.rrbcdg.gov.in/: fetch failed / UNABLE_TO_VERIFY_LEAF_SIGNATURE / unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca",
-  "https://slprbassam.in/: fetch failed / UNABLE_TO_VERIFY_LEAF_SIGNATURE / unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca",
-  "https://ghconline.gov.in/index.php/recruitment/: fetch failed / UNABLE_TO_VERIFY_LEAF_SIGNATURE / unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca",
-  "https://nhm.assam.gov.in/information-services/recruitment: HTTP 404"
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / C8270000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
+  "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
+  "https://nhm.assam.gov.in/: The operation was aborted due to timeout"
  ]
 }
