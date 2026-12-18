@@ -87,10 +87,21 @@ export function agreesOn(text, title, lastDate) {
 
 const why = (e) => [e.message, e.cause?.code, e.cause?.message].filter(Boolean).join(' / ').slice(0, 200);
 
+const CERT_CODES = new Set(['UNABLE_TO_VERIFY_LEAF_SIGNATURE', 'UNABLE_TO_GET_ISSUER_CERT_LOCALLY', 'CERT_UNTRUSTED']);
 async function get(url) {
-  const r = await fetch(url, {headers: {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) PhotoBG-JobUpdates/1.0'}, signal: AbortSignal.timeout(30000), redirect: 'follow'});
-  if (!r.ok) throw new Error('HTTP ' + r.status);
-  return (await r.text()).slice(0, 3_000_000);
+  try {
+    const r = await fetch(url, {headers: {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) PhotoBG-JobUpdates/1.0'}, signal: AbortSignal.timeout(30000), redirect: 'follow'});
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return (await r.text()).slice(0, 3_000_000);
+  } catch (e) {
+    // Many government sites send an incomplete certificate chain. Windows curl (Schannel) completes the
+    // chain from Windows and still checks it fully, so the page is read safely.
+    if (process.platform !== 'win32' || !CERT_CODES.has(e.cause?.code)) throw e;
+    const {spawnSync} = await import('node:child_process');
+    const c = spawnSync('curl.exe', ['-sSfL', '--max-time', '30', '--max-filesize', '3000000', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) PhotoBG-JobUpdates/1.0', url], {encoding: 'utf8', maxBuffer: 4_000_000, windowsHide: true});
+    if (c.status !== 0) throw new Error('curl ' + c.status + ' ' + String(c.stderr || '').trim().slice(0, 120));
+    return c.stdout;
+  }
 }
 
 export async function scan({fetchPage = get, overrides = {}, autoLive = true, nowMs = Date.now()} = {}) {
