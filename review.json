@@ -1,13 +1,43 @@
 {
- "at": "2026-12-18T01:59:18.919Z",
+ "at": "2026-12-18T02:12:29.530Z",
  "review": [
   {
-   "id": "d696e065a906441c",
+   "id": "99efc48444bf213b",
    "org": "State Bank of India",
    "region": "india",
    "qualification": "",
    "addedAt": "2026-12-18",
-   "title": "APPLY ONLINE (30.11.2026 TO 20.12.2026)",
+   "title": "Engagement of specialist cadre officer on fixed term employment basis",
+   "officialUrl": "https://sbi.co.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
+   "lastDate": "2026-12-31",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Few sources"
+   }
+  },
+  {
+   "id": "7bb210f6c2e9ad6c",
+   "org": "State Bank of India",
+   "region": "india",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Recruitment of specialist cadre officer on fixed term employment basis",
+   "officialUrl": "https://sbi.co.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+   "lastDate": "2026-12-31",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Few sources"
+   }
+  },
+  {
+   "id": "c1d85247351a2795",
+   "org": "State Bank of India",
+   "region": "india",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Recruitment of specialist cadre officer on regular basis",
    "officialUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
    "lastDate": "2026-12-20",
    "trust": {
@@ -18,15 +48,9 @@
   }
  ],
  "errors": [
-  "https://www.assamcareer.com/: HTTP 429",
-  "https://www.sarkariresult.com/latestjob/: HTTP 403",
-  "https://ssc.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: ssc.gov.in:443, timeout: 10000ms)",
-  "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
-  "https://joinindianarmy.nic.in/: fetch failed / ECONNRESET / read ECONNRESET",
-  "https://apsc.nic.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: apsc.nic.in:443, timeout: 10000ms)",
-  "https://slprbassam.in/: fetch failed / UNABLE_TO_VERIFY_LEAF_SIGNATURE / unable to verify the first certificate",
-  "https://ghconline.gov.in/index.php/recruitment/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: ghconline.gov.in:443, timeout: 10000ms)",
-  "https://nhm.assam.gov.in/information-services/recruitment: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: nhm.assam.gov.in:443, timeout: 10000ms)",
-  "https://dhs.assam.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: dhs.assam.gov.in:443, timeout: 10000ms)"
+  "https://www.rrbcdg.gov.in/: fetch failed / UNABLE_TO_VERIFY_LEAF_SIGNATURE / unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca",
+  "https://slprbassam.in/: fetch failed / UNABLE_TO_VERIFY_LEAF_SIGNATURE / unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca",
+  "https://ghconline.gov.in/index.php/recruitment/: fetch failed / UNABLE_TO_VERIFY_LEAF_SIGNATURE / unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca",
+  "https://nhm.assam.gov.in/information-services/recruitment: HTTP 404"
  ]
 }
