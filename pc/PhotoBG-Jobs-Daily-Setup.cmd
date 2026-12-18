@@ -18,7 +18,7 @@ if not exist "%HOME_DIR%" mkdir "%HOME_DIR%"
 echo  [1/4] Signing key...
 if exist "%HOME_DIR%\key.pem" (echo     already saved on this PC.) else (
   set "KEYSRC="
-  for %%F in ("%~dp0JOBS_SIGNING_KEY.txt" "%USERPROFILE%\Downloads\JOBS_SIGNING_KEY.txt" "%USERPROFILE%\Desktop\JOBS_SIGNING_KEY.txt" "%USERPROFILE%\Documents\JOBS_SIGNING_KEY.txt") do if exist "%%~F" if not defined KEYSRC set "KEYSRC=%%~F"
+  for %%D in ("%~dp0." "%USERPROFILE%\Downloads" "%USERPROFILE%\Desktop" "%USERPROFILE%\Documents") do for %%F in ("%%~D\JOBS_SIGNING_KEY*.txt") do if not defined KEYSRC set "KEYSRC=%%~fF"
   call :SAVEKEY || goto :END
 )
 
