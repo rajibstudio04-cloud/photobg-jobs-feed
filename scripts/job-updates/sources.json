@@ -1,66 +1,31 @@
 {
-  "note": "Official pages only. Read once a day at 10 pm IST from the owner's PC in India. 'agree' sites are only used to confirm (never linked to customers).",
+  "note": "Official pages only. Read twice a day (9 am and 6 pm IST) from the owner's PC in India. 'agree' sites only confirm (never linked to customers). sector: govt / bank / psu / private (private always waits for the owner's Approve).",
   "official": [
-    {
-      "org": "Staff Selection Commission",
-      "region": "india",
-      "url": "https://ssc.gov.in/"
-    },
-    {
-      "org": "Union Public Service Commission",
-      "region": "india",
-      "url": "https://upsc.gov.in/examinations/active-exams"
-    },
-    {
-      "org": "IBPS",
-      "region": "india",
-      "url": "https://www.ibps.in/"
-    },
-    {
-      "org": "State Bank of India",
-      "region": "india",
-      "url": "https://sbi.co.in/web/careers/current-openings"
-    },
-    {
-      "org": "India Post GDS",
-      "region": "india",
-      "url": "https://indiapostgdsonline.gov.in/"
-    },
-    {
-      "org": "Railway Recruitment Board",
-      "region": "india",
-      "url": "https://www.rrbcdg.gov.in/"
-    },
-    {
-      "org": "Indian Army",
-      "region": "india",
-      "url": "https://joinindianarmy.nic.in/"
-    },
-    {
-      "org": "Assam Public Service Commission",
-      "region": "assam",
-      "url": "https://apsc.nic.in/"
-    },
-    {
-      "org": "SLPRB Assam",
-      "region": "assam",
-      "url": "https://slprbassam.in/"
-    },
-    {
-      "org": "Gauhati High Court",
-      "region": "assam",
-      "url": "https://ghconline.gov.in/index.php/recruitment/"
-    },
-    {
-      "org": "NHM Assam",
-      "region": "assam",
-      "url": "https://nhm.assam.gov.in/"
-    },
-    {
-      "org": "Directorate of Health Services Assam",
-      "region": "assam",
-      "url": "https://dhs.assam.gov.in/"
-    }
+    {"org": "Staff Selection Commission", "region": "india", "sector": "govt", "url": "https://ssc.gov.in/"},
+    {"org": "Union Public Service Commission", "region": "india", "sector": "govt", "url": "https://upsc.gov.in/"},
+    {"org": "Railway Recruitment Board", "region": "india", "sector": "govt", "url": "https://www.rrbcdg.gov.in/"},
+    {"org": "Indian Army", "region": "india", "sector": "govt", "url": "https://joinindianarmy.nic.in/"},
+    {"org": "India Post GDS", "region": "india", "sector": "govt", "url": "https://indiapostgdsonline.gov.in/"},
+    {"org": "National Testing Agency", "region": "india", "sector": "govt", "url": "https://nta.ac.in/"},
+    {"org": "Assam Public Service Commission", "region": "assam", "sector": "govt", "url": "https://apsc.nic.in/"},
+    {"org": "SLPRB Assam", "region": "assam", "sector": "govt", "url": "https://slprbassam.in/"},
+    {"org": "Gauhati High Court", "region": "assam", "sector": "govt", "url": "https://ghconline.gov.in/index.php/recruitment/"},
+    {"org": "NHM Assam", "region": "assam", "sector": "govt", "url": "https://nhm.assam.gov.in/"},
+    {"org": "Directorate of Health Services Assam", "region": "assam", "sector": "govt", "url": "https://dhs.assam.gov.in/"},
+    {"org": "SEBA Assam", "region": "assam", "sector": "govt", "url": "https://sebaonline.org/"},
+    {"org": "AHSEC Assam", "region": "assam", "sector": "govt", "url": "https://ahsec.assam.gov.in/"},
+    {"org": "Gauhati University", "region": "assam", "sector": "govt", "url": "https://gauhati.ac.in/"},
+    {"org": "State Bank of India", "region": "india", "sector": "bank", "url": "https://sbi.co.in/web/careers/current-openings"},
+    {"org": "IBPS", "region": "india", "sector": "bank", "url": "https://www.ibps.in/"},
+    {"org": "Reserve Bank of India", "region": "india", "sector": "bank", "url": "https://opportunities.rbi.org.in/"},
+    {"org": "NABARD", "region": "india", "sector": "bank", "url": "https://www.nabard.org/careers-notices.aspx"},
+    {"org": "Assam Gramin Vikash Bank", "region": "assam", "sector": "bank", "url": "https://www.agvbank.co.in/"},
+    {"org": "Oil India", "region": "assam", "sector": "psu", "url": "https://www.oil-india.com/current-openings"},
+    {"org": "Numaligarh Refinery", "region": "assam", "sector": "psu", "url": "https://www.nrl.co.in/"},
+    {"org": "ONGC", "region": "india", "sector": "psu", "url": "https://ongcindia.com/web/eng/careers"},
+    {"org": "Indian Oil", "region": "india", "sector": "psu", "url": "https://iocl.com/latest-job-opening"},
+    {"org": "Airports Authority of India", "region": "india", "sector": "psu", "url": "https://www.aai.aero/en/careers/recruitment"},
+    {"org": "National Career Service", "region": "india", "sector": "private", "url": "https://www.ncs.gov.in/"}
   ],
   "agree": [
     "https://www.freejobalert.com/latest-notifications/",

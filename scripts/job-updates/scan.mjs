@@ -9,12 +9,17 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
-import {isOfficialUrl, trustScore, signJobs, istToday} from '../../lib/job-updates.mjs';
+import {isOfficialUrl, trustScore, signJobs, istToday, SHOW_DAYS} from '../../lib/job-updates.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const sources = JSON.parse(fs.readFileSync(path.join(here, 'sources.json'), 'utf8'));
 const MONTHS = {jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12};
 const KEYWORDS = /recruit|vacanc|notification|advertisement|advt|posts? of|apply online|engagement of/i;
+const ADMIT = /admit card|call letter|hall ticket|e-?admit/i;
+const RESULT = /\bresults?\b|merit list|select(?:ed|ion) list|score ?card|scores of|marks of/i;
+/** job / admit / result from the notice's own words. */
+export const kindOf = (t) => ADMIT.test(t) ? 'admit' : RESULT.test(t) ? 'result' : 'job';
+const PER_SOURCE_NOTICES = 8;   // Admit Card / Result: only the newest few from each page
 
 export function parseDates(text) {
   const out = [];
@@ -38,34 +43,56 @@ const LAST_IN = /(?:last|closing|end)\s*date[^0-9a-z]{0,25}((?:\d{1,2}[./-]\d{1,
 /** Recruitment links with a last date, from one official page. A generic link ("APPLY ONLINE") takes
  *  its job name and last date from the text just before it (the job's own row or card). */
 export function candidatesFrom(html, pageUrl, today) {
-  const out = [], seen = new Set();
-  for (const m of html.matchAll(/<a\b[^>]*href\s*=\s*["']([^"'#]+)["'][^>]*>([\s\S]{2,400}?)<\/a>([\s\S]{0,400})/gi)) {
-    const text = strip(m[2]).trim();
-    const generic = GENERIC.test(text) && text.length < 45;   // "APPLY ONLINE (30.11.2026 TO 20.12.2026)"
+  const out = [], seen = new Set(), year = today.slice(0, 4), notices = {admit: 0, result: 0};
+  const recent = new Date(Date.parse(today) - 45 * 864e5).toISOString().slice(0, 10);
+  // The text after a link is read with a look-ahead (so the next link is not skipped) and stops at the next link.
+  for (const m of html.matchAll(/<a\b[^>]*href\s*=\s*["']([^"'#]+)["'][^>]*>([\s\S]{2,400}?)<\/a>(?=([\s\S]{0,400}))/gi)) {
+    m[3] = m[3].split(/<a\b/i)[0];
+    const text = strip(m[2]).replace(/\s*\((?:new|click here)\)\s*$/i, '').trim();
+    const core = text.replace(/\([^)]*\)/g, ' ').replace(/[\d./-]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const generic = GENERIC.test(core) && core.split(' ').length <= 3;   // "APPLY ONLINE (30.11.2026 TO 20.12.2026)"   // "APPLY ONLINE (30.11.2026 TO 20.12.2026)"
     let url; try { url = new URL(m[1].replace(/&amp;/g, '&'), pageUrl).toString(); } catch { continue; }
     if (!isOfficialUrl(url)) continue;
     const before = strip(html.slice(Math.max(0, m.index - 2500), m.index));
+    const near = strip(m[2] + ' ' + m[3]);
+
+    // Admit Card / Result: the link itself names it; it must be from this year or dated in the last 45 days.
+    const kind = kindOf(text);
+    if (kind !== 'job') {
+      if (text.length < 12 || notices[kind] >= PER_SOURCE_NOTICES) continue;
+      const dated = parseDates(near);
+      if (dated.length ? !dated.some((d) => d >= recent) : !text.includes(year) && !near.slice(0, 160).includes(year)) continue;
+      const title = tidyTitle(text);
+      const key = kind + '|' + title.toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key); notices[kind]++;
+      out.push({title, officialUrl: url, kind});
+      continue;
+    }
+
     let title = '';
     if (KEYWORDS.test(text) && text.length >= 12 && !generic) title = text;
     else if (generic || KEYWORDS.test(text)) {
-      const hits = [...before.matchAll(TITLE_IN)].filter((h) => !/^advertisement\s*no/i.test(h[1]));
-      title = hits.length ? hits.at(-1)[1].trim() : '';
+      const hits = [...before.matchAll(TITLE_IN)].map((h) => h[1].trim()).filter((h) => !/^advertisement\s*no/i.test(h) && h.split(/\s+/).length >= 4);
+      const strong = hits.filter((h) => /^(recruitment|engagement|walk)/i.test(h));
+      title = (strong.length ? strong : hits).at(-1) || '';
     }
     if (!title || title.length < 12) continue;
-    const near = strip(m[2] + ' ' + m[3]);
     const lm = near.match(LAST_IN) || before.slice(-900).match(LAST_IN);
     let dates = lm ? parseDates(lm[1]) : [];
     if (!dates.length) { const range = parseDates(near); if (range.length >= 2) dates = [range.at(-1)]; }   // "30.11.2026 TO 20.12.2026"
     const lastDate = dates.find((d) => d >= today);
     if (!lastDate) continue;
-    title = title.replace(/\s+/g, ' ').replace(/^(.)(.*)$/, (_, a, b) => title === title.toUpperCase() ? a + b.toLowerCase() : a + b).slice(0, 160);
+    title = tidyTitle(title);
     const key = title.toLowerCase() + '|' + lastDate;
     if (seen.has(key)) continue;
     seen.add(key);
-    out.push({title, officialUrl: url, lastDate});
+    out.push({title, officialUrl: url, lastDate, kind: 'job'});
   }
   return out;
 }
+const tidyTitle = (t) => { t = t.replace(/\s+/g, ' ').replace(/\s*\((?:new|click here)\)\s*$/i, '').trim(); return (t === t.toUpperCase() ? t.charAt(0) + t.slice(1).toLowerCase() : t).slice(0, 160); };
+const plusDays = (day, n) => new Date(Date.parse(day) + n * 864e5).toISOString().slice(0, 10);
 
 /** Firebase {hide:{id:true}, approve:{id:true}, autoLive:false} -> scanner overrides. */
 export function adminToOverrides(a, base = {}) {
@@ -104,7 +131,7 @@ async function get(url) {
   }
 }
 
-export async function scan({fetchPage = get, overrides = {}, autoLive = true, nowMs = Date.now()} = {}) {
+export async function scan({fetchPage = get, overrides = {}, autoLive = true, nowMs = Date.now(), firstSeen = {}} = {}) {
   const today = istToday(nowMs), found = [], errors = [];
   const agreePages = [], pages = [];
   for (const u of sources.agree) { try { const h = await fetchPage(u); pages.push({url: u, html: h}); agreePages.push({host: new URL(u).hostname, text: strip(h)}); } catch (e) { errors.push(u + ': ' + why(e)); } }
@@ -112,10 +139,15 @@ export async function scan({fetchPage = get, overrides = {}, autoLive = true, no
     let html; try { html = await fetchPage(src.url); } catch (e) { errors.push(src.url + ': ' + why(e)); continue; }
     pages.push({url: src.url, html});
     for (const c of candidatesFrom(html, src.url, today)) {
-      const agreeing = agreePages.filter((p) => agreesOn(p.text, c.title, c.lastDate)      ).map((p) => ({host: p.host, lastDate: c.lastDate}));
-      const trust = trustScore({officialUrl: c.officialUrl, officialHasTitle: true, sources: agreeing, lastDate: c.lastDate}, nowMs);
       const id = crypto.createHash('sha256').update(c.officialUrl + '|' + c.title).digest('hex').slice(0, 16);
-      found.push({id, org: src.org, region: src.region, qualification: '', addedAt: overrides.addedAt?.[id] || today, ...c, trust});
+      const addedAt = firstSeen[id] || today;
+      // Admit Card / Result have no last date: shown for SHOW_DAYS from the day they were first found.
+      const lastDate = c.kind === 'job' ? c.lastDate : plusDays(addedAt, SHOW_DAYS);
+      if (lastDate < today) continue;
+      const sector = src.sector || 'govt';
+      const agreeing = c.kind === 'job' ? agreePages.filter((p) => agreesOn(p.text, c.title, lastDate)).map((p) => ({host: p.host, lastDate})) : [];
+      const trust = trustScore({officialUrl: c.officialUrl, officialHasTitle: true, sources: agreeing, lastDate, sector}, nowMs);
+      found.push({id, org: src.org, region: src.region, sector, qualification: '', addedAt, ...c, lastDate, trust});
     }
   }
   const hide = new Set(overrides.hide || []), approve = new Set(overrides.approve || []);
@@ -134,7 +166,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
   const key = process.env.JOBS_SIGNING_KEY || (process.env.JOBS_SIGNING_KEY_FILE && fs.existsSync(process.env.JOBS_SIGNING_KEY_FILE) ? fs.readFileSync(process.env.JOBS_SIGNING_KEY_FILE, 'utf8') : '');
   if (!key) { console.error('JOBS_SIGNING_KEY secret is missing'); process.exit(2); }
-  const {live, review, errors, pages} = await scan({overrides});
+  let firstSeen = {};
+  try { for (const j of JSON.parse(fs.readFileSync(path.join(outDir, 'review.json'), 'utf8')).review || []) if (j && /^[a-f0-9]{16}$/.test(j.id) && /^\d{4}-\d{2}-\d{2}$/.test(j.addedAt)) firstSeen[j.id] = j.addedAt; } catch { /* first run */ }
+  const {live, review, errors, pages} = await scan({overrides, firstSeen});
   // Page snapshots (public notices only) so the parser can be tuned to each official site.
   if (process.env.JOBS_DEBUG === '1') {
     const dir = path.join(outDir, 'debug'); fs.rmSync(dir, {recursive: true, force: true}); fs.mkdirSync(dir, {recursive: true});
