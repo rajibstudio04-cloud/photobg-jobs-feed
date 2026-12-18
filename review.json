@@ -1,55 +1,472 @@
 {
- "at": "2026-12-18T02:15:55.321Z",
+ "at": "2026-12-18T03:30:34.434Z",
  "review": [
   {
-   "id": "99efc48444bf213b",
-   "org": "State Bank of India",
+   "id": "ac6e622f0973bc3e",
+   "org": "Indian Army",
    "region": "india",
+   "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-18",
-   "title": "Engagement of specialist cadre officer on fixed term employment basis",
-   "officialUrl": "https://sbi.co.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
-   "lastDate": "2026-12-31",
+   "title": "Download CEE Admit Card",
+   "officialUrl": "https://joinindianarmy.nic.in/",
+   "kind": "admit",
+   "lastDate": "2027-01-17",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Few sources"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    }
   },
   {
-   "id": "7bb210f6c2e9ad6c",
+   "id": "db225e5c611066a6",
+   "org": "Assam Public Service Commission",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Result of the Screening Test (OMR based) for recruitment to the post of Assistant Engineer (Civil/Mechanical/Chemical) under Public Health Engineering Departmen",
+   "officialUrl": "https://apsc.nic.in/misc_2026/Scr_Test_Result_AE_PHE_Civil_Mecha_Chem_31_2025_0001.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "bac77db44c96d1a2",
+   "org": "Assam Public Service Commission",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Result of the Screening Test (OMR based) for recruitment to the post of Junior Engineer under Soil Conservation Department (Advt. No. 26/2025, 11-07-2025)",
+   "officialUrl": "https://apsc.nic.in/misc_2026/Screening_Test_Result_JE_Soil_26_2025.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "abe12011af04aca9",
+   "org": "Assam Public Service Commission",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Recruitment Advertisements >> 2026 Advt. No Post Published Date Closing Date 13/2026 Lecturer",
+   "officialUrl": "https://apsc.nic.in/advt_2026.php",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "1b8effac2260b755",
+   "org": "SLPRB Assam",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Notification List of selected Constables/LNKs/NKs/HCs in connection with the Departmental Examination held on 22-11-2026 for promotion to the rank of ASI (UB) a",
+   "officialUrl": "https://slprbassam.in/pdf/Notice2026/16122026/ASI_UB_final_select_list_final.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "7abe1ce1ed452e85",
+   "org": "SLPRB Assam",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Notification regarding downloading of Admit Card for Written Test by all the eligible Constables/LNKs/NKs/HCs for departmental examination for promotion to the ",
+   "officialUrl": "https://slprbassam.in/pdf/Notice2026/12112026/notification_admit_download_DPE2026_ASI_UB.pdf",
+   "kind": "admit",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "8fe27ccdc6e2e905",
+   "org": "Gauhati High Court",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Notification regarding final result in connection with direct recruitment to 11 (eleven) posts of Grade-I of Assam Judicial Service. – (",
+   "officialUrl": "https://ghconline.gov.in/Recruitment/Notification-15-12-2026.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "e40d383605d2c569",
+   "org": "Gauhati High Court",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Download call letter for viva-voce for direct recruitment to grade-i of assam judicial service, 2025.",
+   "officialUrl": "https://ghconline.gov.in/index.php/recruitment/",
+   "kind": "admit",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "e543db2b047d7161",
+   "org": "Gauhati High Court",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Notification regarding result of the main written examination in connection with direct recruitment to 11 (eleven) vacant posts in Grade-I of Assam Judicial Ser",
+   "officialUrl": "https://ghconline.gov.in/Recruitment/Notification-18-11-2026-1.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "ea5cb34b57bfc94b",
+   "org": "Gauhati High Court",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Call letter for viva-voce for direct recruitment to grade-i of nagaland judicial service, 2025.",
+   "officialUrl": "https://ghcrec.assam.gov.in/KBJOICallLetter/Home.htm",
+   "kind": "admit",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "109dd2c54341fcfe",
+   "org": "Gauhati High Court",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Call letter for viva-voce for direct recruitment to grade-iii of assam judicial service, 2025.",
+   "officialUrl": "https://ghcrec.assam.gov.in/AJSVivaCallLetter/Home.htm",
+   "kind": "admit",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "ed351017d678df02",
+   "org": "Gauhati High Court",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Admit card for main written examination for direct recruitment to grade-i of mizoram judicial service, 2025.",
+   "officialUrl": "https://ghcrec.assam.gov.in/MJSGIMainAdmit/Home.htm",
+   "kind": "admit",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "ecb5e493793a6d92",
+   "org": "Gauhati High Court",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Download admit card for the main written examination for direct recruitment to grade-i of nagaland judicial service, 2025 .",
+   "officialUrl": "https://ghcrec.assam.gov.in/KBJIMainAdmit/Home.htm",
+   "kind": "admit",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "3bee15986a2df297",
+   "org": "Gauhati High Court",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Download call letter for interview/viva-voce for direct recruitment to grade-iii of arunachal pradesh judicial service, 2025.",
+   "officialUrl": "https://ghcrec.assam.gov.in/APJSVivaCall/Home.htm",
+   "kind": "admit",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "c897fd6f910f3078",
+   "org": "AHSEC Assam",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Results of the HS Level (ASOS) Examination, 2026",
+   "officialUrl": "https://ahsec.assam.gov.in/",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "a55c5bdfba2ae576",
+   "org": "AHSEC Assam",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Notification Regarding Declaration of Results for HS Level (ASOS) Examination, 2026",
+   "officialUrl": "https://ahsec.assam.gov.in/wp-content/uploads/2026/08/Notification-Regarding-Declaration-of-Results-for-HS-Level-ASOS-Examination-2026.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "0e6d7df3069ea4fa",
+   "org": "AHSEC Assam",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Rechecking Results of the HS Final Examination, 2026",
+   "officialUrl": "https://ahsec.assam.gov.in/",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "dbefac8f0f8c770d",
    "org": "State Bank of India",
    "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Engagement of specialist cadre officer on fixed term employment basis",
+   "officialUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "a0a6ada3c96ca890",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
    "qualification": "",
    "addedAt": "2026-12-18",
    "title": "Recruitment of specialist cadre officer on fixed term employment basis",
-   "officialUrl": "https://sbi.co.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+   "officialUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
    "lastDate": "2026-12-31",
+   "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Few sources"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    }
   },
   {
    "id": "c1d85247351a2795",
    "org": "State Bank of India",
    "region": "india",
+   "sector": "bank",
    "qualification": "",
    "addedAt": "2026-12-18",
    "title": "Recruitment of specialist cadre officer on regular basis",
    "officialUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
    "lastDate": "2026-12-20",
+   "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Few sources"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "64366b717c98b9f4",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Preliminary exam result — RECRUITMENT OF JUNIOR ASSOCIATES",
+   "officialUrl": "https://sbi.bank.in/web/careers/japre-results-2026",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "1e8e40368c153bdd",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Download call letter for interview — RECRUITMENT OF SPECIALIST CADRE OFFICER ON REGULAR BASIS FOR THE POST OF BANK MEDICAL OFFICER",
+   "officialUrl": "https://sbi.co.in/web/careers/current-openings",
+   "kind": "admit",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "0d6672db9eec924a",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Preliminary examination result — RECRUITMENT OF PROBATIONARY OFFICERS",
+   "officialUrl": "https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "9e5612cf36583deb",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Main examination result — RECRUITMENT OF PROBATIONARY OFFICERS",
+   "officialUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "bd1dd2621a4eda96",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Notification . THE LINK FOR DOWNLOADING THE INTERVIEW CALL LETTERS WILL BE MADE AVAILABLE SHORTLY -->",
+   "officialUrl": "https://sbi.co.in/webfiles/uploads/files_2627/11/Biodata_Form_for_PO.pdf",
+   "kind": "admit",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "fca4bc4ca9bf3b96",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Preliminary exam result — RECRUITMENT OF PROBATIONARY OFFICERS",
+   "officialUrl": "https://sbi.co.in/web/careers/po-pre-result-2025",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
+  },
+  {
+   "id": "d49fc30d156b5bb1",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Main exam result — RECRUITMENT OF PROBATIONARY OFFICERS",
+   "officialUrl": "https://sbi.co.in/documents/77530/52947104/SBIPO2025-Main-WTRESULT-15+columns.pdf/40d26751-4e5a-cef0-4dee-6f621893a3c9?t=1762423400237",
+   "kind": "result",
+   "lastDate": "2027-01-17",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    }
   }
  ],
  "errors": [
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / C8270000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
-  "https://nhm.assam.gov.in/: The operation was aborted due to timeout"
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / CC230000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
+  "https://www.agvbank.co.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND www.agvbank.co.in",
+  "https://www.oil-india.com/current-openings: HTTP 404",
+  "https://ongcindia.com/web/eng/careers: HTTP 404",
+  "https://iocl.com/latest-job-opening: HTTP 307"
  ]
 }
