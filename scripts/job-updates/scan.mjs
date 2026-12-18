@@ -64,6 +64,8 @@ export function agreesOn(text, title, lastDate) {
   return false;
 }
 
+const why = (e) => [e.message, e.cause?.code, e.cause?.message].filter(Boolean).join(' / ').slice(0, 200);
+
 async function get(url) {
   const r = await fetch(url, {headers: {'user-agent': 'PhotoBG-JobUpdates/1.0 (+daily check of public notices)'}, signal: AbortSignal.timeout(20000), redirect: 'follow'});
   if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -72,10 +74,11 @@ async function get(url) {
 
 export async function scan({fetchPage = get, overrides = {}, autoLive = true, nowMs = Date.now()} = {}) {
   const today = istToday(nowMs), found = [], errors = [];
-  const agreePages = [];
-  for (const u of sources.agree) { try { agreePages.push({host: new URL(u).hostname, text: strip(await fetchPage(u))}); } catch (e) { errors.push(u + ': ' + e.message); } }
+  const agreePages = [], pages = [];
+  for (const u of sources.agree) { try { const h = await fetchPage(u); pages.push({url: u, html: h}); agreePages.push({host: new URL(u).hostname, text: strip(h)}); } catch (e) { errors.push(u + ': ' + why(e)); } }
   for (const src of sources.official) {
-    let html; try { html = await fetchPage(src.url); } catch (e) { errors.push(src.url + ': ' + e.message); continue; }
+    let html; try { html = await fetchPage(src.url); } catch (e) { errors.push(src.url + ': ' + why(e)); continue; }
+    pages.push({url: src.url, html});
     for (const c of candidatesFrom(html, src.url, today)) {
       const agreeing = agreePages.filter((p) => agreesOn(p.text, c.title, c.lastDate)      ).map((p) => ({host: p.host, lastDate: c.lastDate}));
       const trust = trustScore({officialUrl: c.officialUrl, officialHasTitle: true, sources: agreeing, lastDate: c.lastDate}, nowMs);
@@ -86,7 +89,7 @@ export async function scan({fetchPage = get, overrides = {}, autoLive = true, no
   const hide = new Set(overrides.hide || []), approve = new Set(overrides.approve || []);
   const live = found.filter((j) => !hide.has(j.id) && (approve.has(j.id) || (autoLive && overrides.autoLive !== false && j.trust.level === 'high')));
   const extra = (overrides.manual || []).filter((j) => isOfficialUrl(j.officialUrl));
-  return {live: [...live, ...extra], review: found, errors};
+  return {live: [...live, ...extra], review: found, errors, pages};
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
@@ -99,7 +102,12 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(im
   }
   const key = process.env.JOBS_SIGNING_KEY;
   if (!key) { console.error('JOBS_SIGNING_KEY secret is missing'); process.exit(2); }
-  const {live, review, errors} = await scan({overrides});
+  const {live, review, errors, pages} = await scan({overrides});
+  // Page snapshots (public notices only) so the parser can be tuned to each official site.
+  if (process.env.JOBS_DEBUG === '1') {
+    const dir = path.join(outDir, 'debug'); fs.rmSync(dir, {recursive: true, force: true}); fs.mkdirSync(dir, {recursive: true});
+    for (const p of pages) fs.writeFileSync(path.join(dir, new URL(p.url).hostname + '.html'), p.html.slice(0, 400000));
+  }
   fs.mkdirSync(outDir, {recursive: true});
   fs.writeFileSync(path.join(outDir, 'jobs.json'), JSON.stringify(signJobs(live, key)));
   fs.writeFileSync(path.join(outDir, 'review.json'), JSON.stringify({at: new Date().toISOString(), review, errors}, null, 1));
