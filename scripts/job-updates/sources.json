@@ -1,22 +1,70 @@
 {
-  "note": "Official pages only. Each page is read once a day at 10 pm IST. 'agree' sites are only used to confirm (never linked to customers).",
+  "note": "Official pages only. Read once a day at 10 pm IST from the owner's PC in India. 'agree' sites are only used to confirm (never linked to customers).",
   "official": [
-    {"org": "Staff Selection Commission", "region": "india", "url": "https://ssc.gov.in/"},
-    {"org": "Union Public Service Commission", "region": "india", "url": "https://upsc.gov.in/examinations/active-exams"},
-    {"org": "IBPS", "region": "india", "url": "https://www.ibps.in/"},
-    {"org": "State Bank of India", "region": "india", "url": "https://sbi.co.in/web/careers/current-openings"},
-    {"org": "India Post GDS", "region": "india", "url": "https://indiapostgdsonline.gov.in/"},
-    {"org": "Railway Recruitment Board", "region": "india", "url": "https://www.rrbcdg.gov.in/"},
-    {"org": "Indian Army", "region": "india", "url": "https://joinindianarmy.nic.in/"},
-    {"org": "Assam Public Service Commission", "region": "assam", "url": "https://apsc.nic.in/"},
-    {"org": "SLPRB Assam", "region": "assam", "url": "https://slprbassam.in/"},
-    {"org": "Gauhati High Court", "region": "assam", "url": "https://ghconline.gov.in/index.php/recruitment/"},
-    {"org": "NHM Assam", "region": "assam", "url": "https://nhm.assam.gov.in/information-services/recruitment"},
-    {"org": "Directorate of Health Services Assam", "region": "assam", "url": "https://dhs.assam.gov.in/"}
+    {
+      "org": "Staff Selection Commission",
+      "region": "india",
+      "url": "https://ssc.gov.in/"
+    },
+    {
+      "org": "Union Public Service Commission",
+      "region": "india",
+      "url": "https://upsc.gov.in/examinations/active-exams"
+    },
+    {
+      "org": "IBPS",
+      "region": "india",
+      "url": "https://www.ibps.in/"
+    },
+    {
+      "org": "State Bank of India",
+      "region": "india",
+      "url": "https://sbi.co.in/web/careers/current-openings"
+    },
+    {
+      "org": "India Post GDS",
+      "region": "india",
+      "url": "https://indiapostgdsonline.gov.in/"
+    },
+    {
+      "org": "Railway Recruitment Board",
+      "region": "india",
+      "url": "https://www.rrbcdg.gov.in/"
+    },
+    {
+      "org": "Indian Army",
+      "region": "india",
+      "url": "https://joinindianarmy.nic.in/"
+    },
+    {
+      "org": "Assam Public Service Commission",
+      "region": "assam",
+      "url": "https://apsc.nic.in/"
+    },
+    {
+      "org": "SLPRB Assam",
+      "region": "assam",
+      "url": "https://slprbassam.in/"
+    },
+    {
+      "org": "Gauhati High Court",
+      "region": "assam",
+      "url": "https://ghconline.gov.in/index.php/recruitment/"
+    },
+    {
+      "org": "NHM Assam",
+      "region": "assam",
+      "url": "https://nhm.assam.gov.in/information-services/recruitment"
+    },
+    {
+      "org": "Directorate of Health Services Assam",
+      "region": "assam",
+      "url": "https://dhs.assam.gov.in/"
+    }
   ],
   "agree": [
+    "https://www.freejobalert.com/latest-notifications/",
     "https://www.assamcareer.com/",
-    "https://www.freejobalert.com/",
     "https://www.sarkariresult.com/latestjob/"
   ]
 }

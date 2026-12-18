@@ -30,18 +30,38 @@ export function sameJob(a, b) {
 }
 
 /** Recruitment links with a last date, from one official page. */
+const GENERIC = /^(apply( online| now)?|click here|download|advertisement|notification|details?|view|new|english|hindi|link)\b/i;
+const TITLE_IN = /((?:recruitment|engagement|notification|advertisement|walk[- ]in)\b[^()|]{6,160}?)(?=\s*(?:\(|advertisement no|last date|$))/gi;
+const LAST_IN = /(?:last|closing|end)\s*date[^0-9a-z]{0,25}((?:\d{1,2}[./-]\d{1,2}[./-]20\d{2})|(?:\d{1,2}(?:st|nd|rd|th)?[\s-]+[a-z]{3,9}[\s,.-]+20\d{2}))/i;
+
+/** Recruitment links with a last date, from one official page. A generic link ("APPLY ONLINE") takes
+ *  its job name and last date from the text just before it (the job's own row or card). */
 export function candidatesFrom(html, pageUrl, today) {
-  const out = [];
-  for (const m of html.matchAll(/<a\b[^>]*href\s*=\s*["']([^"'#]+)["'][^>]*>([\s\S]{3,400}?)<\/a>([\s\S]{0,400})/gi)) {
-    const title = strip(m[2]).trim();
-    if (!KEYWORDS.test(title) || title.length < 12) continue;
-    let url; try { url = new URL(m[1], pageUrl).toString(); } catch { continue; }
+  const out = [], seen = new Set();
+  for (const m of html.matchAll(/<a\b[^>]*href\s*=\s*["']([^"'#]+)["'][^>]*>([\s\S]{2,400}?)<\/a>([\s\S]{0,400})/gi)) {
+    const text = strip(m[2]).trim();
+    const generic = GENERIC.test(text) && text.length < 45;   // "APPLY ONLINE (30.11.2026 TO 20.12.2026)"
+    let url; try { url = new URL(m[1].replace(/&amp;/g, '&'), pageUrl).toString(); } catch { continue; }
     if (!isOfficialUrl(url)) continue;
+    const before = strip(html.slice(Math.max(0, m.index - 2500), m.index));
+    let title = '';
+    if (KEYWORDS.test(text) && text.length >= 12 && !generic) title = text;
+    else if (generic || KEYWORDS.test(text)) {
+      const hits = [...before.matchAll(TITLE_IN)].filter((h) => !/^advertisement\s*no/i.test(h[1]));
+      title = hits.length ? hits.at(-1)[1].trim() : '';
+    }
+    if (!title || title.length < 12) continue;
     const near = strip(m[2] + ' ' + m[3]);
-    const lastMatch = near.match(/(last|closing|end)\s*date[^0-9a-z]{0,20}([\s\S]{0,30})/i);
-    const dates = parseDates(lastMatch ? lastMatch[2] : near).filter((d) => d >= today);
-    if (!dates.length) continue;
-    out.push({title: title.slice(0, 160), officialUrl: url, lastDate: lastMatch ? dates[0] : dates.sort().at(-1)});
+    const lm = near.match(LAST_IN) || before.slice(-900).match(LAST_IN);
+    let dates = lm ? parseDates(lm[1]) : [];
+    if (!dates.length) { const range = parseDates(near); if (range.length >= 2) dates = [range.at(-1)]; }   // "30.11.2026 TO 20.12.2026"
+    const lastDate = dates.find((d) => d >= today);
+    if (!lastDate) continue;
+    title = title.replace(/\s+/g, ' ').replace(/^(.)(.*)$/, (_, a, b) => title === title.toUpperCase() ? a + b.toLowerCase() : a + b).slice(0, 160);
+    const key = title.toLowerCase() + '|' + lastDate;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push({title, officialUrl: url, lastDate});
   }
   return out;
 }
@@ -67,7 +87,7 @@ export function agreesOn(text, title, lastDate) {
 const why = (e) => [e.message, e.cause?.code, e.cause?.message].filter(Boolean).join(' / ').slice(0, 200);
 
 async function get(url) {
-  const r = await fetch(url, {headers: {'user-agent': 'PhotoBG-JobUpdates/1.0 (+daily check of public notices)'}, signal: AbortSignal.timeout(20000), redirect: 'follow'});
+  const r = await fetch(url, {headers: {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) PhotoBG-JobUpdates/1.0'}, signal: AbortSignal.timeout(30000), redirect: 'follow'});
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return (await r.text()).slice(0, 3_000_000);
 }
@@ -100,7 +120,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(im
     try { const r = await fetch(process.env.JOBS_ADMIN_URL, {signal: AbortSignal.timeout(15000)}); const a = r.ok ? await r.json() : null; if (a) overrides = adminToOverrides(a, overrides); }
     catch (e) { console.error('Admin choices not read: ' + e.message); }
   }
-  const key = process.env.JOBS_SIGNING_KEY;
+  const key = process.env.JOBS_SIGNING_KEY || (process.env.JOBS_SIGNING_KEY_FILE && fs.existsSync(process.env.JOBS_SIGNING_KEY_FILE) ? fs.readFileSync(process.env.JOBS_SIGNING_KEY_FILE, 'utf8') : '');
   if (!key) { console.error('JOBS_SIGNING_KEY secret is missing'); process.exit(2); }
   const {live, review, errors, pages} = await scan({overrides});
   // Page snapshots (public notices only) so the parser can be tuned to each official site.

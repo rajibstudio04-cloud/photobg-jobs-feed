@@ -1,9 +1,8 @@
-# PhotoBG Job Updates — free GitHub schedule, once a day at 10:00 pm IST (16:30 UTC). Not Railway.
+# PhotoBG Job Updates — the daily scan runs on the owner's PC in India (many government sites block
+# servers outside India). This GitHub run is only a manual backup / check. Not Railway.
 # Secret: JOBS_SIGNING_KEY (Ed25519 private key PEM). Optional variable: JOBS_ADMIN_URL (Firebase job_admin.json).
 name: daily-job-list
 on:
-  schedule:
-    - cron: '30 16 * * *'
   workflow_dispatch:
     inputs:
       debug: {description: 'Save page copies for checking', type: boolean, default: false}
