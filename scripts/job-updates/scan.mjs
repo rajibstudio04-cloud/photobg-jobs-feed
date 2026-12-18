@@ -197,6 +197,12 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const outDir = process.argv[2] || 'out';
   let overrides = process.argv[3] && fs.existsSync(process.argv[3]) ? JSON.parse(fs.readFileSync(process.argv[3], 'utf8')) : {};
   // Admin panel choices (Approve / Hide / Auto-live OFF) are kept in Firebase 'job_admin' (public read, admin write).
+  // Firebase 'job_admin' address (public read): from the environment or job-admin-url.txt in this folder.
+  const urlFile = path.join(outDir, 'job-admin-url.txt');
+  if (!process.env.JOBS_ADMIN_URL && fs.existsSync(urlFile)) {
+    const u = fs.readFileSync(urlFile, 'utf8').trim().replace(/\/+$/, '');
+    if (/^https:\/\/[a-z0-9-]+\.(?:[a-z0-9-]+\.)?(firebaseio\.com|firebasedatabase\.app)$/.test(u)) process.env.JOBS_ADMIN_URL = u + '/job_admin.json';
+  }
   if (process.env.JOBS_ADMIN_URL) {
     try { const r = await fetch(process.env.JOBS_ADMIN_URL, {signal: AbortSignal.timeout(15000)}); const a = r.ok ? await r.json() : null; if (a) overrides = adminToOverrides(a, overrides); }
     catch (e) { console.error('Admin choices not read: ' + e.message); }
