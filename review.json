@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T03:30:34.434Z",
+ "at": "2026-12-18T12:30:49.815Z",
  "review": [
   {
    "id": "ac6e622f0973bc3e",
@@ -53,15 +53,15 @@
    }
   },
   {
-   "id": "abe12011af04aca9",
+   "id": "c99baac01a4d6dd8",
    "org": "Assam Public Service Commission",
    "region": "assam",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-18",
-   "title": "Recruitment Advertisements >> 2026 Advt. No Post Published Date Closing Date 13/2026 Lecturer",
+   "title": "Recruitment Advertisements >> 2026 Advt. No Post Published Date Closing Date 14/2026 Assistant Accounts Officer in Assam Power Generation Corporation Limited",
    "officialUrl": "https://apsc.nic.in/advt_2026.php",
-   "lastDate": "2027-01-07",
+   "lastDate": "2027-01-20",
    "kind": "job",
    "trust": {
     "score": 80,
@@ -459,14 +459,28 @@
     "level": "high",
     "reason": "Official website"
    }
+  },
+  {
+   "id": "f5fa17f4f346c70d",
+   "org": "Oil India",
+   "region": "assam",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "Advertisement for Engagement of Contractual Pharmacist and Contractual Public Health Assistant for Field Headquarters",
+   "officialUrl": "https://www.oil-india.com/advertisement-list",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   }
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / CC230000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
-  "https://www.agvbank.co.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND www.agvbank.co.in",
-  "https://www.oil-india.com/current-openings: HTTP 404",
-  "https://ongcindia.com/web/eng/careers: HTTP 404",
-  "https://iocl.com/latest-job-opening: HTTP 307"
+  "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
+  "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
 }
