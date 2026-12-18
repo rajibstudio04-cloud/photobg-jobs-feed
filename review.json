@@ -1,14 +1,32 @@
 {
- "at": "2026-12-18T01:53:41.714Z",
- "review": [],
+ "at": "2026-12-18T01:59:18.919Z",
+ "review": [
+  {
+   "id": "d696e065a906441c",
+   "org": "State Bank of India",
+   "region": "india",
+   "qualification": "",
+   "addedAt": "2026-12-18",
+   "title": "APPLY ONLINE (30.11.2026 TO 20.12.2026)",
+   "officialUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "lastDate": "2026-12-20",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Few sources"
+   }
+  }
+ ],
  "errors": [
-  "https://ssc.gov.in/: fetch failed",
-  "https://www.rrbcdg.gov.in/: fetch failed",
-  "https://joinindianarmy.nic.in/: fetch failed",
-  "https://apsc.nic.in/: fetch failed",
-  "https://slprbassam.in/: fetch failed",
-  "https://ghconline.gov.in/index.php/recruitment/: fetch failed",
-  "https://nhm.assam.gov.in/information-services/recruitment: fetch failed",
-  "https://dhs.assam.gov.in/: fetch failed"
+  "https://www.assamcareer.com/: HTTP 429",
+  "https://www.sarkariresult.com/latestjob/: HTTP 403",
+  "https://ssc.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: ssc.gov.in:443, timeout: 10000ms)",
+  "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
+  "https://joinindianarmy.nic.in/: fetch failed / ECONNRESET / read ECONNRESET",
+  "https://apsc.nic.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: apsc.nic.in:443, timeout: 10000ms)",
+  "https://slprbassam.in/: fetch failed / UNABLE_TO_VERIFY_LEAF_SIGNATURE / unable to verify the first certificate",
+  "https://ghconline.gov.in/index.php/recruitment/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: ghconline.gov.in:443, timeout: 10000ms)",
+  "https://nhm.assam.gov.in/information-services/recruitment: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: nhm.assam.gov.in:443, timeout: 10000ms)",
+  "https://dhs.assam.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: dhs.assam.gov.in:443, timeout: 10000ms)"
  ]
 }
