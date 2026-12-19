@@ -1,23 +1,6 @@
 {
- "at": "2026-12-18T12:30:49.815Z",
+ "at": "2026-12-19T04:17:19.482Z",
  "review": [
-  {
-   "id": "ac6e622f0973bc3e",
-   "org": "Indian Army",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-18",
-   "title": "Download CEE Admit Card",
-   "officialUrl": "https://joinindianarmy.nic.in/",
-   "kind": "admit",
-   "lastDate": "2027-01-17",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   }
-  },
   {
    "id": "db225e5c611066a6",
    "org": "Assam Public Service Commission",
@@ -472,15 +455,17 @@
    "lastDate": "2026-12-31",
    "kind": "job",
    "trust": {
-    "score": 80,
+    "score": 90,
     "level": "high",
-    "reason": "Official website"
+    "reason": "Official website + 1 more"
    }
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
+  "https://joinindianarmy.nic.in/: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
+  "https://ongcindia.com/web/eng/career/recruitment-notice: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted addresses: 122.252.254.35:443, 210.212.78.205:443, timeout: 10000ms)",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
 }
