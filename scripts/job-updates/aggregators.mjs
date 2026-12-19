@@ -194,7 +194,7 @@ export async function scanAggregators({pages, cache, fetchPage, official = [], t
     if (official.some((o) => (officialUrl && o.officialUrl === officialUrl) || (sameJob(o.title, title) && (!lastDate || o.lastDate === lastDate)))) continue;
     const twin = out.find((o) => (c.pdf && o.pdfUrl === c.pdf) || (sameJob(o.title, title) && o.lastDate === lastDate));
     if (twin) { if (!twin.via.includes(c.host)) twin.via.push(c.host); continue; }
-    const region = c.region === 'assam' || ASSAMY.test(title) ? 'assam' : 'india';
+    const region = ASSAMY.test(title) ? 'assam' : 'india';   // the place in the notice, not the website that listed it
     const live = reasons.length === 0;
     const trust = live ? trustScore({officialUrl, officialHasTitle: true, sources: [], lastDate, sector}, nowMs) : {score: 50, level: 'check', reason: reasons.map((r) => REASONS[r]).join(' · ')};
     out.push({id: idOf(postUrl), org: orgOf(title), region, sector, qualification: '', addedAt: c.firstSeen, title, officialUrl, lastDate, kind,
