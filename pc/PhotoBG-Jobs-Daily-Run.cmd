@@ -17,6 +17,7 @@ set "SCAN=%ERRORLEVEL%"
 type "%HOME_DIR%\last-run.txt" >> "%LOG%"
 if not "%SCAN%"=="0" (echo Scan failed: %SCAN% >> "%LOG%" & popd & goto :DONE)
 git add jobs.json review.json >> "%LOG%" 2>&1
+if exist aggregator-cache.json git add aggregator-cache.json >> "%LOG%" 2>&1
 if exist card-layouts.json git add card-layouts.json >> "%LOG%" 2>&1
 if "%JOBS_DEBUG%"=="1" git add -f debug >> "%LOG%" 2>&1
 git diff --cached --quiet || (

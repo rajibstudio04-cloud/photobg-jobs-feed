@@ -25,7 +25,7 @@ jobs:
       - run: |
           git config user.name "photobg-jobs-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A jobs.json review.json debug 2>/dev/null || git add jobs.json review.json
+          git add -A jobs.json review.json aggregator-cache.json debug 2>/dev/null || git add jobs.json review.json
           if git diff --cached --quiet; then echo "No change"; else git commit -m "Daily job list $(date -u +%F)" && git push; fi
       - name: Refresh the free CDN copy
         run: curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/jobs.json" "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/review.json" || true

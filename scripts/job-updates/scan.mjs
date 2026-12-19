@@ -9,8 +9,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
-import {isOfficialUrl, trustScore, signJobs, istToday, SHOW_DAYS} from '../../lib/job-updates.mjs';
+import {isOfficialUrl, trustScore, signJobs, signMore, istToday, SHOW_DAYS} from '../../lib/job-updates.mjs';
 import {signLayouts, verifyLayouts, cleanLayouts} from '../../lib/card-layouts.mjs';
+import {scanAggregators} from './aggregators.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const sources = JSON.parse(fs.readFileSync(path.join(here, 'sources.json'), 'utf8'));
@@ -168,12 +169,17 @@ async function get(url) {
   }
 }
 
-export async function scan({fetchPage = get, overrides = {}, autoLive = true, nowMs = Date.now(), firstSeen = {}} = {}) {
+export async function scan({fetchPage = get, overrides = {}, autoLive = true, nowMs = Date.now(), firstSeen = {}, previous = [], cache = null} = {}) {
   const today = istToday(nowMs), found = [], errors = [];
   const agreePages = [], pages = [];
   for (const u of sources.agree) { try { const h = await fetchPage(u); pages.push({url: u, html: h}); agreePages.push({host: new URL(u).hostname, text: strip(h)}); } catch (e) { errors.push(u + ': ' + why(e)); } }
   for (const src of sources.official) {
-    let html; try { html = await fetchPage(src.url); } catch (e) { errors.push(src.url + ': ' + why(e)); continue; }
+    let html; try { html = await fetchPage(src.url); } catch (e) {
+      errors.push(src.url + ': ' + why(e));
+      // Owner 2026-12-19: a website that does not open this time keeps its notices from the last check.
+      for (const p of previous) if (p && !p.via && p.org === src.org && p.lastDate >= today && !found.some((f) => f.id === p.id)) found.push(p);
+      continue;
+    }
     pages.push({url: src.url, html});
     for (const c of candidatesFrom(html, src.url, today)) {
       const id = crypto.createHash('sha256').update(c.officialUrl + '|' + c.title).digest('hex').slice(0, 16);
@@ -188,10 +194,17 @@ export async function scan({fetchPage = get, overrides = {}, autoLive = true, no
       found.push({id, org: src.org, region: src.region, sector, qualification: '', addedAt, ...c, lastDate, trust});
     }
   }
+  // Option B (owner 2026-12-19): every advertisement on Assam Career / FreeJobAlert / Sarkari Result,
+  // live by itself only with official PDF + last date + official link; the rest wait in Admin with the reason.
+  const fromLists = cache ? await scanAggregators({pages, cache, fetchPage, official: found, today, nowMs, errors}) : [];
+  const all = [...found, ...fromLists];
   const hide = new Set(overrides.hide || []), approve = new Set(overrides.approve || []);
-  const live = found.filter((j) => !hide.has(j.id) && (approve.has(j.id) || (autoLive && overrides.autoLive !== false && j.trust.level === 'high')));
+  const on = autoLive && overrides.autoLive !== false;
+  const isLive = (j) => !hide.has(j.id) && (approve.has(j.id) || (on && (j.via ? j.status === 'live' : j.trust.level === 'high')));
+  for (const j of all) j.status = hide.has(j.id) ? 'hidden' : isLive(j) ? 'live' : 'waiting';
+  const live = all.filter(isLive);
   const extra = (overrides.manual || []).filter((j) => isOfficialUrl(j.officialUrl));
-  return {live: [...live, ...extra], review: found, errors, pages};
+  return {live: [...live, ...extra], review: all, errors, pages};
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -210,16 +223,26 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
   const key = process.env.JOBS_SIGNING_KEY || (process.env.JOBS_SIGNING_KEY_FILE && fs.existsSync(process.env.JOBS_SIGNING_KEY_FILE) ? fs.readFileSync(process.env.JOBS_SIGNING_KEY_FILE, 'utf8') : '');
   if (!key) { console.error('JOBS_SIGNING_KEY secret is missing'); process.exit(2); }
-  let firstSeen = {};
-  try { for (const j of JSON.parse(fs.readFileSync(path.join(outDir, 'review.json'), 'utf8')).review || []) if (j && /^[a-f0-9]{16}$/.test(j.id) && /^\d{4}-\d{2}-\d{2}$/.test(j.addedAt)) firstSeen[j.id] = j.addedAt; } catch { /* first run */ }
-  const {live, review, errors, pages} = await scan({overrides, firstSeen});
+  let firstSeen = {}, previous = [];
+  try { previous = JSON.parse(fs.readFileSync(path.join(outDir, 'review.json'), 'utf8')).review || []; } catch { /* first run */ }
+  for (const j of previous) if (j && /^[a-f0-9]{16}$/.test(j.id) && /^\d{4}-\d{2}-\d{2}$/.test(j.addedAt)) firstSeen[j.id] = j.addedAt;
+  const cacheFile = path.join(outDir, 'aggregator-cache.json');
+  let cache = {posts: {}};
+  try { cache = JSON.parse(fs.readFileSync(cacheFile, 'utf8')); if (!cache || typeof cache.posts !== 'object') cache = {posts: {}}; } catch { /* first run */ }
+  const {live, review, errors, pages} = await scan({overrides, firstSeen, previous, cache});
+  fs.writeFileSync(cacheFile, JSON.stringify(cache));
   // Page snapshots (public notices only) so the parser can be tuned to each official site.
   if (process.env.JOBS_DEBUG === '1') {
     const dir = path.join(outDir, 'debug'); fs.rmSync(dir, {recursive: true, force: true}); fs.mkdirSync(dir, {recursive: true});
     pages.forEach((p, i) => fs.writeFileSync(path.join(dir, String(i + 1).padStart(2, '0') + '-' + new URL(p.url).hostname + '.html'), p.html.slice(0, 400000)));
   }
   fs.mkdirSync(outDir, {recursive: true});
-  fs.writeFileSync(path.join(outDir, 'jobs.json'), JSON.stringify(signJobs(live, key)));
+  // Approved notices the current PhotoBG cannot show yet (official site not in its safe list, or no last
+  // date) go in a separate signed 'more' list for the next PhotoBG version; PhotoBG 2.0.4 ignores it.
+  const signed = signJobs(live, key);
+  const shown = new Set(signed.jobs.map((j) => j.id));
+  const more = live.filter((j) => j.id && !shown.has(j.id) && /^https:\/\//.test(j.officialUrl || j.postUrl || '')).map((j) => ({id: j.id, title: j.title, org: j.org, region: j.region, kind: j.kind, sector: j.sector, lastDate: j.lastDate || '', officialUrl: j.officialUrl || '', addedAt: j.addedAt}));
+  fs.writeFileSync(path.join(outDir, 'jobs.json'), JSON.stringify(more.length ? signMore(signed, more, key) : signed));
   // PVC Card Auto Detect: layouts the owner approved in Admin (Firebase card_layout_approved, layout
   // only) join the owner's own saves in the signed card-layouts.json for every PhotoBG PC.
   if (process.env.JOBS_ADMIN_URL) {
@@ -245,5 +268,5 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     } catch (e) { console.error('Approved card layouts not read: ' + e.message); }
   }
   fs.writeFileSync(path.join(outDir, 'review.json'), JSON.stringify({at: new Date().toISOString(), review, errors}, null, 1));
-  console.log(`live ${live.length} · found ${review.length} · page errors ${errors.length}`);
+  console.log(`live ${live.length} · found ${review.length} · waiting ${review.filter((j) => j.status === 'waiting').length} · page errors ${errors.length}`);
 }
