@@ -39,10 +39,23 @@ export const decode = (s) => String(s).replace(/&#(\d+);/g, (_, n) => String.fro
 export const strip = (h) => decode(String(h).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<br\s*\/?>|<\/(?:p|div|tr|li|h\d|td|th)>/gi, '\n').replace(/<[^>]+>/g, ' ')).replace(/[ \t\u00a0]+/g, ' ').replace(/\s*\n\s*/g, '\n').trim();
 const one = (s) => String(s).replace(/\s+/g, ' ').trim();
 
-// Other states' own jobs are not useful for Assam customers (central / All India / North East stay).
-const OTHER_STATE = /\b(bihar|uttar pradesh|\bup\b(?= police| board| ssssc| tgt| pgt| home guard| anganwadi)|upsssc|uppsc|uppbpb|haryana|hssc|hprca|himachal|hpsc|punjab|pspcl|rajasthan|rsmssb|rpsc|madhya pradesh|mpesb|mppsc|chhattisgarh|cgssb|cgpsc|cgvyapam|jharkhand|jssc|jpsc|odisha|osssc|opsc|west bengal|wbssc|wbpsc|kolkata police|gujarat|gsssb|gpsc|goa|gssc|kerala|kpsc|karnataka|tamil nadu|tnpsc|tnusrb|telangana|tspsc|tgpsc|andhra|appsc|maharashtra(?! bank)|mpsc|uttarakhand|uksssc|ukpsc|delhi police|dsssb|j&k|jkssb|jammu|ladakh|puducherry|chandigarh|ranchi|patna|lucknow|jaipur|bhopal|indore|dehradun|shimla)\b/i;
-const BANK_OF = /\bbank of maharashtra\b/i;
-export const otherState = (t) => !BANK_OF.test(t) && OTHER_STATE.test(String(t).replace(BANK_OF, ''));
+// Owner 2026-12-19: PhotoBG is for all of India, so every state's jobs are kept. The state is noted
+// (for Admin now, and for a state filter in a later PhotoBG version).
+const STATES = [
+  ['Assam', /\b(assam|guwahati|dispur|apsc|slprb|asseb|ahsec|seba|adre|apgcl|apdcl|kaac|btc)\b/i],
+  ['Bihar', /\b(bihar|bpsc|bssc|csbc|patna|bseidc|biada)\b/i], ['Uttar Pradesh', /\b(uttar pradesh|upsssc|uppsc|uppbpb|lucknow|jhansi|\bup police)\b/i],
+  ['West Bengal', /\b(west bengal|wbssc|wbpsc|kolkata)\b/i], ['Odisha', /\b(odisha|osssc|opsc|ossc|bhubaneswar)\b/i], ['Jharkhand', /\b(jharkhand|jssc|jpsc|ranchi)\b/i],
+  ['Haryana', /\b(haryana|hssc|htet)\b/i], ['Himachal Pradesh', /\b(himachal|hprca|hppsc|shimla)\b/i], ['Punjab', /\b(punjab(?! (?:&|and) sind)|pspcl|psssb)\b/i],
+  ['Rajasthan', /\b(rajasthan|rsmssb|rpsc|jaipur)\b/i], ['Madhya Pradesh', /\b(madhya pradesh|mpesb|mppsc|bhopal|indore)\b/i], ['Chhattisgarh', /\b(chhattisgarh|cgssb|cgpsc|cgvyapam|raipur)\b/i],
+  ['Gujarat', /\b(gujarat|gsssb|gpsc|ahmedabad)\b/i], ['Maharashtra', /\b(maharashtra(?! bank)|mpsc|mumbai|pune)\b(?!.*bank of maharashtra)/i], ['Goa', /\b(goa|gssc)\b/i],
+  ['Karnataka', /\b(karnataka|kpsc|kea|bengaluru|bangalore)\b/i], ['Kerala', /\b(kerala|kpsc kerala|thiruvananthapuram)\b/i], ['Tamil Nadu', /\b(tamil nadu|tnpsc|tnusrb|chennai)\b/i],
+  ['Telangana', /\b(telangana|tspsc|tgpsc|hyderabad)\b/i], ['Andhra Pradesh', /\b(andhra|appsc|apcob|visakhapatnam|vijayawada)\b/i], ['Uttarakhand', /\b(uttarakhand|uksssc|ukpsc|dehradun)\b/i],
+  ['Delhi', /\b(delhi police|dsssb|delhi high court|ndmc)\b/i], ['Jammu & Kashmir', /\b(jammu|kashmir|jkssb|j&k)\b/i], ['Ladakh', /\bladakh\b/i],
+  ['Meghalaya', /\b(meghalaya|shillong)\b/i], ['Arunachal Pradesh', /\b(arunachal|appsc arunachal|itanagar)\b/i], ['Nagaland', /\b(nagaland|kohima)\b/i], ['Manipur', /\b(manipur|imphal)\b/i],
+  ['Mizoram', /\b(mizoram|aizawl|kolasib|mirb)\b/i], ['Tripura', /\b(tripura|agartala)\b/i], ['Sikkim', /\b(sikkim|gangtok)\b/i],
+  ['Puducherry', /\bpuducherry\b/i], ['Chandigarh', /\bchandigarh\b/i], ['Andaman & Nicobar', /\b(andaman|nicobar)\b/i],
+];
+export function stateOf(text) { const t = String(text).replace(/bank of maharashtra|punjab (?:&|and) sind bank/gi, ''); return (STATES.find(([, re]) => re.test(t)) || [''])[0]; }
 const NOT_A_JOB = /holiday list|routine|scholarship|syllabus|exam pattern|time ?table|previous (year )?(question )?papers?|answer key|cut ?off|counselling|admission|merit scholarship|fellowship stipend|calendar/i;
 const ADMIT = /admit card|call letter|hall ticket|e-?admit|exam city|exam date/i;
 const RESULT = /\bresults?\b|merit list|select(?:ed|ion)? list|score ?card|final list|candidates list/i;
@@ -84,7 +97,7 @@ export function listPosts(html, agg, today) {
       else if (title.length < 12) continue;
     }
     title = title.replace(/\s+/g, ' ').slice(0, 180);
-    if (title.length < 12 || NOT_A_JOB.test(title) || otherState(title)) continue;
+    if (title.length < 12 || NOT_A_JOB.test(title)) continue;
     seen.add(url);
     out.push({postUrl: url, title, listLastDate: listLastDate && listLastDate >= today ? listLastDate : ''});
   }
@@ -117,11 +130,10 @@ export function readPost(html, postUrl, today) {
   // A PDF on the department's own website (named "Official Website" in the post) is official too.
   const siteHost = hostOf(site);
   const ownPdf = pdf || (siteHost ? links.find((l) => isPdf(l.url) && hostOf(l.url) === siteHost)?.url || '' : '');
-  // Another state's own job (place named near the top of the post) is skipped, unless it is in Assam.
+  // The state named in the title or near the top of the post (empty = central / All India).
   const at = Math.max(0, text.indexOf(title.slice(0, 30)));
-  const intro = text.slice(at, at + 1500);
-  const elsewhere = otherState(title + ' ' + intro) && !ASSAMY.test(title + ' ' + intro.slice(0, 600));
-  return {title, lastDate, pdf: ownPdf, site, apply, elsewhere};
+  const state = stateOf(title) || stateOf(text.slice(at, at + 1200));
+  return {title, lastDate, pdf: ownPdf, site, apply, state};
 }
 
 /** Decide live / waiting and the reasons, from what the post proved. */
@@ -172,7 +184,7 @@ export async function scanAggregators({pages, cache, fetchPage, official = [], t
   for (const [postUrl, c] of due) {
     try {
       const r = readPost(await fetchPage(postUrl), postUrl, today);
-      Object.assign(c, {title: r.title || c.listTitle, lastDate: r.lastDate || c.listLastDate || '', pdf: r.pdf, site: r.site, apply: r.apply, elsewhere: r.elsewhere, readAt: nowMs});
+      Object.assign(c, {title: r.title || c.listTitle, lastDate: r.lastDate || c.listLastDate || '', pdf: r.pdf, site: r.site, apply: r.apply, state: r.state || '', readAt: nowMs});
     } catch (e) { errors.push(postUrl + ': ' + String(e.message || e).slice(0, 120)); c.readAt = c.readAt || 0; }
     await new Promise((res) => setTimeout(res, 300));
   }
@@ -182,7 +194,7 @@ export async function scanAggregators({pages, cache, fetchPage, official = [], t
     if (plusDays(c.firstSeen, KEEP_DAYS) < today) { delete cache.posts[postUrl]; continue; }
     if (!c.readAt) continue;
     const title = c.title || c.listTitle;
-    if (!title || c.elsewhere || NOT_A_JOB.test(title) || otherState(title)) { c.waiting = false; continue; }
+    if (!title || NOT_A_JOB.test(title)) { c.waiting = false; continue; }
     const kind = kindOfTitle(title);
     const lastDate = kind === 'job' ? (c.lastDate || c.listLastDate || '') : plusDays(c.firstSeen, 30);
     if (lastDate && lastDate < today) { c.waiting = false; continue; }
@@ -194,12 +206,13 @@ export async function scanAggregators({pages, cache, fetchPage, official = [], t
     if (official.some((o) => (officialUrl && o.officialUrl === officialUrl) || (sameJob(o.title, title) && (!lastDate || o.lastDate === lastDate)))) continue;
     const twin = out.find((o) => (c.pdf && o.pdfUrl === c.pdf) || (sameJob(o.title, title) && o.lastDate === lastDate));
     if (twin) { if (!twin.via.includes(c.host)) twin.via.push(c.host); continue; }
-    const region = ASSAMY.test(title) ? 'assam' : 'india';   // the place in the notice, not the website that listed it
+    const state = c.state || stateOf(title);
+    const region = state === 'Assam' || ASSAMY.test(title) ? 'assam' : 'india';   // the place in the notice, not the website that listed it
     const live = reasons.length === 0;
     const trust = live ? trustScore({officialUrl, officialHasTitle: true, sources: [], lastDate, sector}, nowMs) : {score: 50, level: 'check', reason: reasons.map((r) => REASONS[r]).join(' · ')};
     out.push({id: idOf(postUrl), org: orgOf(title), region, sector, qualification: '', addedAt: c.firstSeen, title, officialUrl, lastDate, kind,
       trust: live && trust.level === 'reject' ? {score: 50, level: 'check', reason: trust.reason} : trust,
-      status: live ? 'live' : 'waiting', reasons, via: [c.host], postUrl, pdfUrl: c.pdf || '', siteUrl: c.site || '', applyUrl: c.apply || ''});
+      state: region === 'assam' ? 'Assam' : state, status: live ? 'live' : 'waiting', reasons, via: [c.host], postUrl, pdfUrl: c.pdf || '', siteUrl: c.site || '', applyUrl: c.apply || ''});
   }
   return out;
 }
