@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T07:14:43.853Z",
+ "at": "2026-12-20T09:31:46.048Z",
  "review": [
   {
    "id": "db225e5c611066a6",
@@ -519,7 +519,7 @@
   {
    "id": "f5d11cdcbb2f3bca",
    "org": "AVFCCL",
-   "region": "india",
+   "region": "assam",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
@@ -532,7 +532,7 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Assam",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
@@ -1399,7 +1399,7 @@
    "addedAt": "2026-12-19",
    "title": "City Union Bank Chief Compliance Officer Recruitment 2026 – Apply Online",
    "officialUrl": "https://cityunionbank.bank.in/",
-   "lastDate": "2027-01-10",
+   "lastDate": "2027-01-11",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -1419,36 +1419,6 @@
    "pdfUrl": "",
    "siteUrl": "https://cityunionbank.bank.in/",
    "applyUrl": "https://forms.zohopublic.in/anishjagan1991gm1/form/CITYUNIONBANKCCOJOBAPPLICATIONFORM/formperma/gXHCaGRVYHbfgzZZy6aJRCjXS9ZBdAR1rCSfrQzPW7k"
-  },
-  {
-   "id": "cef1e6f30de72dc1",
-   "org": "BOBCAPS Business Development Manager",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "BOBCAPS Business Development Manager Recruitment 2026 - Apply Online",
-   "officialUrl": "",
-   "lastDate": "2027-01-18",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official website link not found"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "NO_OFFICIAL_LINK"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/bobcaps-business-development-manager-recruitment-2026-apply-online-3052484",
-   "pdfUrl": "",
-   "siteUrl": "",
-   "applyUrl": ""
   },
   {
    "id": "0b77137610b53503",
@@ -1705,33 +1675,6 @@
    "pdfUrl": "",
    "siteUrl": "https://coconutboard.gov.in/",
    "applyUrl": "https://www.coconutboard.in/CDBREC2026/Login.aspx"
-  },
-  {
-   "id": "f8108df18d06c057",
-   "org": "BIRAC Associate Consultant",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "BIRAC Associate Consultant Recruitment 2026 – Apply Online",
-   "officialUrl": "https://birac.nic.in/webcontent/1797246387_AC_Biomanufacturing.pdf",
-   "lastDate": "2027-01-11",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/birac-associate-consultant-recruitment-2026-apply-online-3090610",
-   "pdfUrl": "https://birac.nic.in/webcontent/1797246387_AC_Biomanufacturing.pdf",
-   "siteUrl": "https://birac.nic.in/",
-   "applyUrl": ""
   },
   {
    "id": "df01215a7a0108c4",
@@ -3154,6 +3097,36 @@
    "applyUrl": "https://sewayojan.up.nic.in/IEP/Login.aspx"
   },
   {
+   "id": "eecde269c4884f98",
+   "org": "NIELIT CCC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "NIELIT CCC Exam 2026 Apply Online Form for Course on Computer Concepts CCC",
+   "officialUrl": "https://student.nielit.gov.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/nielit-ccc-online-form/",
+   "pdfUrl": "",
+   "siteUrl": "https://student.nielit.gov.in/",
+   "applyUrl": "https://student.nielit.gov.in/CAND/CertificateRegistration.aspx?qs=XhKiZ9Tp1NEo8Y+yOzlb6G6IUX8CzY7S81jz99mCt8GPB/ixGvOPVaNggbU53Sxu"
+  },
+  {
    "id": "dbb2f2cb65827909",
    "org": "India Post Gramin Dak Sevaks GDS",
    "region": "india",
@@ -3446,6 +3419,154 @@
    "pdfUrl": "https://ugcnet.nta.ac.in/images/public-notice-for-extension-of-dates-for-ugc-net-june-2025.pdf",
    "siteUrl": "https://ugcnet.nta.ac.in/",
    "applyUrl": "https://ugcnetjun2025.ntaonline.in/"
+  },
+  {
+   "id": "9d60f8b57dcbe765",
+   "org": "Indian Oil Corporation Ltd IOCL Marketing Division Trade, Te",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Indian Oil Corporation Ltd IOCL Marketing Division Trade, Technical and Graduate Apprentices 2025 Apply Online for 200 Post",
+   "officialUrl": "https://iocl.com/admin/img/Apprenticeships/Files/1f9855aa5b064d028949d1bc7d81f6e1.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/iocl-apprentices-mar25/",
+   "pdfUrl": "https://iocl.com/admin/img/Apprenticeships/Files/1f9855aa5b064d028949d1bc7d81f6e1.pdf",
+   "siteUrl": "https://iocl.com/latest-job-opening",
+   "applyUrl": "https://nr.ioclmd.in/"
+  },
+  {
+   "id": "161998c585ef691d",
+   "org": "Northern Coalfields Limited NCL ITI / Diploma / Graduate App",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Northern Coalfields Limited NCL ITI / Diploma / Graduate Apprentices 2025 Merit List / Result for 1765 Post",
+   "officialUrl": "https://www.nclcil.in/",
+   "lastDate": "2027-01-18",
+   "kind": "result",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/ncl-cil-apprentices-mar25/",
+   "pdfUrl": "",
+   "siteUrl": "https://www.nclcil.in/",
+   "applyUrl": "https://nclapprentice.cmpdi.co.in/OurPeople/OnlineApplications/onlineregistration.php"
+  },
+  {
+   "id": "c9a069aa07a01ad7",
+   "org": "IFFCO Agriculture Graduate Trainee AGT",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "IFFCO Agriculture Graduate Trainee AGT Recruitment 2025 Apply Online Form",
+   "officialUrl": "https://www.iffco.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/iffco-agt-mar25/",
+   "pdfUrl": "",
+   "siteUrl": "https://www.iffco.in/",
+   "applyUrl": "https://agt.iffco.in/"
+  },
+  {
+   "id": "bdc5bb92f540d516",
+   "org": "Dedicated Freight Corridor Corporation of India DFCCIL",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Dedicated Freight Corridor Corporation of India DFCCIL Admit Card 2026",
+   "officialUrl": "https://dfccil.com/upload/PET-schedule-notice-with-annexures_XG8J.pdf",
+   "lastDate": "2027-01-18",
+   "kind": "admit",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/dfccil-various-01-2025/",
+   "pdfUrl": "https://dfccil.com/upload/PET-schedule-notice-with-annexures_XG8J.pdf",
+   "siteUrl": "https://dfccil.com/",
+   "applyUrl": "https://dfccil.com/upload/Result-for-the-post-of-Exec-Civil_ZM8K.pdf"
+  },
+  {
+   "id": "cd8da157f3ef1d3c",
+   "org": "BSEB Bihar Sakshamta Pariksha III",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "BSEB Bihar Sakshamta Pariksha III Exam 2025 Apply Online Form",
+   "officialUrl": "https://bceceboard.bihar.gov.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/bseb-sakshamta-phase3/",
+   "pdfUrl": "",
+   "siteUrl": "https://bceceboard.bihar.gov.in/",
+   "applyUrl": "https://www.bsebsakshamta.com/login"
   },
   {
    "id": "af21382b376287a5",
@@ -3965,8 +4086,8 @@
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://joinindianarmy.nic.in/: HTTP 503",
+  "https://sbi.co.in/web/careers/current-openings: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: sbi.co.in:443, timeout: 10000ms)",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://iocl.com/Latest-Job-Opening: HTTP 307",
-  "https://www.sarkariresult.com/2026/nielit-ccc-online-form/: HTTP 502"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
 }
