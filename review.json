@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T15:32:27.827Z",
+ "at": "2026-12-20T07:14:43.853Z",
  "review": [
   {
    "id": "db225e5c611066a6",
@@ -290,6 +290,186 @@
    "status": "live"
   },
   {
+   "id": "dbefac8f0f8c770d",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Engagement of specialist cadre officer on fixed term employment basis",
+   "officialUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-33/apply",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "a0a6ada3c96ca890",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Recruitment of specialist cadre officer on fixed term employment basis",
+   "officialUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "c1d85247351a2795",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Recruitment of specialist cadre officer on regular basis",
+   "officialUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "lastDate": "2026-12-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "64366b717c98b9f4",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Preliminary exam result — RECRUITMENT OF JUNIOR ASSOCIATES",
+   "officialUrl": "https://sbi.bank.in/web/careers/japre-results-2026",
+   "kind": "result",
+   "lastDate": "2027-01-19",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "1e8e40368c153bdd",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Download call letter for interview — RECRUITMENT OF SPECIALIST CADRE OFFICER ON REGULAR BASIS FOR THE POST OF BANK MEDICAL OFFICER",
+   "officialUrl": "https://sbi.co.in/web/careers/current-openings",
+   "kind": "admit",
+   "lastDate": "2027-01-19",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "0d6672db9eec924a",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Preliminary examination result — RECRUITMENT OF PROBATIONARY OFFICERS",
+   "officialUrl": "https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-19",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "9e5612cf36583deb",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Main examination result — RECRUITMENT OF PROBATIONARY OFFICERS",
+   "officialUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-19",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "bd1dd2621a4eda96",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Notification . THE LINK FOR DOWNLOADING THE INTERVIEW CALL LETTERS WILL BE MADE AVAILABLE SHORTLY -->",
+   "officialUrl": "https://sbi.co.in/webfiles/uploads/files_2627/11/Biodata_Form_for_PO.pdf",
+   "kind": "admit",
+   "lastDate": "2027-01-19",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "fca4bc4ca9bf3b96",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Preliminary exam result — RECRUITMENT OF PROBATIONARY OFFICERS",
+   "officialUrl": "https://sbi.co.in/web/careers/po-pre-result-2025",
+   "kind": "result",
+   "lastDate": "2027-01-19",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "d49fc30d156b5bb1",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Main exam result — RECRUITMENT OF PROBATIONARY OFFICERS",
+   "officialUrl": "https://sbi.co.in/documents/77530/52947104/SBIPO2025-Main-WTRESULT-15+columns.pdf/40d26751-4e5a-cef0-4dee-6f621893a3c9?t=1762423400237",
+   "kind": "result",
+   "lastDate": "2027-01-19",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
    "id": "f5fa17f4f346c70d",
    "org": "Oil India",
    "region": "assam",
@@ -310,7 +490,7 @@
   {
    "id": "39442a2fcabb2385",
    "org": "Indian Navy 10+2 Cadet Entry Scheme 2027",
-   "region": "assam",
+   "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
@@ -323,6 +503,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -338,7 +519,7 @@
   {
    "id": "f5d11cdcbb2f3bca",
    "org": "AVFCCL",
-   "region": "assam",
+   "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
@@ -351,6 +532,7 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
@@ -381,6 +563,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "Assam",
    "status": "live",
    "reasons": [],
    "via": [
@@ -394,7 +577,7 @@
   {
    "id": "096999a0bd558b0d",
    "org": "Land Record Assistant (LRA)",
-   "region": "assam",
+   "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
@@ -407,6 +590,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -433,6 +617,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "Assam",
    "status": "live",
    "reasons": [],
    "via": [
@@ -446,7 +631,7 @@
   {
    "id": "85202f5ad6a79baa",
    "org": "UPSC NDA & NA I",
-   "region": "assam",
+   "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
@@ -459,13 +644,15 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.assamcareer.com",
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.assamcareer.com/2021/06/upsc-nda.html",
    "pdfUrl": "",
@@ -488,6 +675,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "Assam",
    "status": "live",
    "reasons": [],
    "via": [
@@ -515,6 +703,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "Assam",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -532,7 +721,7 @@
   {
    "id": "366d03f8e3e010c7",
    "org": "DUIET",
-   "region": "assam",
+   "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
@@ -545,6 +734,7 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
@@ -560,7 +750,7 @@
   {
    "id": "2ed7138e864e386d",
    "org": "ASRB ICAR",
-   "region": "assam",
+   "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
@@ -573,6 +763,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -601,6 +792,7 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
+   "state": "Assam",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
@@ -629,6 +821,7 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "Assam",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
@@ -657,6 +850,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official website link not found · Private company / school: owner check"
    },
+   "state": "Assam",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -687,6 +881,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "Assam",
    "status": "live",
    "reasons": [],
    "via": [
@@ -714,6 +909,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "Assam",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -730,7 +926,7 @@
   {
    "id": "f540fa8b849cc819",
    "org": "Ascending ACS Senior Secondary School",
-   "region": "assam",
+   "region": "india",
    "sector": "private",
    "qualification": "",
    "addedAt": "2026-12-19",
@@ -743,6 +939,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official website link not found · Private company / school: owner check"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -760,7 +957,7 @@
   {
    "id": "40e4627f2d587833",
    "org": "RRB NTPC Graduate Level",
-   "region": "assam",
+   "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
@@ -773,6 +970,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -786,7 +984,7 @@
   {
    "id": "ba765ca415ef1939",
    "org": "Export-Import Bank of India",
-   "region": "assam",
+   "region": "india",
    "sector": "bank",
    "qualification": "",
    "addedAt": "2026-12-19",
@@ -799,11 +997,13 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
     "www.assamcareer.com",
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.assamcareer.com/2020/12/export-import-bank-of-india-recruitment.html",
    "pdfUrl": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf",
@@ -826,6 +1026,7 @@
     "level": "check",
     "reason": "Last date not found · Official notification PDF not found"
    },
+   "state": "Assam",
    "status": "waiting",
    "reasons": [
     "NO_LAST_DATE",
@@ -855,10 +1056,12 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/ippb-recruitment-2026-apply-online-for-285-assistant-manager-junior-associate-posts-3092278",
    "pdfUrl": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
@@ -881,6 +1084,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -910,12 +1114,14 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/dccb-appraiser-recruitment-2026-3092095",
    "pdfUrl": "https://visakhapatnamdccb.bank.in/api/uploads/notifications/20261218084501_6fe56810_Post_of_Appraisers_in_the_DCCB.pdf",
@@ -938,6 +1144,7 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
@@ -948,6 +1155,62 @@
    "postUrl": "https://www.freejobalert.com/articles/nhb-recruitment-2026-general-manager-and-assistant-general-manager-3092077",
    "pdfUrl": "https://www.nhb.org.in/wp-content/uploads/2026/12/Advertisement-on-deputation.docx.pdf",
    "siteUrl": "https://www.nhb.org.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "f26bcb403679c215",
+   "org": "IICA Research Associate (RBI Research Chair)",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "IICA Research Associate (RBI Research Chair) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://iica.nic.in/Images/Vacancy-2026/Vacancy-Circular-18.12.2026.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iica-research-associate-rbi-research-chair-recruitment-2026-3091863",
+   "pdfUrl": "https://iica.nic.in/Images/Vacancy-2026/Vacancy-Circular-18.12.2026.pdf",
+   "siteUrl": "https://iica.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e0c463b3317e0608",
+   "org": "APCOB Faculty (Cooperative Training Institute)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "APCOB Faculty (Cooperative Training Institute) Recruitment 2026 – Apply Offline for 2 Posts",
+   "officialUrl": "https://apcob.bank.in/wp-content/uploads/2026/12/Notification_CTI_APCOB-DCCBs_-14.12.2026.pdf",
+   "lastDate": "2026-12-21",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/apcob-faculty-cooperative-training-institute-recruitment-2026-3090553",
+   "pdfUrl": "https://apcob.bank.in/wp-content/uploads/2026/12/Notification_CTI_APCOB-DCCBs_-14.12.2026.pdf",
+   "siteUrl": "https://www.apcob.bank.in/",
    "applyUrl": ""
   },
   {
@@ -966,47 +1229,20 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
     "SITE_NOT_IN_APP"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/uco-bank-recruitment-2026-ai-ml-advisor-cyber-security-advisor-3090461",
    "pdfUrl": "",
    "siteUrl": "https://uco.bank.in/",
    "applyUrl": "https://uco.bank.in/"
-  },
-  {
-   "id": "5e0da994822a452f",
-   "org": "RNSB Office Assistant (Trainee)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "RNSB Office Assistant (Trainee) Recruitment 2026 – Apply Online",
-   "officialUrl": "https://jobs.rnsb.bank.in/",
-   "lastDate": "2026-12-19",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/rnsb-office-assistant-trainee-recruitment-2026-3090030",
-   "pdfUrl": "",
-   "siteUrl": "https://jobs.rnsb.bank.in/",
-   "applyUrl": "https://jobs.rnsb.bank.in/"
   },
   {
    "id": "16fc3e7da8a66f75",
@@ -1024,10 +1260,12 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/ippb-cyber-security-expert-recruitment-2026-3087984",
    "pdfUrl": "https://ippbonline.bank.in/documents/20133/133019/1796453898725.pdf",
@@ -1050,12 +1288,14 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/nabfid-chief-executive-officer-ceo-fme-recruitment-2026-3087678",
    "pdfUrl": "https://nabfid.org/uploads/files/JD-CEO-FME-revised-04122026.pdf",
@@ -1078,43 +1318,17 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
    "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
    "siteUrl": "https://www.rbi.org.in/",
    "applyUrl": "https://ibpsreg.ibps.in/rbiocsgaug26/"
-  },
-  {
-   "id": "5d7ea6f786cf007e",
-   "org": "Nagpur DCC Bank Chief Executive Officer",
-   "region": "india",
-   "sector": "bank",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Nagpur DCC Bank Chief Executive Officer Recruitment 2026 – Apply Offline",
-   "officialUrl": "https://nagpurdcc.bank.in/assets/download/Appointment.pdf",
-   "lastDate": "2026-12-19",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/nagpur-dcc-bank-chief-executive-officer-recruitment-2026-3086818",
-   "pdfUrl": "https://nagpurdcc.bank.in/assets/download/Appointment.pdf",
-   "siteUrl": "https://www.nagpurdcc.bank.in/",
-   "applyUrl": ""
   },
   {
    "id": "b8b0286fc58cfbe4",
@@ -1132,12 +1346,14 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/rgb-civil-engineer-consultant-recruitment-2026-3086820",
    "pdfUrl": "https://rgb.bank.in/Documents/20261202_120105am.pdf",
@@ -1160,46 +1376,19 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/union-bank-of-india-chief-risk-officer-cro-recruitment-2026-3086104",
    "pdfUrl": "https://www.unionbankofindia.bank.in/pdf/CRO-Notification-nov-26.pdf",
    "siteUrl": "https://www.unionbankofindia.co.in/",
    "applyUrl": "https://ekam.unionbankofindia.co.in/career"
-  },
-  {
-   "id": "e943f6a91b00b2f6",
-   "org": "CBI-SUAPS",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "CBI-SUAPS Recruitment 2026 – Apply Offline for 3 Faculty, Office Assistant Posts",
-   "officialUrl": "https://centralbank.bank.in/",
-   "lastDate": "2026-12-21",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/cbi-suaps-recruitment-2026-office-assistant-faculty-3086058",
-   "pdfUrl": "",
-   "siteUrl": "https://centralbank.bank.in/",
-   "applyUrl": ""
   },
   {
    "id": "7088907013656aa1",
@@ -1217,6 +1406,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -1246,6 +1436,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official website link not found"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -1275,6 +1466,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1301,6 +1493,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1327,12 +1520,14 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/ecil-recruitment-2026-deputy-general-manager-senior-manager-3092256",
    "pdfUrl": "https://www.ecil.co.in/jobs/Advt_13_2026.pdf",
@@ -1355,6 +1550,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1381,6 +1577,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1407,6 +1604,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1433,6 +1631,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -1463,12 +1662,14 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/mazagon-dock-apprentice-recruitment-2026-27-3091067",
    "pdfUrl": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
@@ -1491,12 +1692,14 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/coconut-development-board-recruitment-2026-apply-online-for-35-group-a-b-and-c-posts-3081351",
    "pdfUrl": "",
@@ -1519,6 +1722,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1545,6 +1749,7 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
@@ -1573,6 +1778,7 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
@@ -1601,6 +1807,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -1630,6 +1837,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -1642,32 +1850,6 @@
    "pdfUrl": "",
    "siteUrl": "https://www.grid-india.in/",
    "applyUrl": "https://grid-india.in/hi/careers/engagement-of-apprentices"
-  },
-  {
-   "id": "03a9b6c81f2aae72",
-   "org": "FIU-IND",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "FIU-IND Recruitment 2026 – Apply Offline for 13 DEO, UDC and More Posts",
-   "officialUrl": "https://fiuindia.gov.in/pdfs/downloads/vacancy04112026.pdf",
-   "lastDate": "2027-01-07",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/fiu-ind-recruitment-2026-apply-offline-for-12-deo-udc-and-more-posts-3079218",
-   "pdfUrl": "https://fiuindia.gov.in/pdfs/downloads/vacancy04112026.pdf",
-   "siteUrl": "https://fiuindia.gov.in/",
-   "applyUrl": ""
   },
   {
    "id": "41ca7401194c805b",
@@ -1685,6 +1867,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1711,6 +1894,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1737,6 +1921,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1763,6 +1948,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -1792,10 +1978,12 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/esic-insurance-medical-officer-grade-ii-recruitment-2027-3088625",
    "pdfUrl": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
@@ -1818,12 +2006,14 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/national-seeds-corporation-trainee-recruitment-2026-3087600",
    "pdfUrl": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
@@ -1846,6 +2036,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1872,6 +2063,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -1901,6 +2093,7 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
@@ -1929,6 +2122,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1955,6 +2149,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -1984,12 +2179,14 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/bsf-deputy-commandant-pilot-rotary-wing-helicopter-recruitment-2027-3087614",
    "pdfUrl": "",
@@ -2012,6 +2209,7 @@
     "level": "high",
     "reason": "Official website"
    },
+   "state": "",
    "status": "live",
    "reasons": [],
    "via": [
@@ -2038,6 +2236,7 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
@@ -2066,6 +2265,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -2095,6 +2295,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official website link not found · Private company / school: owner check"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -2125,6 +2326,7 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
@@ -2135,6 +2337,33 @@
    "postUrl": "https://www.freejobalert.com/articles/sainik-school-korukonda-recruitment-2026-apply-offline-for-2-ldc-craft-workshop-instructor-posts-3090287",
    "pdfUrl": "https://www.sainikschoolkorukonda.org/wp-content/uploads/2026/12/Advt-1.pdf",
    "siteUrl": "https://www.sainikschoolkorukonda.org/",
+   "applyUrl": ""
+  },
+  {
+   "id": "101aa9b67a6fe48b",
+   "org": "ECHS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "ECHS Recruitment 2026 – Apply Offline for 25 Clerk, DEO and More Posts",
+   "officialUrl": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20bhuvneswar.pdf",
+   "lastDate": "2026-12-29",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/echs-recruitment-2026-clerk-deo-peon-3090177",
+   "pdfUrl": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20bhuvneswar.pdf",
+   "siteUrl": "https://www.echs.gov.in/",
    "applyUrl": ""
   },
   {
@@ -2153,6 +2382,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -2182,6 +2412,7 @@
     "level": "check",
     "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
+   "state": "Uttar Pradesh",
    "status": "waiting",
    "reasons": [
     "SITE_NOT_IN_APP"
@@ -2193,14 +2424,1549 @@
    "pdfUrl": "https://rlbcau.ac.in/wp-content/uploads/2026/11/Advt_09_26.pdf",
    "siteUrl": "https://rlbcau.ac.in/",
    "applyUrl": "https://rlbcaurec.samarth.edu.in/"
+  },
+  {
+   "id": "64f3f524e81e7feb",
+   "org": "Bank of Maharashtra Generalist Officers Recruitments 2026 Ap",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Bank of Maharashtra Generalist Officers Recruitments 2026 Apply Online for 500 Post",
+   "officialUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/bom-specialist-officer-dec26/",
+   "pdfUrl": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+   "siteUrl": "https://bankofmaharashtra.bank.in/current-openings",
+   "applyUrl": "https://ibpsreg.ibps.in/bomgeooct26/"
+  },
+  {
+   "id": "70507cd560244839",
+   "org": "Hindustan Urvarak and Rasayan Limited Various Post",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Hindustan Urvarak and Rasayan Limited Various Post Recruitment 2026 Apply Online for 80 Post",
+   "officialUrl": "https://www.hurl.net.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/hurl-various-post-dec26/",
+   "pdfUrl": "",
+   "siteUrl": "https://www.hurl.net.in/",
+   "applyUrl": "https://hrms.hurl.net.in/jobs"
+  },
+  {
+   "id": "f8e34362981aec19",
+   "org": "DRDO Armament Research and Development Establishment",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "DRDO Armament Research and Development Establishment Apprentice Recruitments 2026 Online Form for 105 Post",
+   "officialUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
+   "lastDate": "2027-01-01",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/drdo-arde-apprentice-dec2026/",
+   "pdfUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
+   "siteUrl": "https://www.drdo.gov.in/",
+   "applyUrl": "https://nats.education.gov.in/"
+  },
+  {
+   "id": "2e3e86631d811830",
+   "org": "BEL Ghaziabad Trainee Engineer",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "BEL Ghaziabad Trainee Engineer Recruitment 2026 for 155 Post",
+   "officialUrl": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
+   "lastDate": "2026-12-20",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/bel-trainee-engineer-dec26/",
+   "pdfUrl": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
+   "siteUrl": "https://bel-india.in/job-notifications/",
+   "applyUrl": "https://jobapply.in/BEL2026GZBTETO/"
+  },
+  {
+   "id": "9ca1f9818ec915d7",
+   "org": "Indian Oil Corporation Limited Mathura Refinery",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Indian Oil Corporation Limited Mathura Refinery Apprentice Recruitments 2026 Online Form for 59 Post",
+   "officialUrl": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
+   "lastDate": "2026-12-23",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/",
+   "pdfUrl": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
+   "siteUrl": "https://www.iocl.com/",
+   "applyUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=B0Xxorf6hUGfjbuyZc4E5eckoQ86TsNGiR5hy-Z_UjRUOTFITVBLV1pSTklWSkY5ODdVNzU4U0JMVi4u"
+  },
+  {
+   "id": "cb7a9d27785865a3",
+   "org": "MDNL Various Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "MDNL Various Post Recruitment 2026 Apply Offline for 17 Post",
+   "officialUrl": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
+   "lastDate": "2027-01-08",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/mdnl-various-post-dec2026/",
+   "pdfUrl": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
+   "siteUrl": "https://midhani-india.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "1b2ced882353358a",
+   "org": "Join Indian Coast Guard ICG As Assistant Commandant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Join Indian Coast Guard ICG As Assistant Commandant – General Duty and Technical Batch 2028 Course",
+   "officialUrl": "https://joinindiancoastguard.cdac.in/",
+   "lastDate": "2026-12-27",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/coast-guard-cgcat-2028/",
+   "pdfUrl": "",
+   "siteUrl": "https://joinindiancoastguard.cdac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "c401b501c9b4d7da",
+   "org": "BPSC Exploration and Excavation Officer Assistant Director R",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "BPSC Exploration and Excavation Officer Assistant Director Recruitments 2026 Apply Online",
+   "officialUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
+   "lastDate": "2027-01-22",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/bpsc-assistant-director-27-2026/",
+   "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
+   "siteUrl": "https://bpsc.bihar.gov.in/",
+   "applyUrl": "https://bpsc.bihar.gov.in/"
+  },
+  {
+   "id": "35e006a1bd6658ba",
+   "org": "Indian Oil Corporation Limited Panipat Refinery",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Indian Oil Corporation Limited Panipat Refinery Apprentice Recruitments 2026 Online Form for 324 Post",
+   "officialUrl": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+   "lastDate": "2026-12-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/iocl-apprentice-dec-2026/",
+   "pdfUrl": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+   "siteUrl": "https://www.iocl.com/",
+   "applyUrl": "https://www.apprenticeshipindia.gov.in/"
+  },
+  {
+   "id": "1d2a4e38d8948eb8",
+   "org": "RRC Prayagraj North Central Railway Group C&D",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "RRC Prayagraj North Central Railway Group C&D Recruitment 2026: Apply Online For 08 Post",
+   "officialUrl": "https://rrcpryj.org/wp-content/uploads/2026/12/Employment-Notice-No.-S-GQ_03_2026_27.pdf",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/rrc-ncr-scouts-dec-2026/",
+   "pdfUrl": "https://rrcpryj.org/wp-content/uploads/2026/12/Employment-Notice-No.-S-GQ_03_2026_27.pdf",
+   "siteUrl": "https://rrcpryj.org/",
+   "applyUrl": "https://rrcweb.tech/scouts"
+  },
+  {
+   "id": "6ccc1eb51e7a5601",
+   "org": "Bihar BPSC Associate Professors AP",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Bihar BPSC Associate Professors AP Recruitment 2026 Apply Online for 12 Post",
+   "officialUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
+   "lastDate": "2027-01-21",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/bpsc-asso-prof-advt23-25-2026/",
+   "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
+   "siteUrl": "https://bpsc.bihar.gov.in/",
+   "applyUrl": "https://bpsconline.bihar.gov.in/candidate/login"
+  },
+  {
+   "id": "aacba9aa23e177c2",
+   "org": "Bihar Assistant Government Examiner of Questioned Documents AGEQD",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Bihar Assistant Government Examiner of Questioned Documents AGEQD Recruitment 2026 Apply Online for 06 Post",
+   "officialUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/bpsc-ageqd-advt-22-2026/",
+   "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
+   "siteUrl": "https://bpsc.bihar.gov.in/",
+   "applyUrl": "https://bpsconline.bihar.gov.in/candidate/login"
+  },
+  {
+   "id": "87f47ed3eebf9051",
+   "org": "Railway RRB Station Master CEN 08/2026",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Railway RRB Station Master CEN 08/2026 Recruitment 2026 Exam Date for 1265 Post",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "lastDate": "2027-01-18",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/rrb-station-master-08-26/",
+   "pdfUrl": "",
+   "siteUrl": "https://rrb.indianrailways.gov.in/",
+   "applyUrl": "https://www.rrbapply.gov.in/#/auth/home"
+  },
+  {
+   "id": "9edbd90ca0d69839",
+   "org": "Uttar Pradesh UPESSC UP Head Master (HM)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Uttar Pradesh UPESSC UP Head Master (HM) Recruitment 2026 : Apply Correction / Edit Form 2026 for 1172 Post",
+   "officialUrl": "https://upessc.up.gov.in/Notice/fef9-a140-410b-af7e-cd15.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/upessc-up-headmaster-09-2026/",
+   "pdfUrl": "https://upessc.up.gov.in/Notice/fef9-a140-410b-af7e-cd15.pdf",
+   "siteUrl": "https://upessc.up.gov.in/",
+   "applyUrl": "https://apply.upessc.org/"
+  },
+  {
+   "id": "f1730f76e4498b5e",
+   "org": "SIDBI Assistant Manager",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "SIDBI Assistant Manager Recruitment 2026 : Admit Card for 68 Post",
+   "officialUrl": "https://ibpsreg.ibps.in/sidbimay26/",
+   "lastDate": "2027-01-18",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/sidbi-assistant-manager-nov-2026/",
+   "pdfUrl": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf",
+   "siteUrl": "https://www.sidbi.in/en/careers",
+   "applyUrl": "https://ibpsreg.ibps.in/sidbimay26/"
+  },
+  {
+   "id": "1088f06b432fff16",
+   "org": "Uttar Pradesh UPESSC UP Teacher Eligibility Test UPTET Advt ",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Uttar Pradesh UPESSC UP Teacher Eligibility Test UPTET Advt No 10/2026 : Apply Online for February 2027 Exam",
+   "officialUrl": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
+   "lastDate": "2026-12-23",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/uptet-10-2026-feb27exam/",
+   "pdfUrl": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
+   "siteUrl": "https://upessc.up.gov.in/",
+   "applyUrl": "https://apply.upessc.org/register"
+  },
+  {
+   "id": "791dd74086a91591",
+   "org": "ISRO URSC Technician and Driver",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "ISRO URSC Technician and Driver Recruitment 2026 Exam City Details for 61 Post",
+   "officialUrl": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Dec/NoticeforCBT_17122026.pdf",
+   "lastDate": "2027-01-18",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/isro-ursc-technician-driver-04-26/",
+   "pdfUrl": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Dec/NoticeforCBT_17122026.pdf",
+   "siteUrl": "https://www.isro.gov.in/",
+   "applyUrl": "https://cdn.digialm.com/EForms/configuredHtml/1258/102567/istcBOtjGQvBFFaOvU/Index.html"
+  },
+  {
+   "id": "187cbcb2181f4289",
+   "org": "Indian Railway Delhi Region RRC NR Apprentices",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Indian Railway Delhi Region RRC NR Apprentices Notification 2026 Apply Online for 4651 Post",
+   "officialUrl": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/rrc-nr-delhi-apprentices-nov26/",
+   "pdfUrl": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+   "siteUrl": "https://rrcnr.org/",
+   "applyUrl": "https://app.rrcnr.org/"
+  },
+  {
+   "id": "65be7c800313b801",
+   "org": "NTA CSIR UGC NET June 2026",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "NTA CSIR UGC NET June 2026 Result, with Score Card, E Certificate Download",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/09/20260925968250518.pdf",
+   "lastDate": "2027-01-18",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/nta-csir-net-june2026/",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/09/20260925968250518.pdf",
+   "siteUrl": "https://csirnet.nta.nic.in/",
+   "applyUrl": "https://examinationservices.nic.in/ExamSys26Part2/Root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiVbovgbG6pVEHea7DNFe38E"
+  },
+  {
+   "id": "632a53c15d11dd6e",
+   "org": "Sarkari",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Sarkari Result 2027",
+   "officialUrl": "https://rssb.rajasthan.gov.in/results",
+   "lastDate": "2027-01-18",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/ctet-september-2026/",
+   "pdfUrl": "",
+   "siteUrl": "https://rssb.rajasthan.gov.in/results",
+   "applyUrl": ""
+  },
+  {
+   "id": "c3083629cd8d3f99",
+   "org": "Uttar Pradesh Education Service Selection Commission UPESSC ",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Uttar Pradesh Education Service Selection Commission UPESSC UPHESC Assistant Professor BEd Recruitment 2025, Exam Postponed",
+   "officialUrl": "https://upessc.up.gov.in/Notice/3008-fdb0-4919-f7dd-5bbf.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/upessc-asst-professor-51/",
+   "pdfUrl": "https://upessc.up.gov.in/Notice/3008-fdb0-4919-f7dd-5bbf.pdf",
+   "siteUrl": "https://upessc.up.gov.in/",
+   "applyUrl": "https://bed.upessc.org/otr/"
+  },
+  {
+   "id": "e98bb2fb378d546a",
+   "org": "Uttar Pradesh Teacher Eligibility Test UPESSC UP TET 2026",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Uttar Pradesh Teacher Eligibility Test UPESSC UP TET 2026 Result (Declared), Certificate Download, Certificate, Revised Result",
+   "officialUrl": "https://www.upessc.up.gov.in/Notice/1ed0-7365-4319-a241-ad4b.pdf",
+   "lastDate": "2027-01-18",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/uptet-2026/",
+   "pdfUrl": "https://www.upessc.up.gov.in/Notice/1ed0-7365-4319-a241-ad4b.pdf",
+   "siteUrl": "https://upessc.up.gov.in/",
+   "applyUrl": "https://uptet.upessc.org/otr/"
+  },
+  {
+   "id": "dd748c1830e7e3a0",
+   "org": "Uttar Pradesh UPSRTC Conductor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Uttar Pradesh UPSRTC Conductor Recruitment 2023 Apply Online for Gonda, Bahraich, Balrampur, Shravasti, Basti, Gorakhpur, Deoria, Kushinagar, Maharajganj, Siddharthanagar, Sant Kab",
+   "officialUrl": "https://upsrtc.up.gov.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/upsrtc-conductor/",
+   "pdfUrl": "",
+   "siteUrl": "https://upsrtc.up.gov.in/",
+   "applyUrl": "https://sewayojan.up.nic.in/IEP/login.aspx"
+  },
+  {
+   "id": "63b8be9fd27b2d66",
+   "org": "Indian Army Rally",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Indian Army Rally Recruitment Agniveer, ARO, ZRO, Agniveer Women, Sepoy Pharma, Soldier Technical 2027 Final Result",
+   "officialUrl": "https://joinindianarmy.nic.in/",
+   "lastDate": "2027-01-18",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/army-agniveer-2026/",
+   "pdfUrl": "",
+   "siteUrl": "https://joinindianarmy.nic.in/",
+   "applyUrl": "https://joinindianarmy.nic.in/"
+  },
+  {
+   "id": "65922f18c62e707b",
+   "org": "UPCISB Combined Co-operative Banking and Technical Services ",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "UPCISB Combined Co-operative Banking and Technical Services Various Post Recruitment 2026 Final Result",
+   "officialUrl": "https://upcisb.upsdc.gov.in/",
+   "lastDate": "2027-01-18",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/upcisb-various-post-mar26/",
+   "pdfUrl": "",
+   "siteUrl": "https://upcisb.upsdc.gov.in/",
+   "applyUrl": "https://ibpsreg.ibps.in/upcisbfeb26/"
+  },
+  {
+   "id": "d10b7d52351445bb",
+   "org": "UP Uttar Pradesh State Road Transport Corporation UPSRTC Fem",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "UP Uttar Pradesh State Road Transport Corporation UPSRTC Female Bus Conductor Mahila Parichalak Recruitment 2026 Apply Offline Rojgar Mela",
+   "officialUrl": "https://sewayojan.up.nic.in/IEP/Login.aspx",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/upsrtc-female-conductor/",
+   "pdfUrl": "",
+   "siteUrl": "https://uat.onlineupsrtc.co.in/#/home",
+   "applyUrl": "https://sewayojan.up.nic.in/IEP/Login.aspx"
+  },
+  {
+   "id": "dbb2f2cb65827909",
+   "org": "India Post Gramin Dak Sevaks GDS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "India Post Gramin Dak Sevaks GDS Recruitment 2026 Download Fourth Result / Merit List for 28635 Post",
+   "officialUrl": "https://indiapostgdsonline.gov.in/",
+   "lastDate": "2027-01-18",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/india-post-gds-2026/",
+   "pdfUrl": "",
+   "siteUrl": "https://indiapostgdsonline.gov.in/",
+   "applyUrl": "https://app.indiapost.gov.in/gdscandidate"
+  },
+  {
+   "id": "3b7813ac50484a9c",
+   "org": "AIIMS Nursing Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "AIIMS Nursing Officer Recruitment 2026 Phase 10th Seat Allotment Result 2026",
+   "officialUrl": "https://rrpdocuments.aiimsexams.ac.in/1781415596150-753635682.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20260615%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260615T042005Z&X-Amz-Expires=18000&X-Amz-Signature=a73c19d9b9bd33757073f5c79e4c3763145876d24615b761d9a9ac268d5034f8&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "lastDate": "2027-01-18",
+   "kind": "result",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/aiims-norcet-10th/",
+   "pdfUrl": "https://rrpdocuments.aiimsexams.ac.in/1781415596150-753635682.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20260615%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260615T042005Z&X-Amz-Expires=18000&X-Amz-Signature=a73c19d9b9bd33757073f5c79e4c3763145876d24615b761d9a9ac268d5034f8&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "siteUrl": "https://www.aiimsexams.ac.in/",
+   "applyUrl": "https://aiimsexams.ac.in/otr"
+  },
+  {
+   "id": "5f1d3fd76bb15e84",
+   "org": "Ordnance Factories Yantra India Limited YIL Apprentices 2026 Download",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Ordnance Factories Yantra India Limited YIL Apprentices 2026 Download Result for 3979 Post",
+   "officialUrl": "https://recruit-gov.com/",
+   "lastDate": "2027-01-18",
+   "kind": "result",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/yil-apprentices-feb26/",
+   "pdfUrl": "",
+   "siteUrl": "https://recruit-gov.com/",
+   "applyUrl": "https://www.recruit-gov.com/Yantra2026/new_registration.php"
+  },
+  {
+   "id": "6d0344e60be57184",
+   "org": "Supreme Court of India SCI Law Clerk Cum Research Associates",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Supreme Court of India SCI Law Clerk Cum Research Associates Recruitment 2025 Apply Online for 90 Post",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/01/2026012040.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/sci-law-clerk-jan26/",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/01/2026012040.pdf",
+   "siteUrl": "https://www.sci.gov.in/recruitments/",
+   "applyUrl": "https://www.sci.gov.in/recruitments/"
+  },
+  {
+   "id": "ebe8989a781b414d",
+   "org": "IFFCO Phulpur Trade / Technician Apprentices 2026 Apply",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "IFFCO Phulpur Trade / Technician Apprentices 2026 Apply Online Form",
+   "officialUrl": "https://www.iffco.in/en/careers#careers",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/iffco-phulpur-apprentices/",
+   "pdfUrl": "",
+   "siteUrl": "https://www.iffco.in/en/careers#careers",
+   "applyUrl": "https://appsph.iffco.coop/RECRUIT/Default"
+  },
+  {
+   "id": "043397d37df10c83",
+   "org": "AWES Army School TGT PRT PRT",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "AWES Army School TGT PRT PRT Exam 2025 Apply Online for Online Screening Test OST Registration",
+   "officialUrl": "https://awesindia.com/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/awes-tgt-pgt-prt-june25/",
+   "pdfUrl": "",
+   "siteUrl": "https://awesindia.com/",
+   "applyUrl": "https://awes25.register.smartexams.in/home"
+  },
+  {
+   "id": "6a15c905b89e7f66",
+   "org": "National Capital Region Transport Corporation NCRTC Various Post",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "National Capital Region Transport Corporation NCRTC Various Post Recruitment 2025 Cancelled Notice for 72 Post",
+   "officialUrl": "https://ncrtc.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/ncrtc-various-post-mar25/",
+   "pdfUrl": "",
+   "siteUrl": "https://ncrtc.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2f97901d4fe14a05",
+   "org": "ISRO Scientist / Engineer Electronics, Mechanical and Computer Science",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "ISRO Scientist / Engineer Electronics, Mechanical and Computer Science Recruitment 2025 Apply Online for 63 Post",
+   "officialUrl": "https://www.isro.gov.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/isro-scientist-engineer-apr25/",
+   "pdfUrl": "",
+   "siteUrl": "https://www.isro.gov.in/",
+   "applyUrl": "https://apps.ursc.gov.in/CentralBE-2025/advt.jsp"
+  },
+  {
+   "id": "3a183ec368a3f5b6",
+   "org": "Allahabad University Professor, Assistant Professor and Asso",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Allahabad University Professor, Assistant Professor and Associate Professor Recruitment 2023 Apply Online 539 Post",
+   "officialUrl": "https://allduniv.ac.in/upload/file_collection/Professor_.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/allahabad-university-teaching/",
+   "pdfUrl": "https://allduniv.ac.in/upload/file_collection/Professor_.pdf",
+   "siteUrl": "https://allduniv.ac.in/",
+   "applyUrl": "https://curec.samarth.ac.in/index.php/search/site/university?id=1998ddac1953473251b56f24e40028cc66fd2b33b57927ed331df2c8a9b5cc821044"
+  },
+  {
+   "id": "7587dc4e42dbea52",
+   "org": "NTA UGC NET June 2025 Examination Subject Wise",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "NTA UGC NET June 2025 Examination Subject Wise Exam Date / Schedule",
+   "officialUrl": "https://ugcnet.nta.ac.in/images/public-notice-for-extension-of-dates-for-ugc-net-june-2025.pdf",
+   "lastDate": "2027-01-18",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/nta-ugc-net-june-2025/",
+   "pdfUrl": "https://ugcnet.nta.ac.in/images/public-notice-for-extension-of-dates-for-ugc-net-june-2025.pdf",
+   "siteUrl": "https://ugcnet.nta.ac.in/",
+   "applyUrl": "https://ugcnetjun2025.ntaonline.in/"
+  },
+  {
+   "id": "af21382b376287a5",
+   "org": "GSSC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "GSSC Recruitment 2026 – Apply Online for 32 Food Safety Officer, Veterinary Assistant Posts",
+   "officialUrl": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf",
+   "lastDate": "2027-01-05",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Goa",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gssc-recruitment-2026-veterinary-assistant-food-safety-officer-3090646",
+   "pdfUrl": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf",
+   "siteUrl": "https://gssc.goa.gov.in/",
+   "applyUrl": "https://gssc.goa.gov.in/"
+  },
+  {
+   "id": "c8677ff91cd0f839",
+   "org": "NHPC National Hydroelectric Power Corporation of India",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "NHPC National Hydroelectric Power Corporation of India Apprentice Recruitment 2026: Online Form for 136 Posts",
+   "officialUrl": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797244390_5187.pdf",
+   "lastDate": "2027-01-05",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/nhpc-apprentice-dec-2026/",
+   "pdfUrl": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797244390_5187.pdf",
+   "siteUrl": "https://www.nhpcindia.com/",
+   "applyUrl": "https://intranet.nhpc.in/recruitapp/"
+  },
+  {
+   "id": "aa56c4bbc44e9780",
+   "org": "508 Army Base Workshop Chheoki Prayagraj Recruitments 2026",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "508 Army Base Workshop Chheoki Prayagraj Recruitments 2026 Online Form",
+   "officialUrl": "https://www.apprenticeshipindia.gov.in/",
+   "lastDate": "2026-12-27",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/508-army-base-workshop-2026/",
+   "pdfUrl": "",
+   "siteUrl": "https://www.apprenticeshipindia.gov.in/",
+   "applyUrl": "https://www.apprenticeshipindia.gov.in/"
+  },
+  {
+   "id": "40e9eaf40c474f0a",
+   "org": "HPRCA Fireman & Sub Fire Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "HPRCA Fireman & Sub Fire Officer Recruitment 2026 Apply Online for 232 Post",
+   "officialUrl": "https://hprca.hp.gov.in/homepage",
+   "lastDate": "2027-01-15",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Himachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/hprca-fireman-dec26/",
+   "pdfUrl": "",
+   "siteUrl": "https://hprca.hp.gov.in/homepage",
+   "applyUrl": "https://hprca.hp.gov.in/homepage"
+  },
+  {
+   "id": "3a7761a085850974",
+   "org": "BSEH Haryana Special Teacher Eligibility Test HTET January 2",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "BSEH Haryana Special Teacher Eligibility Test HTET January 2027 Apply Online",
+   "officialUrl": "https://bseh.org.in/uploads/files/1bf94fdcbdbe1e8ba70df683ff3fbbe8.pdf",
+   "lastDate": "2026-12-21",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Haryana",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2027/haryana-special-tet-jan27/",
+   "pdfUrl": "https://bseh.org.in/uploads/files/1bf94fdcbdbe1e8ba70df683ff3fbbe8.pdf",
+   "siteUrl": "https://bseh.org.in/home",
+   "applyUrl": "https://spl.htet2026.org/"
+  },
+  {
+   "id": "52138ead8176132d",
+   "org": "UP Uttar Pradesh Anganwadi Helper Bharti",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "UP Uttar Pradesh Anganwadi Helper Bharti Recruitment 2026 Apply Online District Wise Vacancy Details Ballia, Ghazipur, Raebareli, Sultanpur, Pratapgarh, Jhansi Amroha Mirzapur, Sah",
+   "officialUrl": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/up-anganwadi-helper-june26/",
+   "pdfUrl": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
+   "siteUrl": "https://upanganwadibharti.in/",
+   "applyUrl": "https://upanganwadibharti.in/helper-v2/users/registration.php"
+  },
+  {
+   "id": "ace0f30d349a752b",
+   "org": "Bihar BPSC Agriculture Assistant Director Various Department Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Bihar BPSC Agriculture Assistant Director Various Department Post Recruitment 2026 Apply Online for 147 Post",
+   "officialUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Agriculture-Advt-No.-17-to-21-2026_BPSC-20261126-mj9cbs.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/bpsc-ag-assistant-director-nov26/",
+   "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Agriculture-Advt-No.-17-to-21-2026_BPSC-20261126-mj9cbs.pdf",
+   "siteUrl": "https://bpsc.bihar.gov.in/",
+   "applyUrl": "https://bpsconline.bihar.gov.in/candidate/login"
+  },
+  {
+   "id": "9322af0d1601c8b6",
+   "org": "PGIMER Chandigarh Group B and C",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "PGIMER Chandigarh Group B and C Recruitment 2026 Online Form for 47 Post",
+   "officialUrl": "https://pgimer.edu.in/PGIMER_PORTAL/PGIMERPORTAL/home.jsp",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Chandigarh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/pgimer-group-b-and-c-dec26/",
+   "pdfUrl": "",
+   "siteUrl": "https://pgimer.edu.in/PGIMER_PORTAL/PGIMERPORTAL/home.jsp",
+   "applyUrl": "https://cdn.digialm.com//EForms/configuredHtml/2650/102632/vwDElUAUumcWVrAks8/Index.html"
+  },
+  {
+   "id": "93762471ed6e3cc9",
+   "org": "Bihar Industrial Area Development Authority Various Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Bihar Industrial Area Development Authority Various Post Recruitment 2026 : Apply Form for 92 Post",
+   "officialUrl": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/09-Dec-2026/IMG_c740dc4e-4cf1-4d54-831e-3c78c0174d4e.pdf",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/biada-various-post-dec2026/",
+   "pdfUrl": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/09-Dec-2026/IMG_c740dc4e-4cf1-4d54-831e-3c78c0174d4e.pdf",
+   "siteUrl": "https://biada1.bihar.gov.in/",
+   "applyUrl": "https://biada1.bihar.gov.in/Recruitment/LOGIN.ASPX"
+  },
+  {
+   "id": "7a793f13bbf1a215",
+   "org": "UP Police UPPRPB Constable",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "UP Police UPPRPB Constable Recruitment 2026-27 Apply Online for 2954 Post",
+   "officialUrl": "https://uppbpb.gov.in/Home/Index",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2027/up-police-constable-dec26/",
+   "pdfUrl": "",
+   "siteUrl": "https://uppbpb.gov.in/Home/Index",
+   "applyUrl": "https://www.upprpb.in/"
+  },
+  {
+   "id": "9662afb6c0ffa69f",
+   "org": "Jammu and Kashmir Bank Apprentices Recruitments 2026 Apply O",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Jammu and Kashmir Bank Apprentices Recruitments 2026 Apply Online for 614 Post",
+   "officialUrl": "https://www.apprenticeshipindia.gov.in/",
+   "lastDate": "2026-12-26",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jammu & Kashmir",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/jk-bank-apprentices-2026/",
+   "pdfUrl": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
+   "siteUrl": "https://jkb.bank.in/career",
+   "applyUrl": "https://www.apprenticeshipindia.gov.in/"
+  },
+  {
+   "id": "f96997bcee434eeb",
+   "org": "UP Police Sub Inspector SI & Various Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "UP Police Sub Inspector SI & Various Post Recruitment 2026-27 Apply Online for 1668 Post",
+   "officialUrl": "https://uppbpb.gov.in/Home/Index",
+   "lastDate": "2027-01-04",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2027/up-police-sub-inspector-dec26/",
+   "pdfUrl": "",
+   "siteUrl": "https://uppbpb.gov.in/Home/Index",
+   "applyUrl": "https://www.upprpb.in/"
+  },
+  {
+   "id": "5dda547f7281e973",
+   "org": "Kerala High Court Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Kerala High Court Assistant Recruitment 2026 Online Form for 59 Post",
+   "officialUrl": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment",
+   "lastDate": "2026-12-26",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/kerala-hc-assistant-dec-2026/",
+   "pdfUrl": "",
+   "siteUrl": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment",
+   "applyUrl": "https://hckrecruitment.keralacourts.in/hckrecruitment/Login"
+  },
+  {
+   "id": "5a59f25afeda5f7f",
+   "org": "UPSSSC Combined Lower Subordinate Services Main Examination ",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "UPSSSC Combined Lower Subordinate Services Main Examination 2026 Correction / Edit Form for 1784 Post",
+   "officialUrl": "https://upsssc.gov.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/upsssc-lower-pcs-26-exam-oct26/",
+   "pdfUrl": "",
+   "siteUrl": "https://upsssc.gov.in/",
+   "applyUrl": "https://upsssc.gov.in/AllNotifications.aspx"
+  },
+  {
+   "id": "ef72fdd541e8d5c7",
+   "org": "IIIT Lucknow Teaching & Non Teaching Various Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "IIIT Lucknow Teaching & Non Teaching Various Post Recruitment 2026 Apply Online for 51 Post",
+   "officialUrl": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
+   "lastDate": "2027-01-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/iiit-lucknow-various-post-dec26/",
+   "pdfUrl": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
+   "siteUrl": "https://iiitl.ac.in/",
+   "applyUrl": "https://iiitlnt.samarth.edu.in/index.php/site/login"
+  },
+  {
+   "id": "ef760d4733266d2f",
+   "org": "Uttar Pradesh UPESSC UP Trained Graduate Teacher (TGT Teacher)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "Uttar Pradesh UPESSC UP Trained Graduate Teacher (TGT Teacher) Recruitment 2026 : Exam City Details 2026 for 17735 Post",
+   "officialUrl": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
+   "lastDate": "2027-01-19",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/upessc-up-tgt-07-2026/",
+   "pdfUrl": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
+   "siteUrl": "https://upessc.up.gov.in/",
+   "applyUrl": "https://apply.upessc.org/"
+  },
+  {
+   "id": "713368ae3cb7ee32",
+   "org": "BSEH Haryana Teacher Eligibility Test HTET 2026:",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "BSEH Haryana Teacher Eligibility Test HTET 2026: Admit Card",
+   "officialUrl": "https://htet2026.org/htet2023/Information_Bulletin%20HTET-2026.pdf",
+   "lastDate": "2027-01-19",
+   "kind": "admit",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Haryana",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/haryana-htet-dec2026/",
+   "pdfUrl": "https://htet2026.org/htet2023/Information_Bulletin%20HTET-2026.pdf",
+   "siteUrl": "https://htet2026.org/",
+   "applyUrl": "https://htet2026.org/"
+  },
+  {
+   "id": "04b3aa676109e11a",
+   "org": "UPPSC Assistant Prosecution Officer APO 2025 Pre",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "UPPSC Assistant Prosecution Officer APO 2025 Pre Result, Mains Admit Card 2026 2026",
+   "officialUrl": "https://uppsc.up.nic.in/",
+   "lastDate": "2027-01-19",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2025/uppsc-apo/",
+   "pdfUrl": "",
+   "siteUrl": "https://uppsc.up.nic.in/",
+   "applyUrl": "https://uppsc.up.nic.in/CandidatePages/OTRAppForm/Applicant_OtrAuthentication.aspx?WEqGEem9m0+8Y4tNQqJiNYurmbKsjJR/fgSlThSTh6o=#no-back"
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://joinindianarmy.nic.in/: HTTP 503",
-  "https://sbi.co.in/web/careers/current-openings: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: sbi.bank.in:443, timeout: 10000ms)",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 30180000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://iocl.com/Latest-Job-Opening: HTTP 307"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307",
+  "https://www.sarkariresult.com/2026/nielit-ccc-online-form/: HTTP 502"
  ]
 }
