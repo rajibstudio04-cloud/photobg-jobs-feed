@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T15:30:42.946Z",
+ "at": "2026-12-21T01:59:12.653Z",
  "review": [
   {
    "id": "db225e5c611066a6",
@@ -317,24 +317,6 @@
    "title": "Recruitment of specialist cadre officer on fixed term employment basis",
    "officialUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
    "lastDate": "2026-12-31",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "status": "live"
-  },
-  {
-   "id": "c1d85247351a2795",
-   "org": "State Bank of India",
-   "region": "india",
-   "sector": "bank",
-   "qualification": "",
-   "addedAt": "2026-12-20",
-   "title": "Recruitment of specialist cadre officer on regular basis",
-   "officialUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
-   "lastDate": "2026-12-20",
    "kind": "job",
    "trust": {
     "score": 80,
@@ -982,35 +964,6 @@
    "applyUrl": "https://www.rrbapply.gov.in/#/auth/landing"
   },
   {
-   "id": "ba765ca415ef1939",
-   "org": "Export-Import Bank of India",
-   "region": "india",
-   "sector": "bank",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Export-Import Bank of India Recruitment 2026 – 120 Posts, Online Apply",
-   "officialUrl": "https://ibpsreg.ibps.in/iebmtmnov26/",
-   "lastDate": "2026-12-20",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.assamcareer.com",
-    "www.freejobalert.com",
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.assamcareer.com/2020/12/export-import-bank-of-india-recruitment.html",
-   "pdfUrl": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf",
-   "siteUrl": "https://www.eximbankindia.in/",
-   "applyUrl": "https://ibpsreg.ibps.in/iebmtmnov26/"
-  },
-  {
    "id": "0900f54aa9aef85c",
    "org": "Assam Rifles",
    "region": "assam",
@@ -1399,7 +1352,7 @@
    "addedAt": "2026-12-19",
    "title": "City Union Bank Chief Compliance Officer Recruitment 2026 – Apply Online",
    "officialUrl": "https://cityunionbank.bank.in/",
-   "lastDate": "2027-01-11",
+   "lastDate": "2027-01-09",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -1675,6 +1628,33 @@
    "pdfUrl": "",
    "siteUrl": "https://coconutboard.gov.in/",
    "applyUrl": "https://www.coconutboard.in/CDBREC2026/Login.aspx"
+  },
+  {
+   "id": "f8108df18d06c057",
+   "org": "BIRAC Associate Consultant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "BIRAC Associate Consultant Recruitment 2026 – Apply Online",
+   "officialUrl": "https://birac.nic.in/webcontent/1797246387_AC_Biomanufacturing.pdf",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/birac-associate-consultant-recruitment-2026-apply-online-3090610",
+   "pdfUrl": "https://birac.nic.in/webcontent/1797246387_AC_Biomanufacturing.pdf",
+   "siteUrl": "https://birac.nic.in/",
+   "applyUrl": ""
   },
   {
    "id": "df01215a7a0108c4",
@@ -1964,30 +1944,32 @@
    "applyUrl": "https://www.indiaseeds.com/"
   },
   {
-   "id": "f8b15cb213b7d0e3",
-   "org": "NCPUL Principal Publication Officer",
+   "id": "3174bab359c9ca32",
+   "org": "NIA",
    "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
-   "title": "NCPUL Principal Publication Officer Recruitment 2026 – Apply Offline",
-   "officialUrl": "https://urducouncil.nic.in/sites/default/files/Career/INSTRUCTIONS_PPO.pdf",
-   "lastDate": "2026-12-20",
+   "title": "NIA Recruitment 2026 – Apply Offline for 111 DEO, ASI, Head Constable Posts",
+   "officialUrl": "https://nia.mha.gov.in/",
+   "lastDate": "2026-12-29",
    "kind": "job",
    "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
    },
    "state": "",
-   "status": "live",
-   "reasons": [],
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
    "via": [
     "www.freejobalert.com"
    ],
-   "postUrl": "https://www.freejobalert.com/articles/ncpul-principal-publication-officer-ppo-recruitment-2026-3083545",
-   "pdfUrl": "https://urducouncil.nic.in/sites/default/files/Career/INSTRUCTIONS_PPO.pdf",
-   "siteUrl": "https://urducouncil.nic.in/",
+   "postUrl": "https://www.freejobalert.com/articles/nia-recruitment-2026-apply-offline-for-111-deo-asi-head-constable-posts-3075579",
+   "pdfUrl": "",
+   "siteUrl": "https://nia.mha.gov.in/",
    "applyUrl": ""
   },
   {
@@ -2262,7 +2244,7 @@
    "addedAt": "2026-12-19",
    "title": "Sainik School Korukonda Recruitment 2026 – Apply Offline for 2 LDC, Craft & Workshop Instructor Posts",
    "officialUrl": "https://www.sainikschoolkorukonda.org/wp-content/uploads/2026/12/Advt-1.pdf",
-   "lastDate": "2027-01-02",
+   "lastDate": "2027-01-04",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -2280,33 +2262,6 @@
    "postUrl": "https://www.freejobalert.com/articles/sainik-school-korukonda-recruitment-2026-apply-offline-for-2-ldc-craft-workshop-instructor-posts-3090287",
    "pdfUrl": "https://www.sainikschoolkorukonda.org/wp-content/uploads/2026/12/Advt-1.pdf",
    "siteUrl": "https://www.sainikschoolkorukonda.org/",
-   "applyUrl": ""
-  },
-  {
-   "id": "101aa9b67a6fe48b",
-   "org": "ECHS",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "ECHS Recruitment 2026 – Apply Offline for 25 Clerk, DEO and More Posts",
-   "officialUrl": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20bhuvneswar.pdf",
-   "lastDate": "2026-12-29",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/echs-recruitment-2026-clerk-deo-peon-3090177",
-   "pdfUrl": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20bhuvneswar.pdf",
-   "siteUrl": "https://www.echs.gov.in/",
    "applyUrl": ""
   },
   {
@@ -2454,35 +2409,6 @@
    "applyUrl": "https://nats.education.gov.in/"
   },
   {
-   "id": "2e3e86631d811830",
-   "org": "BEL Ghaziabad Trainee Engineer",
-   "region": "india",
-   "sector": "psu",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "BEL Ghaziabad Trainee Engineer Recruitment 2026 for 155 Post",
-   "officialUrl": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
-   "lastDate": "2026-12-20",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/bel-trainee-engineer-dec26/",
-   "pdfUrl": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
-   "siteUrl": "https://bel-india.in/job-notifications/",
-   "applyUrl": "https://jobapply.in/BEL2026GZBTETO/"
-  },
-  {
    "id": "9ca1f9818ec915d7",
    "org": "Indian Oil Corporation Limited Mathura Refinery",
    "region": "india",
@@ -2594,33 +2520,6 @@
    "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
    "siteUrl": "https://bpsc.bihar.gov.in/",
    "applyUrl": "https://bpsc.bihar.gov.in/"
-  },
-  {
-   "id": "35e006a1bd6658ba",
-   "org": "Indian Oil Corporation Limited Panipat Refinery",
-   "region": "india",
-   "sector": "psu",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Indian Oil Corporation Limited Panipat Refinery Apprentice Recruitments 2026 Online Form for 324 Post",
-   "officialUrl": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
-   "lastDate": "2026-12-20",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/iocl-apprentice-dec-2026/",
-   "pdfUrl": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
-   "siteUrl": "https://www.iocl.com/",
-   "applyUrl": "https://www.apprenticeshipindia.gov.in/"
   },
   {
    "id": "1d2a4e38d8948eb8",
@@ -4081,11 +3980,66 @@
    "pdfUrl": "",
    "siteUrl": "https://uppsc.up.nic.in/",
    "applyUrl": "https://uppsc.up.nic.in/CandidatePages/OTRAppForm/Applicant_OtrAuthentication.aspx?WEqGEem9m0+8Y4tNQqJiNYurmbKsjJR/fgSlThSTh6o=#no-back"
+  },
+  {
+   "id": "2646146a16f2a613",
+   "org": "Guwahati Municipal Corporation",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-21",
+   "title": "Guwahati Municipal Corporation Recruitment – Online Apply for 27 Posts",
+   "officialUrl": "https://gmc.assam.gov.in/sites/default/files/public_utility/Adv%20for%20OA%20GMC.pdf",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Assam",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/01/guwahati-municipal-corporation.html",
+   "pdfUrl": "https://gmc.assam.gov.in/sites/default/files/public_utility/Adv%20for%20OA%20GMC.pdf",
+   "siteUrl": "https://gmc.assam.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2339ba813e00746b",
+   "org": "DRDO CHESS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-21",
+   "title": "DRDO CHESS Apprentice Recruitment 2026 – Apply Offline for 25 Graduate, Technician Apprentice Posts",
+   "officialUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCHESS10122026HI.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/drdo-chess-apprentice-recruitment-2026-apply-offline-for-25-graduate-technician-apprentice-posts-3089453",
+   "pdfUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCHESS10122026HI.pdf",
+   "siteUrl": "https://drdo.gov.in/",
+   "applyUrl": "https://nats.education.gov.in/"
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://joinindianarmy.nic.in/: HTTP 503",
+  "https://sbi.co.in/web/careers/current-openings: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: sbi.co.in:443, timeout: 10000ms)",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
