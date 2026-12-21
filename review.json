@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T06:30:37.989Z",
+ "at": "2026-12-21T09:30:52.246Z",
  "review": [
   {
    "id": "db225e5c611066a6",
@@ -4035,11 +4035,70 @@
    "pdfUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCHESS10122026HI.pdf",
    "siteUrl": "https://drdo.gov.in/",
    "applyUrl": "https://nats.education.gov.in/"
+  },
+  {
+   "id": "4a5df0daacf9e805",
+   "org": "NHM DNH Bio Medical Engineer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-21",
+   "title": "NHM DNH Bio Medical Engineer Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdn.s3waas.gov.in/s35878a7ab84fb43402106c575658472fa/uploads/2026/12/17978306789163.pdf",
+   "lastDate": "2027-01-02",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nhm-dnh-bio-medical-engineer-recruitment-2026-3092428",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s35878a7ab84fb43402106c575658472fa/uploads/2026/12/17978306789163.pdf",
+   "siteUrl": "https://www.dnh.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "1ec5e40ce203734b",
+   "org": "ACMS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-21",
+   "title": "ACMS Recruitment 2026 – Apply Online for 9 Assistant Professor, Senior Resident and More Posts",
+   "officialUrl": "https://www.theacms.in/",
+   "lastDate": "2027-01-15",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/acms-recruitment-2026-assistant-professor-senior-resident-3092480",
+   "pdfUrl": "",
+   "siteUrl": "https://www.theacms.in/",
+   "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://joinindianarmy.nic.in/: HTTP 503",
+  "https://sbi.co.in/web/careers/current-openings: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: sbi.co.in:443, timeout: 10000ms)",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / E0490000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
