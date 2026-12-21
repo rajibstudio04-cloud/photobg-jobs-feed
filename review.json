@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:30:46.413Z",
+ "at": "2026-12-21T15:32:27.258Z",
  "review": [
   {
    "id": "db225e5c611066a6",
@@ -1344,36 +1344,6 @@
    "applyUrl": "https://ekam.unionbankofindia.co.in/career"
   },
   {
-   "id": "7088907013656aa1",
-   "org": "City Union Bank Chief Compliance Officer",
-   "region": "india",
-   "sector": "bank",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "City Union Bank Chief Compliance Officer Recruitment 2026 – Apply Online",
-   "officialUrl": "https://cityunionbank.bank.in/",
-   "lastDate": "2027-01-09",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/city-union-bank-chief-compliance-officer-recruitment-2026-apply-online-3078443",
-   "pdfUrl": "",
-   "siteUrl": "https://cityunionbank.bank.in/",
-   "applyUrl": "https://forms.zohopublic.in/anishjagan1991gm1/form/CITYUNIONBANKCCOJOBAPPLICATIONFORM/formperma/gXHCaGRVYHbfgzZZy6aJRCjXS9ZBdAR1rCSfrQzPW7k"
-  },
-  {
    "id": "0b77137610b53503",
    "org": "UPSC CBI DSP LDCE 2027",
    "region": "india",
@@ -2236,35 +2206,6 @@
    "applyUrl": ""
   },
   {
-   "id": "6dd33a7922b3706e",
-   "org": "Sainik School Korukonda",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Sainik School Korukonda Recruitment 2026 – Apply Offline for 2 LDC, Craft & Workshop Instructor Posts",
-   "officialUrl": "https://www.sainikschoolkorukonda.org/wp-content/uploads/2026/12/Advt-1.pdf",
-   "lastDate": "2027-01-04",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/sainik-school-korukonda-recruitment-2026-apply-offline-for-2-ldc-craft-workshop-instructor-posts-3090287",
-   "pdfUrl": "https://www.sainikschoolkorukonda.org/wp-content/uploads/2026/12/Advt-1.pdf",
-   "siteUrl": "https://www.sainikschoolkorukonda.org/",
-   "applyUrl": ""
-  },
-  {
    "id": "3ca15a815df7654b",
    "org": "Sainik School Tilaiya TGT Hindi",
    "region": "india",
@@ -2273,7 +2214,7 @@
    "addedAt": "2026-12-19",
    "title": "Sainik School Tilaiya TGT Hindi Recruitment 2026 – Walkin",
    "officialUrl": "https://sainikschooltilaiya.org/",
-   "lastDate": "2027-01-03",
+   "lastDate": "2026-12-31",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -4092,11 +4033,42 @@
    "pdfUrl": "",
    "siteUrl": "https://www.theacms.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "df039c323bcc6813",
+   "org": "RPCAU",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-21",
+   "title": "RPCAU Recruitment 2026 – Apply Online for 42 Subject Matter Specialist and SMS Posts",
+   "officialUrl": "https://rpcau.ac.in/wp-content/uploads/2026/12/Detailed-advertisement-along-with-General-instructions-and-qualifications.pdf",
+   "lastDate": "2027-01-18",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rpcau-recruitment-2026-subject-matter-specialist-and-sms-3092709",
+   "pdfUrl": "https://rpcau.ac.in/wp-content/uploads/2026/12/Detailed-advertisement-along-with-General-instructions-and-qualifications.pdf",
+   "siteUrl": "https://www.rpcau.ac.in/",
+   "applyUrl": "https://www.rpcau.ac.in/"
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://joinindianarmy.nic.in/: HTTP 503",
+  "https://sbi.co.in/web/careers/current-openings: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: sbi.co.in:443, timeout: 10000ms)",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 90300000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
