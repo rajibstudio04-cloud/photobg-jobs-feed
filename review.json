@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T06:31:46.477Z",
+ "at": "2026-12-22T09:31:51.322Z",
  "review": [
   {
    "id": "db225e5c611066a6",
@@ -4040,8 +4040,8 @@
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://joinindianarmy.nic.in/: HTTP 503",
-  "https://www.ibps.in/: fetch failed / ECONNRESET / read ECONNRESET",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://iocl.com/Latest-Job-Opening: HTTP 307"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307",
+  "https://www.aai.aero/en/careers/recruitment: fetch failed / ECONNRESET / read ECONNRESET"
  ]
 }
