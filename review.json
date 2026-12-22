@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T12:30:34.119Z",
+ "at": "2026-12-22T15:30:51.334Z",
  "review": [
   {
    "id": "db225e5c611066a6",
@@ -3921,6 +3921,35 @@
    "applyUrl": "https://nats.education.gov.in/"
   },
   {
+   "id": "c530bce4ef7efaaa",
+   "org": "NABARD Grade A Assistant Manager",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-21",
+   "title": "NABARD Grade A Assistant Manager Recruitment 2026 - 158 Posts, Apply from 23 December",
+   "officialUrl": "https://www.nabard.org/",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nabard-grade-a-assistant-manager-recruitment-2026-3092379",
+   "pdfUrl": "",
+   "siteUrl": "https://www.nabard.org/",
+   "applyUrl": "https://www.nabard.org/"
+  },
+  {
    "id": "4a5df0daacf9e805",
    "org": "NHM DNH Bio Medical Engineer",
    "region": "india",
@@ -4035,11 +4064,95 @@
    "pdfUrl": "",
    "siteUrl": "",
    "applyUrl": ""
+  },
+  {
+   "id": "2fca3eb93ea60bbf",
+   "org": "DC Kokrajhar",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-22",
+   "title": "DC Kokrajhar Recruitment 2027 – 25 Posts under Mission Vatsalya",
+   "officialUrl": "https://scps.assam.gov.in/ShowDoc?path=/CMS/NoticeBoard/NoticeBoard_34.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Assam",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/01/dc-kokrajhar-recruitment.html",
+   "pdfUrl": "https://scps.assam.gov.in/ShowDoc?path=/CMS/NoticeBoard/NoticeBoard_34.pdf",
+   "siteUrl": "https://kokrajhar.assam.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "302e7da7bcdb6968",
+   "org": "CRPF Paramedical Staff",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-22",
+   "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
+   "officialUrl": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/crpf-paramedical-staff-recruitment-2027-3093224",
+   "pdfUrl": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+   "siteUrl": "https://rect.crpf.gov.in/",
+   "applyUrl": "https://rect.crpf.gov.in/"
+  },
+  {
+   "id": "8081fb5579e138c8",
+   "org": "CAPF AC GD LDCE",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-22",
+   "title": "CAPF AC GD LDCE Recruitment 2026 - Apply Online For 81 Assistant Commandant Posts",
+   "officialUrl": "https://recruitment.itbpolice.nic.in/",
+   "lastDate": "2027-01-27",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/capf-assistant-commandant-ldce-recruitment-2026-3093178",
+   "pdfUrl": "",
+   "siteUrl": "https://recruitment.itbpolice.nic.in/",
+   "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://joinindianarmy.nic.in/: HTTP 503",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / D0260000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
