@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T03:30:32.944Z",
+ "at": "2026-12-22T06:31:46.477Z",
  "review": [
   {
    "id": "db225e5c611066a6",
@@ -1285,6 +1285,66 @@
    "applyUrl": ""
   },
   {
+   "id": "7088907013656aa1",
+   "org": "City Union Bank Chief Compliance Officer",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "City Union Bank Chief Compliance Officer Recruitment 2026 – Apply Online",
+   "officialUrl": "https://cityunionbank.bank.in/",
+   "lastDate": "2027-01-03",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/city-union-bank-chief-compliance-officer-recruitment-2026-apply-online-3078443",
+   "pdfUrl": "",
+   "siteUrl": "https://cityunionbank.bank.in/",
+   "applyUrl": "https://forms.zohopublic.in/anishjagan1991gm1/form/CITYUNIONBANKCCOJOBAPPLICATIONFORM/formperma/gXHCaGRVYHbfgzZZy6aJRCjXS9ZBdAR1rCSfrQzPW7k"
+  },
+  {
+   "id": "cef1e6f30de72dc1",
+   "org": "BOBCAPS Business Development Manager",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "BOBCAPS Business Development Manager Recruitment 2026 - Apply Online",
+   "officialUrl": "",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official website link not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "NO_OFFICIAL_LINK"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bobcaps-business-development-manager-recruitment-2026-apply-online-3052484",
+   "pdfUrl": "",
+   "siteUrl": "",
+   "applyUrl": ""
+  },
+  {
    "id": "0b77137610b53503",
    "org": "UPSC CBI DSP LDCE 2027",
    "region": "india",
@@ -2126,7 +2186,7 @@
    "addedAt": "2026-12-19",
    "title": "Sainik School Tilaiya TGT Hindi Recruitment 2026 – Walkin",
    "officialUrl": "https://sainikschooltilaiya.org/",
-   "lastDate": "2026-12-31",
+   "lastDate": "2027-01-11",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -2345,7 +2405,7 @@
    "postUrl": "https://www.sarkariresult.com/2026/coast-guard-cgcat-2028/",
    "pdfUrl": "",
    "siteUrl": "https://joinindiancoastguard.cdac.in/",
-   "applyUrl": ""
+   "applyUrl": "https://cdn.digialm.com/EForms/configuredHtml/33239/103262/QeWgJkBzAWo6uP1Blm/Signup.html"
   },
   {
    "id": "c401b501c9b4d7da",
@@ -3975,41 +4035,12 @@
    "pdfUrl": "",
    "siteUrl": "",
    "applyUrl": ""
-  },
-  {
-   "id": "0978b4fbc6236a82",
-   "org": "IDBI Bank Internal Ombudsman, designated as Chief Customer S",
-   "region": "india",
-   "sector": "bank",
-   "qualification": "",
-   "addedAt": "2026-12-22",
-   "title": "IDBI Bank Internal Ombudsman, designated as Chief Customer Service Officer Recruitment 2026 – Apply Online",
-   "officialUrl": "https://www.idbi.bank.in/pdf/careers/Detailed-Advertisement-Internal-Ombudsman.pdf",
-   "lastDate": "2027-01-03",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/idbi-bank-internal-ombudsman-io-designated-as-chief-recruitment-2026-3092777",
-   "pdfUrl": "https://www.idbi.bank.in/pdf/careers/Detailed-Advertisement-Internal-Ombudsman.pdf",
-   "siteUrl": "https://www.idbi.bank.in/",
-   "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://joinindianarmy.nic.in/: HTTP 503",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 240D0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
+  "https://www.ibps.in/: fetch failed / ECONNRESET / read ECONNRESET",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
