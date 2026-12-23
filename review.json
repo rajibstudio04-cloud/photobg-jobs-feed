@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T15:30:51.334Z",
+ "at": "2026-12-23T03:27:12.185Z",
  "review": [
   {
    "id": "db225e5c611066a6",
@@ -290,6 +290,24 @@
    "status": "live"
   },
   {
+   "id": "eab2c3aa13e80d51",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-23",
+   "title": "Engagement of specialist cadre officer on fixed term employment basis",
+   "officialUrl": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-37/apply",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
    "id": "dbefac8f0f8c770d",
    "org": "State Bank of India",
    "region": "india",
@@ -463,9 +481,9 @@
    "lastDate": "2026-12-31",
    "kind": "job",
    "trust": {
-    "score": 90,
+    "score": 80,
     "level": "high",
-    "reason": "Official website + 1 more"
+    "reason": "Official website"
    },
    "status": "live"
   },
@@ -619,21 +637,21 @@
    "addedAt": "2026-12-19",
    "title": "UPSC NDA & NA I Recruitment 2027 – Online Apply for 394 Posts",
    "officialUrl": "https://upsconline.nic.in/",
-   "lastDate": "2026-12-22",
+   "lastDate": "",
    "kind": "job",
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found"
+    "reason": "Last date not found · Official notification PDF not found"
    },
    "state": "",
    "status": "waiting",
    "reasons": [
+    "NO_LAST_DATE",
     "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.assamcareer.com",
-    "www.freejobalert.com",
     "www.sarkariresult.com"
    ],
    "postUrl": "https://www.assamcareer.com/2021/06/upsc-nda.html",
@@ -1285,6 +1303,36 @@
    "applyUrl": ""
   },
   {
+   "id": "1020192d48122a8d",
+   "org": "SBI Rajbhasha Adhikari",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "SBI Rajbhasha Adhikari Recruitment 2026 Notification Out – Apply Online for 21 Posts",
+   "officialUrl": "https://sbi.bank.in/web/careers/current-openings",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com",
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/sbi-rajbhasha-adhikari-recruitment-2026-3085826",
+   "pdfUrl": "",
+   "siteUrl": "https://sbi.bank.in/web/careers/current-openings",
+   "applyUrl": "https://sbi.bank.in/careers/current-openings"
+  },
+  {
    "id": "7088907013656aa1",
    "org": "City Union Bank Chief Compliance Officer",
    "region": "india",
@@ -1293,7 +1341,7 @@
    "addedAt": "2026-12-19",
    "title": "City Union Bank Chief Compliance Officer Recruitment 2026 – Apply Online",
    "officialUrl": "https://cityunionbank.bank.in/",
-   "lastDate": "2027-01-03",
+   "lastDate": "2027-02-20",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -1323,7 +1371,7 @@
    "addedAt": "2026-12-19",
    "title": "BOBCAPS Business Development Manager Recruitment 2026 - Apply Online",
    "officialUrl": "",
-   "lastDate": "2027-01-20",
+   "lastDate": "2027-01-05",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -1569,33 +1617,6 @@
    "pdfUrl": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
    "siteUrl": "https://mazagondock.in/",
    "applyUrl": "https://mazagondock.in/app/mdlapprentice/login.aspx"
-  },
-  {
-   "id": "f8108df18d06c057",
-   "org": "BIRAC Associate Consultant",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "BIRAC Associate Consultant Recruitment 2026 – Apply Online",
-   "officialUrl": "https://birac.nic.in/webcontent/1797246387_AC_Biomanufacturing.pdf",
-   "lastDate": "2027-01-11",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/birac-associate-consultant-recruitment-2026-apply-online-3090610",
-   "pdfUrl": "https://birac.nic.in/webcontent/1797246387_AC_Biomanufacturing.pdf",
-   "siteUrl": "https://birac.nic.in/",
-   "applyUrl": ""
   },
   {
    "id": "df01215a7a0108c4",
@@ -1894,7 +1915,7 @@
    "addedAt": "2026-12-19",
    "title": "NIA Recruitment 2026 – Apply Offline for 111 DEO, ASI, Head Constable Posts",
    "officialUrl": "https://nia.mha.gov.in/",
-   "lastDate": "2026-12-29",
+   "lastDate": "2027-01-30",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -2178,6 +2199,33 @@
    "applyUrl": ""
   },
   {
+   "id": "101aa9b67a6fe48b",
+   "org": "ECHS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "ECHS Recruitment 2026 – Apply Offline for 25 Clerk, DEO and More Posts",
+   "officialUrl": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20bhuvneswar.pdf",
+   "lastDate": "2026-12-29",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/echs-recruitment-2026-clerk-deo-peon-3090177",
+   "pdfUrl": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20bhuvneswar.pdf",
+   "siteUrl": "https://www.echs.gov.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "3ca15a815df7654b",
    "org": "Sainik School Tilaiya TGT Hindi",
    "region": "india",
@@ -2186,7 +2234,7 @@
    "addedAt": "2026-12-19",
    "title": "Sainik School Tilaiya TGT Hindi Recruitment 2026 – Walkin",
    "officialUrl": "https://sainikschooltilaiya.org/",
-   "lastDate": "2027-01-11",
+   "lastDate": "2027-01-03",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -2262,37 +2310,6 @@
    "pdfUrl": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
    "siteUrl": "https://bankofmaharashtra.bank.in/current-openings",
    "applyUrl": "https://ibpsreg.ibps.in/bomgeooct26/"
-  },
-  {
-   "id": "70507cd560244839",
-   "org": "Hindustan Urvarak and Rasayan Limited Various Post",
-   "region": "india",
-   "sector": "psu",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Hindustan Urvarak and Rasayan Limited Various Post Recruitment 2026 Apply Online for 80 Post",
-   "officialUrl": "https://www.hurl.net.in/",
-   "lastDate": "",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Last date not found · Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_LAST_DATE",
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/hurl-various-post-dec26/",
-   "pdfUrl": "",
-   "siteUrl": "https://www.hurl.net.in/",
-   "applyUrl": "https://hrms.hurl.net.in/jobs"
   },
   {
    "id": "f8e34362981aec19",
@@ -2462,6 +2479,35 @@
    "pdfUrl": "https://rrcpryj.org/wp-content/uploads/2026/12/Employment-Notice-No.-S-GQ_03_2026_27.pdf",
    "siteUrl": "https://rrcpryj.org/",
    "applyUrl": "https://rrcweb.tech/scouts"
+  },
+  {
+   "id": "0b1a9418aeb859b2",
+   "org": "UPSC National Defence Academy / NA I",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "UPSC National Defence Academy / NA I Recruitment 2027 Apply Online for 394 Post",
+   "officialUrl": "https://www.upsc.gov.in/home/",
+   "lastDate": "2026-12-24",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2027/upsc-nda-first-2027/",
+   "pdfUrl": "",
+   "siteUrl": "https://www.upsc.gov.in/home/",
+   "applyUrl": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F7b19fe4c-2337-23e3-f13b-1becc8f900e7&response_type=code&scope=openid"
   },
   {
    "id": "6ccc1eb51e7a5601",
@@ -2795,36 +2841,6 @@
    "applyUrl": "https://uptet.upessc.org/otr/"
   },
   {
-   "id": "dd748c1830e7e3a0",
-   "org": "Uttar Pradesh UPSRTC Conductor",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Uttar Pradesh UPSRTC Conductor Recruitment 2023 Apply Online for Gonda, Bahraich, Balrampur, Shravasti, Basti, Gorakhpur, Deoria, Kushinagar, Maharajganj, Siddharthanagar, Sant Kab",
-   "officialUrl": "https://upsrtc.up.gov.in/",
-   "lastDate": "",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Last date not found · Official notification PDF not found"
-   },
-   "state": "Uttar Pradesh",
-   "status": "waiting",
-   "reasons": [
-    "NO_LAST_DATE",
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/upsrtc-conductor/",
-   "pdfUrl": "",
-   "siteUrl": "https://upsrtc.up.gov.in/",
-   "applyUrl": "https://sewayojan.up.nic.in/IEP/login.aspx"
-  },
-  {
    "id": "63b8be9fd27b2d66",
    "org": "Indian Army Rally",
    "region": "india",
@@ -3024,35 +3040,6 @@
    "applyUrl": "https://www.recruit-gov.com/Yantra2026/new_registration.php"
   },
   {
-   "id": "6d0344e60be57184",
-   "org": "Supreme Court of India SCI Law Clerk Cum Research Associates",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Supreme Court of India SCI Law Clerk Cum Research Associates Recruitment 2025 Apply Online for 90 Post",
-   "officialUrl": "https://cdn.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/01/2026012040.pdf",
-   "lastDate": "",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Last date not found"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_LAST_DATE"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/sci-law-clerk-jan26/",
-   "pdfUrl": "https://cdn.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/01/2026012040.pdf",
-   "siteUrl": "https://www.sci.gov.in/recruitments/",
-   "applyUrl": "https://www.sci.gov.in/recruitments/"
-  },
-  {
    "id": "ebe8989a781b414d",
    "org": "IFFCO Phulpur Trade / Technician Apprentices 2026 Apply",
    "region": "india",
@@ -3146,66 +3133,6 @@
    "applyUrl": ""
   },
   {
-   "id": "2f97901d4fe14a05",
-   "org": "ISRO Scientist / Engineer Electronics, Mechanical and Computer Science",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "ISRO Scientist / Engineer Electronics, Mechanical and Computer Science Recruitment 2025 Apply Online for 63 Post",
-   "officialUrl": "https://www.isro.gov.in/",
-   "lastDate": "",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Last date not found · Official notification PDF not found"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_LAST_DATE",
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2025/isro-scientist-engineer-apr25/",
-   "pdfUrl": "",
-   "siteUrl": "https://www.isro.gov.in/",
-   "applyUrl": "https://apps.ursc.gov.in/CentralBE-2025/advt.jsp"
-  },
-  {
-   "id": "3a183ec368a3f5b6",
-   "org": "Allahabad University Professor, Assistant Professor and Asso",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Allahabad University Professor, Assistant Professor and Associate Professor Recruitment 2023 Apply Online 539 Post",
-   "officialUrl": "https://allduniv.ac.in/upload/file_collection/Professor_.pdf",
-   "lastDate": "",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Last date not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_LAST_DATE",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2025/allahabad-university-teaching/",
-   "pdfUrl": "https://allduniv.ac.in/upload/file_collection/Professor_.pdf",
-   "siteUrl": "https://allduniv.ac.in/",
-   "applyUrl": "https://curec.samarth.ac.in/index.php/search/site/university?id=1998ddac1953473251b56f24e40028cc66fd2b33b57927ed331df2c8a9b5cc821044"
-  },
-  {
    "id": "7587dc4e42dbea52",
    "org": "NTA UGC NET June 2025 Examination Subject Wise",
    "region": "india",
@@ -3291,37 +3218,6 @@
    "applyUrl": "https://nclapprentice.cmpdi.co.in/OurPeople/OnlineApplications/onlineregistration.php"
   },
   {
-   "id": "c9a069aa07a01ad7",
-   "org": "IFFCO Agriculture Graduate Trainee AGT",
-   "region": "india",
-   "sector": "psu",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "IFFCO Agriculture Graduate Trainee AGT Recruitment 2025 Apply Online Form",
-   "officialUrl": "https://www.iffco.in/",
-   "lastDate": "",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Last date not found · Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_LAST_DATE",
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2025/iffco-agt-mar25/",
-   "pdfUrl": "",
-   "siteUrl": "https://www.iffco.in/",
-   "applyUrl": "https://agt.iffco.in/"
-  },
-  {
    "id": "bdc5bb92f540d516",
    "org": "Dedicated Freight Corridor Corporation of India DFCCIL",
    "region": "india",
@@ -3379,33 +3275,6 @@
    "pdfUrl": "",
    "siteUrl": "https://bceceboard.bihar.gov.in/",
    "applyUrl": "https://www.bsebsakshamta.com/login"
-  },
-  {
-   "id": "af21382b376287a5",
-   "org": "GSSC",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-20",
-   "title": "GSSC Recruitment 2026 – Apply Online for 32 Food Safety Officer, Veterinary Assistant Posts",
-   "officialUrl": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf",
-   "lastDate": "2027-01-05",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Goa",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/gssc-recruitment-2026-veterinary-assistant-food-safety-officer-3090646",
-   "pdfUrl": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf",
-   "siteUrl": "https://gssc.goa.gov.in/",
-   "applyUrl": "https://gssc.goa.gov.in/"
   },
   {
    "id": "c8677ff91cd0f839",
@@ -3494,36 +3363,6 @@
    "pdfUrl": "",
    "siteUrl": "https://hprca.hp.gov.in/homepage",
    "applyUrl": "https://hprca.hp.gov.in/homepage"
-  },
-  {
-   "id": "52138ead8176132d",
-   "org": "UP Uttar Pradesh Anganwadi Helper Bharti",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-20",
-   "title": "UP Uttar Pradesh Anganwadi Helper Bharti Recruitment 2026 Apply Online District Wise Vacancy Details Ballia, Ghazipur, Raebareli, Sultanpur, Pratapgarh, Jhansi Amroha Mirzapur, Sah",
-   "officialUrl": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
-   "lastDate": "",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Last date not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Uttar Pradesh",
-   "status": "waiting",
-   "reasons": [
-    "NO_LAST_DATE",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/up-anganwadi-helper-june26/",
-   "pdfUrl": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
-   "siteUrl": "https://upanganwadibharti.in/",
-   "applyUrl": "https://upanganwadibharti.in/helper-v2/users/registration.php"
   },
   {
    "id": "ace0f30d349a752b",
@@ -3867,30 +3706,32 @@
    "applyUrl": "https://uppsc.up.nic.in/CandidatePages/OTRAppForm/Applicant_OtrAuthentication.aspx?WEqGEem9m0+8Y4tNQqJiNYurmbKsjJR/fgSlThSTh6o=#no-back"
   },
   {
-   "id": "2646146a16f2a613",
-   "org": "Guwahati Municipal Corporation",
-   "region": "assam",
+   "id": "a28774db3cfe3c2c",
+   "org": "APS Mathura Cantt",
+   "region": "india",
    "sector": "govt",
    "qualification": "",
-   "addedAt": "2026-12-21",
-   "title": "Guwahati Municipal Corporation Recruitment – Online Apply for 27 Posts",
-   "officialUrl": "https://gmc.assam.gov.in/sites/default/files/public_utility/Adv%20for%20OA%20GMC.pdf",
-   "lastDate": "2027-01-11",
+   "addedAt": "2026-12-20",
+   "title": "APS Mathura Cantt Recruitment 2026 – Apply Offline for 6 UDC, LDC and More Posts",
+   "officialUrl": "https://www.apsmathuracantt.edu.in/army-public-school-11-3-2020/pdf/QR%20for%20Adm%20&%20Gp%20D%20Staff.pdf",
+   "lastDate": "2027-01-05",
    "kind": "job",
    "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
-   "state": "Assam",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.assamcareer.com"
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
    ],
-   "postUrl": "https://www.assamcareer.com/2021/01/guwahati-municipal-corporation.html",
-   "pdfUrl": "https://gmc.assam.gov.in/sites/default/files/public_utility/Adv%20for%20OA%20GMC.pdf",
-   "siteUrl": "https://gmc.assam.gov.in/",
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aps-mathura-cantt-recruitment-2026-udc-ldc-driver-3092368",
+   "pdfUrl": "https://www.apsmathuracantt.edu.in/army-public-school-11-3-2020/pdf/QR%20for%20Adm%20&%20Gp%20D%20Staff.pdf",
+   "siteUrl": "https://www.apsmathuracantt.edu.in/",
    "applyUrl": ""
   },
   {
@@ -3919,35 +3760,6 @@
    "pdfUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCHESS10122026HI.pdf",
    "siteUrl": "https://drdo.gov.in/",
    "applyUrl": "https://nats.education.gov.in/"
-  },
-  {
-   "id": "c530bce4ef7efaaa",
-   "org": "NABARD Grade A Assistant Manager",
-   "region": "india",
-   "sector": "bank",
-   "qualification": "",
-   "addedAt": "2026-12-21",
-   "title": "NABARD Grade A Assistant Manager Recruitment 2026 - 158 Posts, Apply from 23 December",
-   "officialUrl": "https://www.nabard.org/",
-   "lastDate": "2027-01-11",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/nabard-grade-a-assistant-manager-recruitment-2026-3092379",
-   "pdfUrl": "",
-   "siteUrl": "https://www.nabard.org/",
-   "applyUrl": "https://www.nabard.org/"
   },
   {
    "id": "4a5df0daacf9e805",
@@ -4112,7 +3924,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.assamcareer.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/crpf-paramedical-staff-recruitment-2027-3093224",
    "pdfUrl": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
@@ -4141,18 +3954,72 @@
     "NO_OFFICIAL_PDF"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/capf-assistant-commandant-ldce-recruitment-2026-3093178",
    "pdfUrl": "",
    "siteUrl": "https://recruitment.itbpolice.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "66e9b93c133a0590",
+   "org": "Supreme Court 130 Junior Court Attendant Posts",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-23",
+   "title": "Supreme Court 130 Junior Court Attendant Posts Admit Card 2026 Released",
+   "officialUrl": "https://main.sci.gov.in/",
+   "lastDate": "2027-01-22",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/07/supreme-court-of-india.html",
+   "pdfUrl": "",
+   "siteUrl": "https://main.sci.gov.in/",
+   "applyUrl": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102788/kPUDLqWekklIXZZ061/Index.html"
+  },
+  {
+   "id": "1c94b586cc63fb93",
+   "org": "South Salmara Mankachar",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-23",
+   "title": "South Salmara Mankachar Recruitment 2027 – 19 Posts @ DCPU & CCI",
+   "officialUrl": "https://southsalmaramankachar.assam.gov.in/sites/default/files/public_utility/Adobe%20Scan%2021%20Dec%202026%20%281%29_compressed.pdf",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Assam",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/07/south-salmara-mankachar.html",
+   "pdfUrl": "https://southsalmaramankachar.assam.gov.in/sites/default/files/public_utility/Adobe%20Scan%2021%20Dec%202026%20%281%29_compressed.pdf",
+   "siteUrl": "https://southsalmaramankachar.assam.gov.in/",
    "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://joinindianarmy.nic.in/: HTTP 503",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / D0260000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
