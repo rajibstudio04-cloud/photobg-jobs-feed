@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T15:52:29.961Z",
+ "at": "2026-12-24T04:04:52.123Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -542,13 +542,49 @@
    "status": "live"
   },
   {
-   "id": "f5fa17f4f346c70d",
+   "id": "a2d85d35c4988027",
+   "org": "IBPS",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "Notification Recruitment Process for CRP-CSA-XVI CRP-CSA-XVI Posted on 23 Dec, 2026 Scores of Online Preliminary Examination for CRP-CSA-XVI",
+   "officialUrl": "https://www.ibps.in/index.php/careers/",
+   "kind": "result",
+   "lastDate": "2027-01-23",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "774dd9a65b97355a",
+   "org": "IBPS",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "Notification Recruitment Process for CRP-CSA-XVI CRP-CSA-XVI Posted on 23 Dec, 2026 Scores of Online Preliminary Examination for CRP-CSA-XVI IBPS Careers Posted",
+   "officialUrl": "https://www.ibps.in/index.php/crp-updates",
+   "kind": "admit",
+   "lastDate": "2027-01-23",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "740935ac6c61458c",
    "org": "Oil India",
    "region": "assam",
    "sector": "psu",
    "qualification": "",
-   "addedAt": "2026-12-18",
-   "title": "Advertisement for Engagement of Contractual Pharmacist and Contractual Public Health Assistant for Field Headquarters",
+   "addedAt": "2026-12-24",
+   "title": "Advertisement for Engagement of Consultant",
    "officialUrl": "https://www.oil-india.com/advertisement-list",
    "lastDate": "2026-12-31",
    "kind": "job",
@@ -1324,7 +1360,7 @@
    "addedAt": "2026-12-19",
    "title": "RGB Civil Engineer Recruitment 2026 – Apply Offline",
    "officialUrl": "https://rgb.bank.in/Documents/20261202_120105am.pdf",
-   "lastDate": "2026-12-23",
+   "lastDate": "2027-01-08",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -1354,7 +1390,7 @@
    "addedAt": "2026-12-19",
    "title": "City Union Bank Chief Compliance Officer Recruitment 2026 – Apply Online",
    "officialUrl": "https://cityunionbank.bank.in/",
-   "lastDate": "2027-01-22",
+   "lastDate": "2026-12-31",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -1459,36 +1495,6 @@
    "pdfUrl": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
    "siteUrl": "https://upsconline.nic.in/",
    "applyUrl": "https://upsconline.nic.in/"
-  },
-  {
-   "id": "287f5b5df001459e",
-   "org": "ECIL",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "ECIL Recruitment 2026 – Apply Online for 20 Deputy General Manager, Senior Manager and More Posts",
-   "officialUrl": "https://www.ecil.co.in/jobs/Advt_13_2026.pdf",
-   "lastDate": "2027-01-08",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com",
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/ecil-recruitment-2026-deputy-general-manager-senior-manager-3092256",
-   "pdfUrl": "https://www.ecil.co.in/jobs/Advt_13_2026.pdf",
-   "siteUrl": "https://www.ecil.co.in/",
-   "applyUrl": "https://www.ecil.co.in/"
   },
   {
    "id": "6e83c937089271c7",
@@ -1825,7 +1831,8 @@
    "reasons": [],
    "via": [
     "www.freejobalert.com",
-    "www.assamcareer.com"
+    "www.assamcareer.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/barc-oces-dgfs-recruitment-2027-3088340",
    "pdfUrl": "https://www.barc.gov.in/careers/vacancy30.pdf",
@@ -1918,45 +1925,15 @@
    "applyUrl": ""
   },
   {
-   "id": "b982dd51ad611960",
-   "org": "National Seeds Corporation Trainee",
-   "region": "india",
-   "sector": "psu",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "National Seeds Corporation Trainee Recruitment 2026 – Apply Online for 177 Management Trainee, Junior Officer and Other Posts",
-   "officialUrl": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
-   "lastDate": "2027-01-08",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com",
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/national-seeds-corporation-trainee-recruitment-2026-3087600",
-   "pdfUrl": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
-   "siteUrl": "https://www.indiaseeds.com/",
-   "applyUrl": "https://www.indiaseeds.com/"
-  },
-  {
-   "id": "c1ee6fc5172a1aa4",
-   "org": "CSIR IGIB Technician",
+   "id": "9fbcc90ab5dd67f2",
+   "org": "CSIR-NPL Multi Tasking Staff",
    "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
-   "title": "CSIR IGIB Technician Recruitment 2026 - Apply Online for 8 RAC and Medical Lab Technician Posts",
-   "officialUrl": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
-   "lastDate": "2026-12-29",
+   "title": "CSIR-NPL Multi Tasking Staff Recruitment 2026 – Apply Offline for 25 Posts",
+   "officialUrl": "https://www.nplindia.in/wp-content/uploads/2026/11/advt_MTS_2026.pdf",
+   "lastDate": "2027-01-05",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -1971,38 +1948,9 @@
    "via": [
     "www.freejobalert.com"
    ],
-   "postUrl": "https://www.freejobalert.com/articles/csir-igib-technician-gr-ii-recruitment-2026-3084038",
-   "pdfUrl": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
-   "siteUrl": "https://www.igib.res.in/",
-   "applyUrl": "https://www.igib.res.in/"
-  },
-  {
-   "id": "3174bab359c9ca32",
-   "org": "NIA",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "NIA Recruitment 2026 – Apply Offline for 111 DEO, ASI, Head Constable Posts",
-   "officialUrl": "https://nia.mha.gov.in/",
-   "lastDate": "2027-01-07",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/nia-recruitment-2026-apply-offline-for-111-deo-asi-head-constable-posts-3075579",
-   "pdfUrl": "",
-   "siteUrl": "https://nia.mha.gov.in/",
+   "postUrl": "https://www.freejobalert.com/articles/csir-npl-multi-tasking-staff-recruitment-2026-3081095",
+   "pdfUrl": "https://www.nplindia.in/wp-content/uploads/2026/11/advt_MTS_2026.pdf",
+   "siteUrl": "https://www.nplindia.in/",
    "applyUrl": ""
   },
   {
@@ -2089,35 +2037,6 @@
    "postUrl": "https://www.freejobalert.com/articles/nesac-recruitment-2026-project-associate-junior-research-fellow-3090561",
    "pdfUrl": "https://nesac.gov.in/assets/resources/2026/12/Recruitment-Advertisement-Bilingual-151226_Final.pdf",
    "siteUrl": "https://nesac.gov.in/category/career/",
-   "applyUrl": ""
-  },
-  {
-   "id": "3614f4604c0c4a9d",
-   "org": "NIFTEM Junior Research Fellow (JRF)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "NIFTEM Junior Research Fellow (JRF) Recruitment 2026 – Apply Online",
-   "officialUrl": "https://niftem.ac.in/storage/careers/openings/ANacO5MtOaiNQJDkiYN0fwLGYISm7Juwu1cWdUUM.pdf",
-   "lastDate": "2027-01-13",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/niftem-junior-research-fellow-jrf-recruitment-2026-3087697",
-   "pdfUrl": "https://niftem.ac.in/storage/careers/openings/ANacO5MtOaiNQJDkiYN0fwLGYISm7Juwu1cWdUUM.pdf",
-   "siteUrl": "https://career.droniftem.com/",
    "applyUrl": ""
   },
   {
@@ -2298,32 +2217,30 @@
    "applyUrl": ""
   },
   {
-   "id": "6dd33a7922b3706e",
-   "org": "Sainik School Korukonda",
+   "id": "101aa9b67a6fe48b",
+   "org": "ECHS",
    "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-19",
-   "title": "Sainik School Korukonda Recruitment 2026 – Apply Offline for 2 LDC, Craft & Workshop Instructor Posts",
-   "officialUrl": "https://www.sainikschoolkorukonda.org/wp-content/uploads/2026/12/Advt-1.pdf",
-   "lastDate": "2027-01-04",
+   "title": "ECHS Recruitment 2026 – Apply Offline for 25 Clerk, DEO and More Posts",
+   "officialUrl": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20bhuvneswar.pdf",
+   "lastDate": "2026-12-29",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com"
    ],
-   "postUrl": "https://www.freejobalert.com/articles/sainik-school-korukonda-recruitment-2026-apply-offline-for-2-ldc-craft-workshop-instructor-posts-3090287",
-   "pdfUrl": "https://www.sainikschoolkorukonda.org/wp-content/uploads/2026/12/Advt-1.pdf",
-   "siteUrl": "https://www.sainikschoolkorukonda.org/",
+   "postUrl": "https://www.freejobalert.com/articles/echs-recruitment-2026-clerk-deo-peon-3090177",
+   "pdfUrl": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20bhuvneswar.pdf",
+   "siteUrl": "https://www.echs.gov.in/",
    "applyUrl": ""
   },
   {
@@ -2469,62 +2386,6 @@
    "pdfUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
    "siteUrl": "https://www.drdo.gov.in/",
    "applyUrl": "https://nats.education.gov.in/"
-  },
-  {
-   "id": "9ca1f9818ec915d7",
-   "org": "Indian Oil Corporation Limited Mathura Refinery",
-   "region": "india",
-   "sector": "psu",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Indian Oil Corporation Limited Mathura Refinery Apprentice Recruitments 2026 Online Form for 59 Post",
-   "officialUrl": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
-   "lastDate": "2026-12-23",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/",
-   "pdfUrl": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
-   "siteUrl": "https://www.iocl.com/",
-   "applyUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=B0Xxorf6hUGfjbuyZc4E5eckoQ86TsNGiR5hy-Z_UjRUOTFITVBLV1pSTklWSkY5ODdVNzU4U0JMVi4u"
-  },
-  {
-   "id": "cb7a9d27785865a3",
-   "org": "MDNL Various Post",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "MDNL Various Post Recruitment 2026 Apply Offline for 17 Post",
-   "officialUrl": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
-   "lastDate": "2027-01-08",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/mdnl-various-post-dec2026/",
-   "pdfUrl": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
-   "siteUrl": "https://midhani-india.in/",
-   "applyUrl": ""
   },
   {
    "id": "1b2ced882353358a",
@@ -2748,33 +2609,6 @@
    "pdfUrl": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf",
    "siteUrl": "https://www.sidbi.in/en/careers",
    "applyUrl": "https://ibpsreg.ibps.in/sidbimay26/"
-  },
-  {
-   "id": "1088f06b432fff16",
-   "org": "Uttar Pradesh UPESSC UP Teacher Eligibility Test UPTET Advt ",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Uttar Pradesh UPESSC UP Teacher Eligibility Test UPTET Advt No 10/2026 : Apply Online for February 2027 Exam",
-   "officialUrl": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
-   "lastDate": "2026-12-23",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Uttar Pradesh",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/uptet-10-2026-feb27exam/",
-   "pdfUrl": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
-   "siteUrl": "https://upessc.up.gov.in/",
-   "applyUrl": "https://apply.upessc.org/register"
   },
   {
    "id": "791dd74086a91591",
@@ -3559,6 +3393,33 @@
    "applyUrl": "https://intranet.nhpc.in/recruitapp/"
   },
   {
+   "id": "71aff62c833cf3bf",
+   "org": "ECIL Various Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-20",
+   "title": "ECIL Various Post Recruitment 2026 Online Form for 27 Post",
+   "officialUrl": "https://ecerecprd01.ecil.gov.in/ecilerec#",
+   "lastDate": "2027-01-08",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/ecil-advt-no-13-14-2026/",
+   "pdfUrl": "https://www.ecil.co.in/jobs/Advt_13_2026.pdf",
+   "siteUrl": "https://www.ecil.co.in/",
+   "applyUrl": "https://ecerecprd01.ecil.gov.in/ecilerec#"
+  },
+  {
    "id": "aa56c4bbc44e9780",
    "org": "508 Army Base Workshop Chheoki Prayagraj Recruitments 2026",
    "region": "india",
@@ -3988,35 +3849,6 @@
    "applyUrl": "https://uppsc.up.nic.in/CandidatePages/OTRAppForm/Applicant_OtrAuthentication.aspx?WEqGEem9m0+8Y4tNQqJiNYurmbKsjJR/fgSlThSTh6o=#no-back"
   },
   {
-   "id": "a28774db3cfe3c2c",
-   "org": "APS Mathura Cantt",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-20",
-   "title": "APS Mathura Cantt Recruitment 2026 – Apply Offline for 6 UDC, LDC and More Posts",
-   "officialUrl": "https://www.apsmathuracantt.edu.in/army-public-school-11-3-2020/pdf/QR%20for%20Adm%20&%20Gp%20D%20Staff.pdf",
-   "lastDate": "2027-01-05",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/aps-mathura-cantt-recruitment-2026-udc-ldc-driver-3092368",
-   "pdfUrl": "https://www.apsmathuracantt.edu.in/army-public-school-11-3-2020/pdf/QR%20for%20Adm%20&%20Gp%20D%20Staff.pdf",
-   "siteUrl": "https://www.apsmathuracantt.edu.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "2646146a16f2a613",
    "org": "Guwahati Municipal Corporation",
    "region": "assam",
@@ -4042,6 +3874,33 @@
    "pdfUrl": "https://gmc.assam.gov.in/sites/default/files/public_utility/Adv%20for%20OA%20GMC.pdf",
    "siteUrl": "https://gmc.assam.gov.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "2339ba813e00746b",
+   "org": "DRDO CHESS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-21",
+   "title": "DRDO CHESS Apprentice Recruitment 2026 – Apply Offline for 25 Graduate, Technician Apprentice Posts",
+   "officialUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCHESS10122026HI.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/drdo-chess-apprentice-recruitment-2026-apply-offline-for-25-graduate-technician-apprentice-posts-3089453",
+   "pdfUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCHESS10122026HI.pdf",
+   "siteUrl": "https://drdo.gov.in/",
+   "applyUrl": "https://nats.education.gov.in/"
   },
   {
    "id": "4a5df0daacf9e805",
@@ -4336,7 +4195,7 @@
    "addedAt": "2026-12-23",
    "title": "SEBI Grade A Recruitment 2026 Notification Out for 184 Posts, Salary Rs. 1.93 Lakh per Month",
    "officialUrl": "https://www.sebi.gov.in/",
-   "lastDate": "2027-01-12",
+   "lastDate": "2027-01-05",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -4424,7 +4283,7 @@
    "addedAt": "2026-12-23",
    "title": "Sainik School Chittorgarh PEM/PTI Cum Matron Recruitment 2026 – Walkin",
    "officialUrl": "https://sschittorgarh.edu.in/SSC_ADM/images/202038ADVERTISEMENT%20FOR%20SCHOOL%20WEBSITE%20-%20WALK-IN-RECRUITMENT-MATRON-10.12.26.pdf",
-   "lastDate": "2027-01-08",
+   "lastDate": "2026-12-31",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -4470,12 +4329,70 @@
    "pdfUrl": "https://caomod.gov.in/storage/circulars/en/PnnTDF5IqS6ropbiD1IE.pdf",
    "siteUrl": "https://caomod.gov.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "f05880f9b686177d",
+   "org": "Ayang Trust",
+   "region": "assam",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "Ayang Trust Recruitment 2027 – Assistant School Lead & English Teacher Posts",
+   "officialUrl": "",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official website link not found · Private company / school: owner check"
+   },
+   "state": "Assam",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "NO_OFFICIAL_LINK",
+    "PRIVATE"
+   ],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2026/05/ayang-trust-recruitment.html",
+   "pdfUrl": "",
+   "siteUrl": "",
+   "applyUrl": ""
+  },
+  {
+   "id": "8b4a8303b61ecfec",
+   "org": "NABARD Assistant Manager Grade A",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "NABARD Assistant Manager Grade A Recruitment 2027 Online Form for 158 Post",
+   "officialUrl": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf?csrt=12790729195479698897",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/nabard-assistant-manager-dec-2026/",
+   "pdfUrl": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf?csrt=12790729195479698897",
+   "siteUrl": "https://www.nabard.org/EngDefault.aspx",
+   "applyUrl": "https://ibpsreg.ibps.in/nabrdamdec26/"
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://joinindianarmy.nic.in/: HTTP 500",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / E0370000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
+  "https://www.nabard.org/careers-notices.aspx: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.nabard.org:443, timeout: 10000ms)",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
