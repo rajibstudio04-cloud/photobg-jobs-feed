@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T14:09:55.284Z",
+ "at": "2026-12-24T15:30:52.637Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -409,9 +409,9 @@
    "lastDate": "2026-12-31",
    "kind": "job",
    "trust": {
-    "score": 80,
+    "score": 90,
     "level": "high",
-    "reason": "Official website"
+    "reason": "Official website + 1 more"
    },
    "status": "live"
   },
