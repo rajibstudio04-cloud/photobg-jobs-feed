@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T04:04:52.123Z",
+ "at": "2026-12-24T14:09:55.284Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -534,42 +534,6 @@
    "officialUrl": "https://sbi.co.in/documents/77530/52947104/SBIPO2025-Main-WTRESULT-15+columns.pdf/40d26751-4e5a-cef0-4dee-6f621893a3c9?t=1762423400237",
    "kind": "result",
    "lastDate": "2027-01-19",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "status": "live"
-  },
-  {
-   "id": "a2d85d35c4988027",
-   "org": "IBPS",
-   "region": "india",
-   "sector": "bank",
-   "qualification": "",
-   "addedAt": "2026-12-24",
-   "title": "Notification Recruitment Process for CRP-CSA-XVI CRP-CSA-XVI Posted on 23 Dec, 2026 Scores of Online Preliminary Examination for CRP-CSA-XVI",
-   "officialUrl": "https://www.ibps.in/index.php/careers/",
-   "kind": "result",
-   "lastDate": "2027-01-23",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "status": "live"
-  },
-  {
-   "id": "774dd9a65b97355a",
-   "org": "IBPS",
-   "region": "india",
-   "sector": "bank",
-   "qualification": "",
-   "addedAt": "2026-12-24",
-   "title": "Notification Recruitment Process for CRP-CSA-XVI CRP-CSA-XVI Posted on 23 Dec, 2026 Scores of Online Preliminary Examination for CRP-CSA-XVI IBPS Careers Posted",
-   "officialUrl": "https://www.ibps.in/index.php/crp-updates",
-   "kind": "admit",
-   "lastDate": "2027-01-23",
    "trust": {
     "score": 80,
     "level": "high",
@@ -4387,11 +4351,210 @@
    "pdfUrl": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf?csrt=12790729195479698897",
    "siteUrl": "https://www.nabard.org/EngDefault.aspx",
    "applyUrl": "https://ibpsreg.ibps.in/nabrdamdec26/"
+  },
+  {
+   "id": "3bcb575057c7e8fc",
+   "org": "BSCB Co-operative Intern",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "BSCB Co-operative Intern Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://biharscb.bank.in/public/uploads/careers/1798096340_1.pdf",
+   "lastDate": "2027-01-15",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bscb-recruitment-2026-co-operative-intern-3093897",
+   "pdfUrl": "https://biharscb.bank.in/public/uploads/careers/1798096340_1.pdf",
+   "siteUrl": "https://biharscb.bank.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "00a5d593db0263c8",
+   "org": "UPSC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "UPSC Recruitment 2026 – Apply Online for 17 Junior Scientific Officer, Veterinary Officer Posts",
+   "officialUrl": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
+   "lastDate": "2027-02-03",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/upsc-recruitment-2026-junior-scientific-officer-and-veterinary-officer-3094120",
+   "pdfUrl": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
+   "siteUrl": "https://upsconline.nic.in/",
+   "applyUrl": "https://upsconline.nic.in/"
+  },
+  {
+   "id": "296dc2f2f5c3a5fc",
+   "org": "OSSC CGL",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "OSSC CGL Recruitment 2026 - 1,133 Group B and C Posts Notification Out",
+   "officialUrl": "https://www.ossc.gov.in/",
+   "lastDate": "2027-01-23",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Odisha",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ossc-cgl-recruitment-2026-3093874",
+   "pdfUrl": "",
+   "siteUrl": "https://www.ossc.gov.in/",
+   "applyUrl": "https://www.ossc.gov.in/"
+  },
+  {
+   "id": "e42d57217cc17b45",
+   "org": "OSSC Assistant Lecturer and Instructor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "OSSC Assistant Lecturer and Instructor Recruitment 2026 - Apply Online for 18 Posts",
+   "officialUrl": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+   "lastDate": "2027-02-07",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Odisha",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ossc-assistant-lecturer-and-instructor-recruitment-2026-3093762",
+   "pdfUrl": "",
+   "siteUrl": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+   "applyUrl": ""
+  },
+  {
+   "id": "f19180ab9bac3c1e",
+   "org": "NMDC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "NMDC Recruitment 2026 - Apply Online from 5 January for 208 Junior Engineer and Junior Associate Posts",
+   "officialUrl": "https://www.nmdc.co.in/cms-admin/Upload/Media_Gallery/a2938fd1dd674da085e347c0b949a69f_20261224143238117.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Chhattisgarh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nmdc-junior-associate-junior-engineer-recruitment-2026-3093980",
+   "pdfUrl": "https://www.nmdc.co.in/cms-admin/Upload/Media_Gallery/a2938fd1dd674da085e347c0b949a69f_20261224143238117.pdf",
+   "siteUrl": "https://www.nmdc.co.in/",
+   "applyUrl": "https://www.nmdc.co.in/careers"
+  },
+  {
+   "id": "23ae6fa9eb283d6a",
+   "org": "NLC Junior Engineer Trainee",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "NLC Junior Engineer Trainee Recruitment 2027 Notification Out – Apply Online for 74 Posts",
+   "officialUrl": "https://www.nlcindia.in/",
+   "lastDate": "2027-01-29",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nlc-junior-engineer-trainee-recruitment-2027-3092407",
+   "pdfUrl": "",
+   "siteUrl": "https://www.nlcindia.in/",
+   "applyUrl": "https://www.nlcindia.in/"
+  },
+  {
+   "id": "942a629449398630",
+   "org": "Indian Navy SSC Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-24",
+   "title": "Indian Navy SSC Officer Recruitment 2027 Notification Out for 270 Posts, Jan 2028 Batch",
+   "officialUrl": "https://www.joinindiannavy.gov.in/files/normalisation.pdf",
+   "lastDate": "2027-02-04",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/indian-navy-ssc-officer-recruitment-2027-3094078",
+   "pdfUrl": "https://www.joinindiannavy.gov.in/files/normalisation.pdf",
+   "siteUrl": "https://www.joinindiannavy.gov.in/",
+   "applyUrl": "https://www.joinindiannavy.gov.in/"
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
-  "https://joinindianarmy.nic.in/: HTTP 500",
   "https://www.nabard.org/careers-notices.aspx: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.nabard.org:443, timeout: 10000ms)",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
