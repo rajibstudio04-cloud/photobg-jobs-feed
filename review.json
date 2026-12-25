@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T01:32:40.938Z",
+ "at": "2026-12-25T03:31:30.150Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -4205,35 +4205,6 @@
    "applyUrl": "https://upsconline.nic.in/"
   },
   {
-   "id": "296dc2f2f5c3a5fc",
-   "org": "OSSC CGL",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-24",
-   "title": "OSSC CGL Recruitment 2026 - 1,133 Group B and C Posts Notification Out",
-   "officialUrl": "https://www.ossc.gov.in/",
-   "lastDate": "2027-01-23",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Odisha",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/ossc-cgl-recruitment-2026-3093874",
-   "pdfUrl": "",
-   "siteUrl": "https://www.ossc.gov.in/",
-   "applyUrl": "https://www.ossc.gov.in/"
-  },
-  {
    "id": "e42d57217cc17b45",
    "org": "OSSC Assistant Lecturer and Instructor",
    "region": "india",
@@ -4380,6 +4351,7 @@
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / DC200000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://www.nabard.org/careers-notices.aspx: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.nabard.org:443, timeout: 10000ms)",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
