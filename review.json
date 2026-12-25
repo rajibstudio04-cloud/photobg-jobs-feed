@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T03:31:30.150Z",
+ "at": "2026-12-25T06:30:52.335Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -4347,11 +4347,235 @@
    "pdfUrl": "",
    "siteUrl": "https://joinindiancoastguard.gov.in/",
    "applyUrl": "https://cdn.digialm.com/EForms/configuredHtml/33239/103262/QeWgJkBzAWo6uP1Blm/Signup.html"
+  },
+  {
+   "id": "3e20597bdc055517",
+   "org": "UPSRTC उत्तर प्रदेश राज्य सड़क परिवहन निगम Bus Conductor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-25",
+   "title": "UPSRTC उत्तर प्रदेश राज्य सड़क परिवहन निगम Bus Conductor Recruitment 2027 : Apply Online for 4087 Post",
+   "officialUrl": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
+   "lastDate": "2027-01-08",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2027/upsrtc-conductor-all-district/",
+   "pdfUrl": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
+   "siteUrl": "https://upsrtc.up.gov.in/",
+   "applyUrl": "https://erp.sugamyatra.up.in/recruitment"
+  },
+  {
+   "id": "b31a13bd9ec3287b",
+   "org": "Naval Dockyard Visakhapatnam",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-25",
+   "title": "Naval Dockyard Visakhapatnam Apprentice Recruitment 2026 Online Form for 320 Post",
+   "officialUrl": "https://indiannavy.gov.in/sites/default/files/2026-12/Advertisement%20for%20Enrollment%20of%20Designated%20Trade%20Apprentices%20at%20Naval%20Dockyard%20Apprentices%20School%2C%20Visakhapatnam%20for%202027-28%20Batch.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/ndv-apprentice-form-dec-2026/",
+   "pdfUrl": "https://indiannavy.gov.in/sites/default/files/2026-12/Advertisement%20for%20Enrollment%20of%20Designated%20Trade%20Apprentices%20at%20Naval%20Dockyard%20Apprentices%20School%2C%20Visakhapatnam%20for%202027-28%20Batch.pdf",
+   "siteUrl": "https://indiannavy.gov.in/content/civilian",
+   "applyUrl": "https://www.apprenticeshipindia.gov.in/"
+  },
+  {
+   "id": "61755f207ff32e05",
+   "org": "Delhi University DU Non Teaching Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-25",
+   "title": "Delhi University DU Non Teaching Post Recruitment 2026Online Form for 112 Post",
+   "officialUrl": "https://www.du.ac.in/",
+   "lastDate": "2027-01-02",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/du-non-teaching-post-dec-2026/",
+   "pdfUrl": "",
+   "siteUrl": "https://www.du.ac.in/",
+   "applyUrl": "https://dunt.uod.ac.in/index.php/site/login"
+  },
+  {
+   "id": "67535590a01b8fa0",
+   "org": "IBPS Specialist Officer (IT, Marketing, Law & Other Post) XVI (16th)",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-25",
+   "title": "IBPS Specialist Officer (IT, Marketing, Law & Other Post) XVI (16th) Recruitment 2026, Score Card",
+   "officialUrl": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-24.12.2026.pdf",
+   "lastDate": "2027-01-24",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/ibps-so-16th-june26/",
+   "pdfUrl": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-24.12.2026.pdf",
+   "siteUrl": "https://www.ibps.in/",
+   "applyUrl": "https://ibpsreg.ibps.in/crpspxvimy26/"
+  },
+  {
+   "id": "0a7e35a21f5fcfa4",
+   "org": "IBPS Probationary Officer / Management Trainees PO / MT-XVI 16th",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-25",
+   "title": "IBPS Probationary Officer / Management Trainees PO / MT-XVI 16th Recruitment 2026 Mains Result",
+   "officialUrl": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
+   "lastDate": "2027-01-24",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/ibps-po-xvi-mt-june26/",
+   "pdfUrl": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
+   "siteUrl": "https://www.ibps.in/",
+   "applyUrl": "https://ibpsreg.ibps.in/crppoxvijun26/index.php"
+  },
+  {
+   "id": "84cbd3e00d0d6eb2",
+   "org": "Indian Navy Short Service Commissions SSC Executive, Educati",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-25",
+   "title": "Indian Navy Short Service Commissions SSC Executive, Education and Technical January 2028 Course ST28 Online Form 2027",
+   "officialUrl": "https://www.joinindiannavy.gov.in/",
+   "lastDate": "2027-02-04",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2027/navy-ssc-officer-st28/",
+   "pdfUrl": "",
+   "siteUrl": "https://www.joinindiannavy.gov.in/",
+   "applyUrl": "https://www.joinindiannavy.gov.in/en/account/account/state"
+  },
+  {
+   "id": "1b5f6eed7510a332",
+   "org": "Allahabad High Court Uttar Pradesh Higher Judicial Service UPHJS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-25",
+   "title": "Allahabad High Court Uttar Pradesh Higher Judicial Service UPHJS Recruitment 2026 Apply Online for 105 Post",
+   "officialUrl": "https://www.allahabadhighcourt.in/event/event_28021_24-12-2026.pdf",
+   "lastDate": "2027-03-15",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/ahc-uphjs-2026/",
+   "pdfUrl": "https://www.allahabadhighcourt.in/event/event_28021_24-12-2026.pdf",
+   "siteUrl": "https://www.allahabadhighcourt.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "aa6e496f19870d13",
+   "org": "Western Railway RRC WR Apprentices",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-25",
+   "title": "Western Railway RRC WR Apprentices Notification 2027 Apply Online for 6473 Post",
+   "officialUrl": "https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf",
+   "lastDate": "2027-01-23",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Maharashtra",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/rrc-wr-apprentices-dec26/",
+   "pdfUrl": "https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf",
+   "siteUrl": "https://www.rrc-wr.com/",
+   "applyUrl": "https://www.rrc-wr.com/tradeapp/Login/index"
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / DC200000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://www.nabard.org/careers-notices.aspx: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.nabard.org:443, timeout: 10000ms)",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
