@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T06:32:14.415Z",
+ "at": "2026-12-26T12:31:46.701Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -2268,6 +2268,35 @@
    "pdfUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
    "siteUrl": "https://www.drdo.gov.in/",
    "applyUrl": "https://nats.education.gov.in/"
+  },
+  {
+   "id": "2d41a2fef3bd1b8f",
+   "org": "Indian Airforce AFCAT 01/2027 Batch",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-19",
+   "title": "Indian Airforce AFCAT 01/2027 Batch Recruitment 2026 Edit / Correction Form for Post",
+   "officialUrl": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
+   "lastDate": "2026-12-27",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2026/airforce-afcat-01-2027/",
+   "pdfUrl": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
+   "siteUrl": "https://afcat.edcil.co.in/index.html",
+   "applyUrl": "https://cdn.digialm.com/EForms/configuredHtml/33192/103253/NGfDzQxPB76GkSLNkx/login.html"
   },
   {
    "id": "1b2ced882353358a",
@@ -4738,11 +4767,40 @@
    "pdfUrl": "",
    "siteUrl": "https://joinindianarmy.nic.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "c8592476e893918e",
+   "org": "LIC HFL Junior Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "LIC HFL Junior Assistant Recruitment 2026 – Apply Online for 16 Posts",
+   "officialUrl": "https://www.lichousing.com/",
+   "lastDate": "2027-01-23",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/lic-hfl-junior-assistant-recruitment-2026-3094354",
+   "pdfUrl": "",
+   "siteUrl": "https://www.lichousing.com/",
+   "applyUrl": "https://www.lichousing.com/"
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
-  "https://www.ibps.in/: fetch failed / ECONNRESET / read ECONNRESET",
   "https://www.nabard.org/careers-notices.aspx: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.nabard.org:443, timeout: 10000ms)",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307"
