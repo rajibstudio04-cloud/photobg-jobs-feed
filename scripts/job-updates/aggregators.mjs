@@ -7,6 +7,7 @@
 import crypto from 'node:crypto';
 import {isOfficialUrl, trustScore} from '../../lib/job-updates.mjs';
 
+const FJA_POST = /^https:\/\/www\.freejobalert\.com\/articles\/[a-z0-9-]+$/i;
 export const AGGREGATORS = Object.freeze([
   {host: 'www.assamcareer.com', name: 'Assam Career', list: 'https://www.assamcareer.com/search?max-results=60', region: 'assam',
     post: /^https:\/\/www\.assamcareer\.com\/20\d{2}\/\d{2}\/[a-z0-9-]+\.html$/i},
@@ -14,6 +15,37 @@ export const AGGREGATORS = Object.freeze([
     post: /^https:\/\/www\.freejobalert\.com\/articles\/[a-z0-9-]+$/i},
   {host: 'www.sarkariresult.com', name: 'Sarkari Result', list: 'https://www.sarkariresult.com/latestjob/', region: 'india',
     post: /^https:\/\/www\.sarkariresult\.com\/20\d{2}\/[a-z0-9-]+\/$/i},
+  // Owner 2026-12-26: every state's own list too (the all-India list rarely shows small-state notices,
+  // e.g. Meghalaya). A post found here is marked with that state if the post itself names none.
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Andhra Pradesh', list: 'https://www.freejobalert.com/ap-government-jobs/', region: 'india', state: 'Andhra Pradesh', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Arunachal Pradesh', list: 'https://www.freejobalert.com/arunachal-pradesh-government-jobs/', region: 'india', state: 'Arunachal Pradesh', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Bihar', list: 'https://www.freejobalert.com/bihar-government-jobs/', region: 'india', state: 'Bihar', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Chhattisgarh', list: 'https://www.freejobalert.com/chhattisgarh-government-jobs/', region: 'india', state: 'Chhattisgarh', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Delhi', list: 'https://www.freejobalert.com/delhi-government-jobs/', region: 'india', state: 'Delhi', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Goa', list: 'https://www.freejobalert.com/goa-government-jobs/', region: 'india', state: 'Goa', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Gujarat', list: 'https://www.freejobalert.com/gujarat-government-jobs/', region: 'india', state: 'Gujarat', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Haryana', list: 'https://www.freejobalert.com/haryana-government-jobs/', region: 'india', state: 'Haryana', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Himachal Pradesh', list: 'https://www.freejobalert.com/hp-government-jobs/', region: 'india', state: 'Himachal Pradesh', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Jammu & Kashmir', list: 'https://www.freejobalert.com/jk-government-jobs/', region: 'india', state: 'Jammu & Kashmir', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Jharkhand', list: 'https://www.freejobalert.com/jharkhand-government-jobs/', region: 'india', state: 'Jharkhand', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Karnataka', list: 'https://www.freejobalert.com/karnataka-government-jobs/', region: 'india', state: 'Karnataka', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Kerala', list: 'https://www.freejobalert.com/kerala-government-jobs/', region: 'india', state: 'Kerala', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Madhya Pradesh', list: 'https://www.freejobalert.com/mp-government-jobs/', region: 'india', state: 'Madhya Pradesh', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Maharashtra', list: 'https://www.freejobalert.com/maharashtra-government-jobs/', region: 'india', state: 'Maharashtra', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Manipur', list: 'https://www.freejobalert.com/manipur-government-jobs/', region: 'india', state: 'Manipur', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Meghalaya', list: 'https://www.freejobalert.com/meghalaya-government-jobs/', region: 'india', state: 'Meghalaya', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Mizoram', list: 'https://www.freejobalert.com/mizoram-government-jobs/', region: 'india', state: 'Mizoram', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Nagaland', list: 'https://www.freejobalert.com/nagaland-government-jobs/', region: 'india', state: 'Nagaland', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Odisha', list: 'https://www.freejobalert.com/odisha-government-jobs/', region: 'india', state: 'Odisha', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Punjab', list: 'https://www.freejobalert.com/punjab-government-jobs/', region: 'india', state: 'Punjab', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Rajasthan', list: 'https://www.freejobalert.com/rajasthan-government-jobs/', region: 'india', state: 'Rajasthan', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Sikkim', list: 'https://www.freejobalert.com/sikkim-government-jobs/', region: 'india', state: 'Sikkim', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Tamil Nadu', list: 'https://www.freejobalert.com/tn-government-jobs/', region: 'india', state: 'Tamil Nadu', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Telangana', list: 'https://www.freejobalert.com/telangana-government-jobs/', region: 'india', state: 'Telangana', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Tripura', list: 'https://www.freejobalert.com/tripura-government-jobs/', region: 'india', state: 'Tripura', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Uttar Pradesh', list: 'https://www.freejobalert.com/up-government-jobs/', region: 'india', state: 'Uttar Pradesh', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert Uttarakhand', list: 'https://www.freejobalert.com/uttarakhand-government-jobs/', region: 'india', state: 'Uttarakhand', post: FJA_POST},
+  {host: 'www.freejobalert.com', name: 'FreeJobAlert West Bengal', list: 'https://www.freejobalert.com/wb-government-jobs/', region: 'india', state: 'West Bengal', post: FJA_POST},
 ]);
 export const REASONS = Object.freeze({
   NO_LAST_DATE: 'Last date not found',
@@ -174,8 +206,8 @@ export async function scanAggregators({pages, cache, fetchPage, official = [], t
     try { html = await fetchPage(agg.list); pages.push({url: agg.list, html}); } catch (e) { errors.push(agg.list + ': ' + String(e.message || e).slice(0, 120)); continue; }
     for (const item of listPosts(html, agg, today)) {
       const c = cache.posts[item.postUrl];
-      if (c) { c.listedAt = today; if (item.listLastDate && !c.listLastDate) c.listLastDate = item.listLastDate; continue; }
-      cache.posts[item.postUrl] = {host: agg.host, region: agg.region, listTitle: item.title, listLastDate: item.listLastDate, firstSeen: today, listedAt: today};
+      if (c) { c.listedAt = today; if (agg.state && !c.hintState) c.hintState = agg.state; if (item.listLastDate && !c.listLastDate) c.listLastDate = item.listLastDate; continue; }
+      cache.posts[item.postUrl] = {host: agg.host, region: agg.region, ...(agg.state ? {hintState: agg.state} : {}), listTitle: item.title, listLastDate: item.listLastDate, firstSeen: today, listedAt: today};
     }
   }
   // 2) Open post pages: never-read first, then waiting ones not read for 12 h. Polite: one at a time.
@@ -206,7 +238,7 @@ export async function scanAggregators({pages, cache, fetchPage, official = [], t
     if (official.some((o) => (officialUrl && o.officialUrl === officialUrl) || (sameJob(o.title, title) && (!lastDate || o.lastDate === lastDate)))) continue;
     const twin = out.find((o) => (c.pdf && o.pdfUrl === c.pdf) || (sameJob(o.title, title) && o.lastDate === lastDate));
     if (twin) { if (!twin.via.includes(c.host)) twin.via.push(c.host); continue; }
-    const state = c.state || stateOf(title);
+    const state = c.state || stateOf(title) || c.hintState || '';
     const region = state === 'Assam' || ASSAMY.test(title) ? 'assam' : 'india';   // the place in the notice, not the website that listed it
     const live = reasons.length === 0;
     const trust = live ? trustScore({officialUrl, officialHasTitle: true, sources: [], lastDate, sector}, nowMs) : {score: 50, level: 'check', reason: reasons.map((r) => REASONS[r]).join(' · ')};
