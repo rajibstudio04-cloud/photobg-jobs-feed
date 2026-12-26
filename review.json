@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T12:31:46.701Z",
+ "at": "2026-12-26T15:39:25.918Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -409,9 +409,9 @@
    "lastDate": "2026-12-31",
    "kind": "job",
    "trust": {
-    "score": 90,
+    "score": 80,
     "level": "high",
-    "reason": "Official website + 1 more"
+    "reason": "Official website"
    },
    "status": "live"
   },
@@ -842,7 +842,8 @@
     "NO_OFFICIAL_PDF"
    ],
    "via": [
-    "www.assamcareer.com"
+    "www.assamcareer.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.assamcareer.com/2021/08/tinsukia.html",
    "pdfUrl": "",
@@ -861,15 +862,13 @@
    "lastDate": "2027-01-04",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "Assam",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.assamcareer.com"
    ],
@@ -1064,7 +1063,7 @@
    "qualification": "",
    "addedAt": "2026-12-19",
    "title": "IPPB Recruitment 2026 – Apply Online for 285 Assistant Manager, Junior Associate Posts",
-   "officialUrl": "https://ibpsreg.ibps.in/ippblmay26/",
+   "officialUrl": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
    "lastDate": "2027-01-10",
    "kind": "job",
    "trust": {
@@ -1072,7 +1071,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Delhi",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1098,13 +1097,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Rajasthan",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com"
@@ -1126,15 +1124,13 @@
    "lastDate": "2026-12-28",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com",
     "www.sarkariresult.com"
@@ -1156,15 +1152,13 @@
    "lastDate": "2027-02-02",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com"
    ],
@@ -1189,7 +1183,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Haryana",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1214,13 +1208,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "West Bengal",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com",
@@ -1243,15 +1236,13 @@
    "lastDate": "2026-12-26",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com",
     "www.sarkariresult.com"
@@ -1273,15 +1264,13 @@
    "lastDate": "2027-01-08",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com",
     "www.sarkariresult.com"
@@ -1305,13 +1294,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Tamil Nadu",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com"
@@ -1474,7 +1462,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Karnataka",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1499,13 +1487,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Arunachal Pradesh",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com",
@@ -1528,15 +1515,13 @@
    "lastDate": "2027-01-06",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "state": "Maharashtra",
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com",
     "www.sarkariresult.com"
@@ -1589,7 +1574,7 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Delhi",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
@@ -1614,15 +1599,13 @@
    "lastDate": "2026-12-26",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "state": "Delhi",
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com"
    ],
@@ -1645,13 +1628,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Haryana",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com"
@@ -1675,13 +1657,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Delhi",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com",
@@ -1732,15 +1713,13 @@
    "lastDate": "2026-12-29",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com",
     "www.sarkariresult.com"
@@ -1766,7 +1745,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Maharashtra",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1820,13 +1799,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Kerala",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com"
@@ -1852,7 +1830,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Delhi",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1905,15 +1883,13 @@
    "lastDate": "2027-01-22",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com"
    ],
@@ -1936,13 +1912,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
    "state": "",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com"
@@ -1964,15 +1939,13 @@
    "lastDate": "2027-07-16",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com"
    ],
@@ -1997,7 +1970,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Meghalaya",
    "status": "live",
    "reasons": [],
    "via": [
@@ -2020,15 +1993,13 @@
    "lastDate": "2027-01-16",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com"
    ],
@@ -2053,7 +2024,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
-   "state": "",
+   "state": "Uttar Pradesh",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -2140,7 +2111,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
-   "state": "",
+   "state": "Telangana",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -2170,7 +2141,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official website link not found · Private company / school: owner check"
    },
-   "state": "",
+   "state": "Karnataka",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -2223,7 +2194,7 @@
    "qualification": "",
    "addedAt": "2026-12-19",
    "title": "Bank of Maharashtra Generalist Officers Recruitments 2026 Apply Online for 500 Post",
-   "officialUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
+   "officialUrl": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
    "lastDate": "2026-12-31",
    "kind": "job",
    "trust": {
@@ -2312,13 +2283,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
    "state": "",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.sarkariresult.com"
@@ -2367,15 +2337,13 @@
    "lastDate": "2026-12-31",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.sarkariresult.com"
    ],
@@ -2562,13 +2530,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Last date not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Last date not found"
    },
    "state": "",
    "status": "waiting",
    "reasons": [
-    "NO_LAST_DATE",
-    "SITE_NOT_IN_APP"
+    "NO_LAST_DATE"
    ],
    "via": [
     "www.sarkariresult.com"
@@ -2841,15 +2808,13 @@
    "lastDate": "2027-01-18",
    "kind": "result",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.sarkariresult.com"
    ],
@@ -2901,14 +2866,13 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Last date not found · Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Last date not found · Official notification PDF not found"
    },
    "state": "",
    "status": "waiting",
    "reasons": [
     "NO_LAST_DATE",
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.sarkariresult.com"
@@ -2963,14 +2927,13 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Last date not found · Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Last date not found · Official notification PDF not found"
    },
    "state": "",
    "status": "waiting",
    "reasons": [
     "NO_LAST_DATE",
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.sarkariresult.com"
@@ -3048,15 +3011,13 @@
    "lastDate": "2027-01-18",
    "kind": "result",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.sarkariresult.com"
    ],
@@ -3077,15 +3038,13 @@
    "lastDate": "2027-01-18",
    "kind": "admit",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.sarkariresult.com"
    ],
@@ -3163,15 +3122,13 @@
    "lastDate": "2027-01-05",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.sarkariresult.com"
    ],
@@ -3309,13 +3266,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
    "state": "Chandigarh",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.sarkariresult.com"
@@ -3389,7 +3345,7 @@
    "qualification": "",
    "addedAt": "2026-12-20",
    "title": "Jammu and Kashmir Bank Apprentices Recruitments 2026 Apply Online for 614 Post",
-   "officialUrl": "https://www.apprenticeshipindia.gov.in/",
+   "officialUrl": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
    "lastDate": "2026-12-26",
    "kind": "job",
    "trust": {
@@ -3451,13 +3407,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
    "state": "Kerala",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.sarkariresult.com"
@@ -3506,15 +3461,13 @@
    "lastDate": "2027-01-31",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "Uttar Pradesh",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.sarkariresult.com"
    ],
@@ -3649,7 +3602,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Telangana",
    "status": "live",
    "reasons": [],
    "via": [
@@ -3729,15 +3682,13 @@
    "lastDate": "2027-01-18",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "Bihar",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com"
    ],
@@ -3819,7 +3770,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Karnataka",
    "status": "live",
    "reasons": [],
    "via": [
@@ -3960,7 +3911,7 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Arunachal Pradesh",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
@@ -3989,7 +3940,7 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Delhi",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
@@ -4016,13 +3967,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Telangana",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com"
@@ -4044,15 +3994,13 @@
    "lastDate": "2027-01-04",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "state": "Rajasthan",
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com"
    ],
@@ -4077,7 +4025,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Delhi",
    "status": "live",
    "reasons": [],
    "via": [
@@ -4158,15 +4106,13 @@
    "lastDate": "2027-01-15",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "Bihar",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com"
    ],
@@ -4191,7 +4137,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Delhi",
    "status": "live",
    "reasons": [],
    "via": [
@@ -4272,15 +4218,13 @@
    "lastDate": "2027-01-25",
    "kind": "job",
    "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
    },
    "state": "Chhattisgarh",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
+   "status": "live",
+   "reasons": [],
    "via": [
     "www.freejobalert.com"
    ],
@@ -4303,13 +4247,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Arunachal Pradesh",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com"
@@ -4335,7 +4278,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Arunachal Pradesh",
    "status": "live",
    "reasons": [],
    "via": [
@@ -4444,13 +4387,12 @@
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
    "state": "",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.sarkariresult.com"
@@ -4675,7 +4617,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.assamcareer.com"
+    "www.assamcareer.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.assamcareer.com/2021/07/apsc-cce-admit.html",
    "pdfUrl": "https://apsc.nic.in/notif_2026/Interview_Schedule_CCE_2025_01_2026.pdf",
@@ -4728,7 +4671,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Arunachal Pradesh",
    "status": "live",
    "reasons": [],
    "via": [
@@ -4755,7 +4698,7 @@
     "level": "check",
     "reason": "Official notification PDF not found"
    },
-   "state": "",
+   "state": "Delhi",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF"
@@ -4784,7 +4727,7 @@
     "level": "check",
     "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
    },
-   "state": "",
+   "state": "Arunachal Pradesh",
    "status": "waiting",
    "reasons": [
     "NO_OFFICIAL_PDF",
@@ -4797,12 +4740,1709 @@
    "pdfUrl": "",
    "siteUrl": "https://www.lichousing.com/",
    "applyUrl": "https://www.lichousing.com/"
+  },
+  {
+   "id": "115bd8970114c9fa",
+   "org": "Gauhati University",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Gauhati University Recruitment 2027 – Teaching Associate Posts, Online Apply",
+   "officialUrl": "https://gauhati.ac.in/",
+   "lastDate": "2027-01-04",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Assam",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/06/gauhati-university.html",
+   "pdfUrl": "",
+   "siteUrl": "https://gauhati.ac.in/",
+   "applyUrl": "https://gauhatirec.samarth.edu.in/"
+  },
+  {
+   "id": "d7dfe03156f5e7ff",
+   "org": "DC Baksa",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DC Baksa Recruitment 2027 – 15 Posts under Mission Vatsalya",
+   "officialUrl": "https://baksa.assam.gov.in/sites/default/files/public_utility/WhatsApp%20Image%202026-12-22%20at%2012.20.41%20PM%20%281%29.pdf",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Assam",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/03/baksa-recruitment.html",
+   "pdfUrl": "https://baksa.assam.gov.in/sites/default/files/public_utility/WhatsApp%20Image%202026-12-22%20at%2012.20.41%20PM%20%281%29.pdf",
+   "siteUrl": "https://baksa.assam.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "58fbc4f67010b1ca",
+   "org": "DC Kamrup",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DC Kamrup Recruitment 2027 – 18 Vacancy under Mission Vatsalya",
+   "officialUrl": "https://kamrup.assam.gov.in/sites/default/files/public_utility/x3757/kamrup/assets/2026/12/v2-r6t3/MissionVatsalyaAdv%20%282%29.pdf",
+   "lastDate": "2027-01-22",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Assam",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/08/kamrup.html",
+   "pdfUrl": "https://kamrup.assam.gov.in/sites/default/files/public_utility/x3757/kamrup/assets/2026/12/v2-r6t3/MissionVatsalyaAdv%20%282%29.pdf",
+   "siteUrl": "https://kamrup.assam.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "069c9a34c78ae719",
+   "org": "RRB NTPC UG",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RRB NTPC UG Recruitment 2026 – Exam City Details Released",
+   "officialUrl": "https://indianrailways.gov.in/",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2013/03/rrb-ntpc-under-graduate.html",
+   "pdfUrl": "",
+   "siteUrl": "https://indianrailways.gov.in/",
+   "applyUrl": "https://www.rrbapply.gov.in/"
+  },
+  {
+   "id": "b69aa7da5350b752",
+   "org": "APSSB CSLE Provisional",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "APSSB CSLE Provisional Result 2026 Out - Download MTS, MTS (Chowkidar), MTS (Cook) & Other Posts PDF",
+   "officialUrl": "https://apssb.nic.in/upload/files/RECINS001/CSLE_2026_PROVISIONAL_REULT_20261224_125907.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/apssb-csle-mts-provisional-result-2026-3093978",
+   "pdfUrl": "https://apssb.nic.in/upload/files/RECINS001/CSLE_2026_PROVISIONAL_REULT_20261224_125907.pdf",
+   "siteUrl": "https://apssb.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "074cd3fbb0d564e9",
+   "org": "NIT Arunachal Pradesh Faculty",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NIT Arunachal Pradesh Faculty Recruitment 2026 – Apply Online for 13 Assistant Professor Posts",
+   "officialUrl": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1798002301493-Faculty_Recruitment_Advertisement_2026_L10_L12.pdf",
+   "lastDate": "2027-02-01",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-arunachal-pradesh-recruitment-2026-assistant-professor-3093372",
+   "pdfUrl": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1798002301493-Faculty_Recruitment_Advertisement_2026_L10_L12.pdf",
+   "siteUrl": "https://www.nitap.ac.in/",
+   "applyUrl": "http://www.nitap.ac.in/"
+  },
+  {
+   "id": "2f424aa0c606bdba",
+   "org": "NIT Arunachal Pradesh Associate Professor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NIT Arunachal Pradesh Associate Professor Recruitment 2026 – Apply Online for 11 Posts",
+   "officialUrl": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1797602900572-Faculty_Recruitment_Advertisement_2026_L13A2.pdf",
+   "lastDate": "2027-01-29",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-arunachal-pradesh-associate-professor-recruitment-2026-3092141",
+   "pdfUrl": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1797602900572-Faculty_Recruitment_Advertisement_2026_L13A2.pdf",
+   "siteUrl": "https://www.nitap.ac.in/",
+   "applyUrl": "http://www.nitap.ac.in/"
+  },
+  {
+   "id": "807b110d5a47e39a",
+   "org": "RRB NTPC Graduate Level Mock Test 2026",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RRB NTPC Graduate Level Mock Test 2026 - Updated CBT 1 Mock Test Link",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrb-ntpc-graduate-level-mock-test-2026-3090058",
+   "pdfUrl": "",
+   "siteUrl": "https://rrb.indianrailways.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "161669c6e6666bb8",
+   "org": "APPSC CRE",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "APPSC CRE Exam Date 2026 Out - Check Group A & B Technical Exam Schedule PDF",
+   "officialUrl": "https://appsc.gov.in/upload/RECINS001/GROUP_A__B_PART_1_EXAM_DATE_NOTFICATION_20261013_173321.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/appsc-cre-exam-date-2026-3074149",
+   "pdfUrl": "https://appsc.gov.in/upload/RECINS001/GROUP_A__B_PART_1_EXAM_DATE_NOTFICATION_20261013_173321.pdf",
+   "siteUrl": "https://appsc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a4ebcb84b342cb52",
+   "org": "APSSB CHSLE Final",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "APSSB CHSLE Final Result 2026 Out - Check Department List and Wait List at apssb.nic.in",
+   "officialUrl": "https://apssb.nic.in/upload/files/RECINS001/CHSLE_2026_Final_Result_20261014_130905.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/apssb-chsle-final-result-2026-3073530",
+   "pdfUrl": "https://apssb.nic.in/upload/files/RECINS001/CHSLE_2026_Final_Result_20261014_130905.pdf",
+   "siteUrl": "https://apssb.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "17588353d2d27015",
+   "org": "APSSB CHSLE 2026",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "APSSB CHSLE 2026 - Check Skill Test and Document Verification Schedule at apssb.nic.in",
+   "officialUrl": "https://apssb.nic.in/upload/files/RECINS001/NOTICE_SKILL_TEST_AND_DOCUMENT_VERIFICATION_CHSLE_2026_20260929_123220.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/apssb-chsle-2026-skill-test-and-document-verification-3070127",
+   "pdfUrl": "https://apssb.nic.in/upload/files/RECINS001/NOTICE_SKILL_TEST_AND_DOCUMENT_VERIFICATION_CHSLE_2026_20260929_123220.pdf",
+   "siteUrl": "https://apssb.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "1edd3a416d19ee73",
+   "org": "COA Pasighat",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "COA Pasighat Recruitment 2026 – Walkin for 2 Project Coordinator, Young Professional Posts",
+   "officialUrl": "https://cau.ac.in/wp-content/uploads/2026/12/Advertisement-notification-website-Dec.-2026.pdf",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/coa-pasighat-recruitment-2026-young-professional-project-coordinator-3091603",
+   "pdfUrl": "https://cau.ac.in/wp-content/uploads/2026/12/Advertisement-notification-website-Dec.-2026.pdf",
+   "siteUrl": "https://cau.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e0ad4108acc89335",
+   "org": "RARI Senior Research Fellow (Ayurveda)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RARI Senior Research Fellow (Ayurveda) Recruitment 2026 – Walk-in",
+   "officialUrl": "https://ccras.nic.in/wp-content/uploads/2026/12/17122026-SRF-Advt.pdf",
+   "lastDate": "2027-01-03",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rari-senior-research-fellow-ayurveda-recruitment-2026-3091568",
+   "pdfUrl": "https://ccras.nic.in/wp-content/uploads/2026/12/17122026-SRF-Advt.pdf",
+   "siteUrl": "https://ccras.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5c805b2cc548f742",
+   "org": "NIT Arunachal Pradesh Guest Faculty",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NIT Arunachal Pradesh Guest Faculty Recruitment 2026 – Walkin",
+   "officialUrl": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1797483638956-536_16122026_172701_001198.pdf",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-arunachal-pradesh-recruitment-2026-guest-faculty-3091545",
+   "pdfUrl": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1797483638956-536_16122026_172701_001198.pdf",
+   "siteUrl": "https://www.nitap.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "46a91fc63f02c513",
+   "org": "Manipur Police",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Manipur Police Recruitment 2026 - 2698 Constable, SI and Other Posts",
+   "officialUrl": "https://manipurpolice.gov.in/wp-content/uploads/2026/12/CORRIGENDUM-FORM-FILL-UP-last-date-31.pdf",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Manipur",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/manipur-police-recruitment-2026-2698-constable-si-and-other-posts-3079176",
+   "pdfUrl": "https://manipurpolice.gov.in/wp-content/uploads/2026/12/CORRIGENDUM-FORM-FILL-UP-last-date-31.pdf",
+   "siteUrl": "https://manipurpolice.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "02f18a7b58cfc2e1",
+   "org": "DCPU Hazaribag Primary List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DCPU Hazaribag Primary List 2026 Out - Download Grihpati, Teacher & Storekeeper cum Accountant PDF",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3ed265bc903a5a097f61d3ec064d96d2e/uploads/2026/12/17982793435113.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/dcpu-hazaribag-primary-list-grihpati-teacher-storekeeper-accountant-2026-3094367",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3ed265bc903a5a097f61d3ec064d96d2e/uploads/2026/12/17982793435113.pdf",
+   "siteUrl": "https://hazaribag.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "f14b6b5e041230a9",
+   "org": "RRC SER Level 1 Provisional Part Panel 1 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RRC SER Level 1 Provisional Part Panel 1 2026 Out - Download Roll Number List PDF (CEN 08/2024)",
+   "officialUrl": "https://rrcser.co.in/pdf/Prov%20Part%20Panel%201%20CEN%208_24_SER.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrc-ser-level-1-provisional-part-panel-1-2026-3094339",
+   "pdfUrl": "https://rrcser.co.in/pdf/Prov%20Part%20Panel%201%20CEN%208_24_SER.pdf",
+   "siteUrl": "https://rrcser.co.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "194004a6a0f3735e",
+   "org": "RRC Western Railway",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RRC Western Railway Apprentice Recruitment 2026 Notification Out for 6473 Posts, No Written Exam",
+   "officialUrl": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+   "lastDate": "2027-01-23",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrc-western-railway-apprentice-recruitment-2026-3093774",
+   "pdfUrl": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+   "siteUrl": "https://www.rrc-wr.com/",
+   "applyUrl": "https://www.rrc-wr.com/tradeapp/Login/index"
+  },
+  {
+   "id": "a62a3c8cbc4d81b7",
+   "org": "Income Tax Department Stenographer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Income Tax Department Stenographer Recruitment 2026 - Apply Offline for 151 Posts",
+   "officialUrl": "https://www.incometaxindia.gov.in/",
+   "lastDate": "2027-01-16",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/income-tax-department-stenographer-recruitment-2026-3094259",
+   "pdfUrl": "",
+   "siteUrl": "https://www.incometaxindia.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e89fe0929ff69ac2",
+   "org": "NPCIL Kalpakkam",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NPCIL Kalpakkam Recruitment 2026 Notification Out for 68 Trainee, Assistant and Nurse Posts",
+   "officialUrl": "https://www.npcil.nic.in/",
+   "lastDate": "2027-01-18",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/npcil-kalpakkam-recruitment-2026-3093793",
+   "pdfUrl": "",
+   "siteUrl": "https://www.npcil.nic.in/",
+   "applyUrl": "https://www.npcilcareers.co.in/"
+  },
+  {
+   "id": "0ca7f970ce46554c",
+   "org": "AIIMS Bathinda",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "AIIMS Bathinda Recruitment 2026 – Walkin for 38 Senior Resident, Junior Resident Posts",
+   "officialUrl": "https://aiimsbathinda.edu.in/images/Reqruitment/20261226124754.pdf",
+   "lastDate": "2027-01-08",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-bathinda-recruitment-2026-junior-resident-senior-resident-3094313",
+   "pdfUrl": "https://aiimsbathinda.edu.in/images/Reqruitment/20261226124754.pdf",
+   "siteUrl": "https://www.aiimsbathinda.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "d6b98ebfc0e5fc17",
+   "org": "ABVIMS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ABVIMS Recruitment 2026 – Walkin for 33 Assistant Professor Posts",
+   "officialUrl": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/dfdfd_removed634262b7-b95f-455e-89ad-968ab9b1fbb8.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/abvims-recruitment-2026-assistant-professor-3094273",
+   "pdfUrl": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/dfdfd_removed634262b7-b95f-455e-89ad-968ab9b1fbb8.pdf",
+   "siteUrl": "https://rmlh.mohfw.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "d8b4c5698c07fa53",
+   "org": "MPPSC State Service Examination 2027",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "MPPSC State Service Examination 2027 Notification Out – Apply Online for 361 Posts",
+   "officialUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+   "lastDate": "2027-01-08",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mppsc-state-service-examination-2027-recruitment-2026-3094212",
+   "pdfUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+   "siteUrl": "https://www.mppsc.mp.gov.in/",
+   "applyUrl": "https://www.mppsc.mp.gov.in/"
+  },
+  {
+   "id": "c0b9b656fadf4179",
+   "org": "BFUHS Faculty",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "BFUHS Faculty Recruitment 2026 – Walkin for 24 Professor, Associate & Assistant Professor Posts",
+   "officialUrl": "https://www.bfuhs.ac.in/",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bfuhs-recruitment-2026-professor-associate-professor-3094122",
+   "pdfUrl": "",
+   "siteUrl": "https://www.bfuhs.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "3a9eca5c7f9b6a18",
+   "org": "IOB Security Guard LPT",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IOB Security Guard LPT Admit Card 2026 Out - Download Language Proficiency Test (Tamil) Admit Card",
+   "officialUrl": "https://www.iob.bank.in/",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iob-security-guard-lpt-admit-card-2026-3094324",
+   "pdfUrl": "",
+   "siteUrl": "https://www.iob.bank.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "66db79cddb58e17a",
+   "org": "HPRCA Various Teacher",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "HPRCA Various Teacher Admit Card 2026 Out - Download Mathematics, Commerce, Economics & English Hall Ticket",
+   "officialUrl": "https://hprca.hp.gov.in/latest-notifications",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Himachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hprca-various-teacher-admit-card-2026-out-3094282",
+   "pdfUrl": "",
+   "siteUrl": "https://hprca.hp.gov.in/latest-notifications",
+   "applyUrl": ""
+  },
+  {
+   "id": "4c2449b7839bf2e5",
+   "org": "UPSC Principal, Vice Principal",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "UPSC Principal, Vice Principal Admit Card 2026 Out for 828 Posts - Exam on 9 January",
+   "officialUrl": "https://upsc.gov.in/",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/upsc-principal-vice-principal-admit-card-2026-3094012",
+   "pdfUrl": "",
+   "siteUrl": "https://upsc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a38181686e14d296",
+   "org": "NHM Jharkhand Scrutiny List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NHM Jharkhand Scrutiny List 2026 Out - Download Radiologist, Cardiologist, ENT & Other Posts PDF",
+   "officialUrl": "https://jrhms.jharkhand.gov.in/uploads/reports/9a8c1a32-1f46-49e4-a138-a50ff9080477.pdf",
+   "lastDate": "2026-12-27",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jharkhand",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nhm-jharkhand-scrutiny-list-radiologist-cardiologist-obstetrics-gynaecology-2026-3094338",
+   "pdfUrl": "https://jrhms.jharkhand.gov.in/uploads/reports/9a8c1a32-1f46-49e4-a138-a50ff9080477.pdf",
+   "siteUrl": "https://jrhms.jharkhand.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "0a55ed08e5932258",
+   "org": "NHM Jharkhand SMO Scrutiny List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NHM Jharkhand SMO Scrutiny List 2026 Out - Download Specialist Medical Officer Candidates List PDF",
+   "officialUrl": "https://jrhms.jharkhand.gov.in/uploads/reports/e64765ad-2dd6-4b29-92a3-1ae94968cd89.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jharkhand",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nhm-jharkhand-smo-scrutiny-list-2026-3094336",
+   "pdfUrl": "https://jrhms.jharkhand.gov.in/uploads/reports/e64765ad-2dd6-4b29-92a3-1ae94968cd89.pdf",
+   "siteUrl": "https://jrhms.jharkhand.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5540635469eccb30",
+   "org": "SSC MPR Girls Cadet Instructor Final",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "SSC MPR Girls Cadet Instructor Final Result 2026 Out - Download Merit List PDF (Phase-XII/2024)",
+   "officialUrl": "https://sscmpr.gov.in/newlook/downloads/noticeboard/MP10624_24122026.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ssc-mpr-girls-cadet-instructor-final-result-2026-3094334",
+   "pdfUrl": "https://sscmpr.gov.in/newlook/downloads/noticeboard/MP10624_24122026.pdf",
+   "siteUrl": "https://sscmpr.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5ed7465793befbb6",
+   "org": "DHS Tiruvarur Staff Nurse Selection List 2026 Out",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DHS Tiruvarur Staff Nurse Selection List 2026 Out - Download CEmONC/SNCU Selection & Waiting List PDF",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3e46de7e1bcaaced9a54f1e9d0d2f800d/uploads/2026/12/17981964107304.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Assam",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/dhs-tiruvarur-staff-nurse-selection-list-2026-3094329",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3e46de7e1bcaaced9a54f1e9d0d2f800d/uploads/2026/12/17981964107304.pdf",
+   "siteUrl": "https://tiruvarur.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e17bfd538f9667e0",
+   "org": "CMHO Durg Final Eligible List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "CMHO Durg Final Eligible List 2026 Out - Download Ward Assistant, TBHV, Class IV & Other Posts PDF",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982652637480.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cmho-durg-ward-assistant-attendent-nmhp-tbhv-final-eligible-list-2026-3094327",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3851ddf5058cf22df63d3344ad89919cf/uploads/2026/12/17982652637480.pdf",
+   "siteUrl": "https://durg.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "841bc5df781f7bc6",
+   "org": "Bengaluru Rural District Court Stenographer Skill Test",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Bengaluru Rural District Court Stenographer Skill Test Result 2026 Out - Download Pass & Fail List PDF",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0224ec8468b67314c2013d215b7703/uploads/2026/12/2026122664.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bengaluru-rural-district-court-stenographer-skill-test-result-2026-3094326",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0224ec8468b67314c2013d215b7703/uploads/2026/12/2026122664.pdf",
+   "siteUrl": "https://bengalururural.dcourts.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "cbd4ca4df569845f",
+   "org": "IIIT Kalyani Various Post Provisional Shortlist 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IIIT Kalyani Various Post Provisional Shortlist 2026 Out - Download Assistant Registrar, Deputy Registrar & Other Posts PDF",
+   "officialUrl": "https://iiitkalyani.ac.in/api/serve/2026/12/25/Assistant_Registrar_1798143254_315d3fff.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iiit-kalyani-various-post-provisional-shortlist-2026-3094300",
+   "pdfUrl": "https://iiitkalyani.ac.in/api/serve/2026/12/25/Assistant_Registrar_1798143254_315d3fff.pdf",
+   "siteUrl": "https://iiitkalyani.ac.in/career",
+   "applyUrl": ""
+  },
+  {
+   "id": "3445947645f1b025",
+   "org": "SSC NR Sub-Inspector (Finger Print)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "SSC NR Sub-Inspector (Finger Print) Result 2026 Out - Download Selection Post Phase-XII Result PDF",
+   "officialUrl": "https://sscnr.nic.in/",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ssc-nr-sub-inspector-finger-print-result-2026-3094297",
+   "pdfUrl": "",
+   "siteUrl": "https://sscnr.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "74c48815130c3bf4",
+   "org": "MP Police ASI & HC Final",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "MP Police ASI & HC Final Result 2026 Out - Check Asst. Sub-Inspector (Computer) & Head Constable (Computer) Result",
+   "officialUrl": "https://esb.mp.gov.in/",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mp-police-asi-and-hc-final-result-2026-out-3094281",
+   "pdfUrl": "",
+   "siteUrl": "https://esb.mp.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "caf4eb585833c54e",
+   "org": "RRB JE Civil Provisional Selection List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RRB JE Civil Provisional Selection List 2026 Out - Download Part Panel II PDF (CEN 05/2025)",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrb-je-civil-provisional-selection-list-2026-3094255",
+   "pdfUrl": "",
+   "siteUrl": "https://rrb.indianrailways.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "fe6262b369a79e08",
+   "org": "TNPSC OMR Answer Sheet 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "TNPSC OMR Answer Sheet 2026 Out - Download CTS Paper-I & ASO (Translation) Paper-II OMR Copy",
+   "officialUrl": "https://tnpsc.gov.in/Document/PressEnglish/press%20release%20141_english.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tnpsc-omr-answer-sheet-assistant-section-officer-2026-3093506",
+   "pdfUrl": "https://tnpsc.gov.in/Document/PressEnglish/press%20release%20141_english.pdf",
+   "siteUrl": "https://tnpsc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "578ce973ee380ea5",
+   "org": "Janpad Panchayat Geedam Gram Rojgar Sahayak",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Janpad Panchayat Geedam Gram Rojgar Sahayak Recruitment 2026 – Apply Offline for 16 Posts",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17981163244374.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/janpad-panchayat-geedam-gram-rojgar-sahayak-recruitment-2026-3094140",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17981163244374.pdf",
+   "siteUrl": "https://www.dantewada.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a93c869a001bcc07",
+   "org": "CMHO Bijapur",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "CMHO Bijapur Recruitment 2026 – Walkin for 16 Medical Officer, Rural Health Organiser Posts",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3d395771085aab05244a4fb8fd91bf4ee/uploads/2026/12/17981172041510.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cmho-bijapur-recruitment-2026-medical-officer-and-rural-health-3094124",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3d395771085aab05244a4fb8fd91bf4ee/uploads/2026/12/17981172041510.pdf",
+   "siteUrl": "https://bijapur.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "9385b6f8b164cabe",
+   "org": "SECL Mining Sirdar Revised Marks 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "SECL Mining Sirdar Revised Marks 2026 Out - Download CBT Final Scores PDF",
+   "officialUrl": "https://secl-cil.in/writereaddata/8e295bfeb4f9177e634e94f40be990486b4ba9b96308195b2d5bb718abe28edf.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Chhattisgarh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/secl-mining-sirdar-revised-marks-2026-3093156",
+   "pdfUrl": "https://secl-cil.in/writereaddata/8e295bfeb4f9177e634e94f40be990486b4ba9b96308195b2d5bb718abe28edf.pdf",
+   "siteUrl": "https://secl-cil.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "1a87205f85f99f94",
+   "org": "Janpad Panchayat Orchha Gram Rozgar Sahayak",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Janpad Panchayat Orchha Gram Rozgar Sahayak Recruitment 2026 – Apply Offline for 33 Posts",
+   "officialUrl": "https://cdn.s3waas.gov.in/s32afe4567e1bf64d32a5527244d104cea/uploads/2026/12/17973130018313.pdf",
+   "lastDate": "2027-01-04",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/janpad-panchayat-orchha-gram-rozgar-sahayak-recruitment-2026-3090521",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s32afe4567e1bf64d32a5527244d104cea/uploads/2026/12/17973130018313.pdf",
+   "siteUrl": "https://www.narayanpur.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "fcf11ca2eb92de6f",
+   "org": "HYU Secretary to the Vice-Chancellor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "HYU Secretary to the Vice-Chancellor Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://www.durguniversity.ac.in/",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Chhattisgarh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hyu-secretary-to-the-vice-chancellor-recruitment-2026-3094228",
+   "pdfUrl": "",
+   "siteUrl": "https://www.durguniversity.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "1ac730e768754721",
+   "org": "IIIT Naya Raipur Project Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.iiitnr.ac.in/sites/default/files/employment_documents/Project_Assistant_Accounts_Walk_in_Interview.pdf",
+   "lastDate": "2027-01-23",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iiit-naya-raipur-project-assistant-accounts-recruitment-2026-3094206",
+   "pdfUrl": "https://www.iiitnr.ac.in/sites/default/files/employment_documents/Project_Assistant_Accounts_Walk_in_Interview.pdf",
+   "siteUrl": "https://iiitnr.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "bfab576377f3b5d8",
+   "org": "IIT Bhilai Junior Research Fellow (Mechatronics)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IIT Bhilai Junior Research Fellow (Mechatronics) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.iitbhilai.ac.in/",
+   "lastDate": "2027-01-09",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Chhattisgarh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iit-bhilai-junior-research-fellow-mechatronics-recruitment-2026-3093257",
+   "pdfUrl": "",
+   "siteUrl": "https://www.iitbhilai.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "28428a530517176f",
+   "org": "DDUMHSAU Public Health Specialist",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DDUMHSAU Public Health Specialist Recruitment 2026 – Walkin",
+   "officialUrl": "https://results.ddumhsaucg.ac.in/storage/files/notice/1797927866_NVvBcjLU.pdf",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ddumhsau-public-health-specialist-recruitment-2026-3093112",
+   "pdfUrl": "https://results.ddumhsaucg.ac.in/storage/files/notice/1797927866_NVvBcjLU.pdf",
+   "siteUrl": "https://www.ddumhsaucg.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "c9a3bafa85219525",
+   "org": "ICDS Project Lodam Anganwadi Sahayika",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICDS Project Lodam Anganwadi Sahayika Recruitment 2026 – Apply Online",
+   "officialUrl": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17979346418041.pdf",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icds-project-lodam-recruitment-2026-anganwadi-sahayika-3093109",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17979346418041.pdf",
+   "siteUrl": "https://aww.e-bharti.in/",
+   "applyUrl": "https://aww.e-bharti.in/"
+  },
+  {
+   "id": "4ba809cbfd450ace",
+   "org": "NIT Raipur Junior Research Fellow (Electronics and Communica",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NIT Raipur Junior Research Fellow (Electronics and Communication Engineering) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://nitrr.ac.in/others/announcement_docs/1797933136_4682.pdf",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-raipur-junior-research-fellow-jrf-recruitment-2026-3093061",
+   "pdfUrl": "https://nitrr.ac.in/others/announcement_docs/1797933136_4682.pdf",
+   "siteUrl": "https://www.nitrr.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "955dbdac0f540696",
+   "org": "AIIMS Raipur State IYCF Coordinator",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "AIIMS Raipur State IYCF Coordinator Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.aiimsraipur.edu.in/upload/vacancies/6b2a2a0e1c295_ADVERTISEMENT%20FOR%20INTERVIEW%20FOR%20RECRUITMEN.pdf",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-raipur-state-iycf-coordinator-recruitment-2026-3092975",
+   "pdfUrl": "https://www.aiimsraipur.edu.in/upload/vacancies/6b2a2a0e1c295_ADVERTISEMENT%20FOR%20INTERVIEW%20FOR%20RECRUITMEN.pdf",
+   "siteUrl": "https://www.aiimsraipur.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "afc30f45e3c3da96",
+   "org": "IIT Bhilai Junior Research Fellow (Mechanical Engineering)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IIT Bhilai Junior Research Fellow (Mechanical Engineering) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.iitbhilai.ac.in/",
+   "lastDate": "2027-01-05",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Chhattisgarh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iit-bhilai-junior-research-fellow-mechanical-recruitment-2026-3092757",
+   "pdfUrl": "",
+   "siteUrl": "https://www.iitbhilai.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "67395fb565396ec8",
+   "org": "ICDS Project Duldula Anganwadi Sahayika",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICDS Project Duldula Anganwadi Sahayika Recruitment 2026 – Apply Online",
+   "officialUrl": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17978512591270.pdf",
+   "lastDate": "2027-01-05",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icds-project-duldula-anganwadi-sahayika-recruitment-2026-3092631",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17978512591270.pdf",
+   "siteUrl": "https://aww.e-bharti.in/",
+   "applyUrl": "https://aww.e-bharti.in/"
+  },
+  {
+   "id": "05a6f430b52b18d5",
+   "org": "DeGS e-District Manager",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DeGS e-District Manager Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17976713676932.pdf",
+   "lastDate": "2026-12-30",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/degs-e-district-manager-recruitment-2026-3092275",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17976713676932.pdf",
+   "siteUrl": "https://jashpur.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5075f9b306cd69fe",
+   "org": "Integrated Child Development Project Mainpat Anganwadi Sahayika",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Integrated Child Development Project Mainpat Anganwadi Sahayika Recruitment 2026 – Apply Online",
+   "officialUrl": "https://aww.e-bharti.in/",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Chhattisgarh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/integrated-child-development-project-mainpat-recruitment-2026-3091789",
+   "pdfUrl": "",
+   "siteUrl": "https://aww.e-bharti.in/",
+   "applyUrl": "https://aww.e-bharti.in/"
+  },
+  {
+   "id": "3714f54fef05e545",
+   "org": "Women and Child Development Department, Bemetara Outreach Worker",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Women and Child Development Department, Bemetara Outreach Worker Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdn.s3waas.gov.in/s36a10bbd480e4c5573d8f3af73ae0454b/uploads/2026/12/17975079319414.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/women-and-child-development-department-bemetara-recruitment-2026-3091731",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s36a10bbd480e4c5573d8f3af73ae0454b/uploads/2026/12/17975079319414.pdf",
+   "siteUrl": "https://www.bemetara.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "56469e9700c588b7",
+   "org": "DPLC Dantewada Cluster Development Executive",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DPLC Dantewada Cluster Development Executive Recruitment 2026 – Walkin",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17973294729644.pdf",
+   "lastDate": "2027-01-22",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/dplc-dantewada-cluster-development-executive-recruitment-2026-3090709",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3556f391937dfd4398cbac35e050a2177/uploads/2026/12/17973294729644.pdf",
+   "siteUrl": "https://www.dantewada.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "22030d4540cd920b",
+   "org": "NIT Raipur Postdoctoral Fellow",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NIT Raipur Postdoctoral Fellow Recruitment 2026 – Walkin",
+   "officialUrl": "https://nitrr.ac.in/others/announcement_docs/1796708871_7296.pdf",
+   "lastDate": "2026-12-29",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-raipur-postdoctoral-fellow-recruitment-2026-3088620",
+   "pdfUrl": "https://nitrr.ac.in/others/announcement_docs/1796708871_7296.pdf",
+   "siteUrl": "https://www.nitrr.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "480b611c90378c5c",
+   "org": "IB Security Assistant/ Executive Interview Letter 2026 (Out)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IB Security Assistant/ Executive Interview Letter 2026 (Out) - Download Here",
+   "officialUrl": "http://mha.gov.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ib-security-assistant-and-executive-interview-letter-2026-3050476",
+   "pdfUrl": "",
+   "siteUrl": "http://mha.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "51e4e60b4855d1ba",
+   "org": "SFIO",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "SFIO Recruitment 2026 – Apply Offline for 42 Deputy Director, Senior Assistant Director and More Posts",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202612221437363532.pdf",
+   "lastDate": "2027-02-18",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Delhi",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/sfio-recruitment-2026-deputy-director-3092919",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202612221437363532.pdf",
+   "siteUrl": "https://sfio.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "588cc39dc905cddd",
+   "org": "BCAS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "BCAS Recruitment 2026 – Apply Offline for 35 Aviation Security Officer, Dispatch Rider and More Posts",
+   "officialUrl": "https://vacancy.dopt.gov.in/Uploads/cicvilqR1Sm.pdf",
+   "lastDate": "2027-02-08",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Delhi",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bcas-recruitment-2026-aviation-security-officer-3090159",
+   "pdfUrl": "https://vacancy.dopt.gov.in/Uploads/cicvilqR1Sm.pdf",
+   "siteUrl": "https://dopt.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "09d14e959904e047",
+   "org": "SFIO",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "SFIO Recruitment 2027 – Apply Offline for 42 Joint Director, Deputy Director and More Posts",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202611181705251613.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Delhi",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/sfio-recruitment-2027-joint-director-deputy-director-3083344",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202611181705251613.pdf",
+   "siteUrl": "https://www.sfio.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "cd103c9bbc56fac1",
+   "org": "ICSIL Private Secretary",
+   "region": "india",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICSIL Private Secretary Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.icsil.in/",
+   "lastDate": "2027-01-03",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update) · Private company / school: owner check"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP",
+    "PRIVATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icsil-private-secretary-recruitment-2026-3094384",
+   "pdfUrl": "",
+   "siteUrl": "https://www.icsil.in/",
+   "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 58260000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://www.nabard.org/careers-notices.aspx: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.nabard.org:443, timeout: 10000ms)",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://iocl.com/Latest-Job-Opening: HTTP 307"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307",
+  "https://www.sarkariresult.com/latestjob/: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/ap-government-jobs/: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/bihar-government-jobs/: fetch failed"
  ]
 }
