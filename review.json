@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T06:32:05.714Z",
+ "at": "2026-12-27T09:32:25.459Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -3080,7 +3080,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2026/nhpc-apprentice-dec-2026/",
    "pdfUrl": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797244390_5187.pdf",
@@ -7302,6 +7303,753 @@
    "applyUrl": ""
   },
   {
+   "id": "ee165afb20cb885b",
+   "org": "GPSC Opt-Out Provisional List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "GPSC Opt-Out Provisional List 2026 Out - Download Medical Officer, Insurance Medical Officer & Tutor PDF",
+   "officialUrl": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/TPLOCCFOOP-82-202425.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Gujarat",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gpsc-opt-out-medical-officer-tutor-provisional-list-2026-3093457",
+   "pdfUrl": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/TPLOCCFOOP-82-202425.pdf",
+   "siteUrl": "https://gpsc.gujarat.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "24e4ef96e27c263e",
+   "org": "SMC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "SMC Exam Date 2027 Out - Download Environment Engineer and Assistant Town Planner Exam Schedule",
+   "officialUrl": "https://www.suratmunicipal.gov.in/Content/Documents/Jobs/News/WrittenExam_Suchna_03012027.pdf?ver=4904",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Gujarat",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/smc-environment-engineer-assistant-town-planner-exam-date-2027-3092830",
+   "pdfUrl": "https://www.suratmunicipal.gov.in/Content/Documents/Jobs/News/WrittenExam_Suchna_03012027.pdf?ver=4904",
+   "siteUrl": "https://www.suratmunicipal.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5f146575df4c5058",
+   "org": "ISRO SAC Final",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ISRO SAC Final Result 2026 Out - Download Technician B & Pharmacist A Selection Panel PDF",
+   "officialUrl": "https://www.sac.gov.in/file/career/RESULT%20FOR%20THE%20POST%20OF%20TECHNICIAN-B%20&%20PHARMACIST-A_PC-10,11,12,13,14,15,16.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Gujarat",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/isro-sac-technician-b-final-result-2026-3092280",
+   "pdfUrl": "https://www.sac.gov.in/file/career/RESULT%20FOR%20THE%20POST%20OF%20TECHNICIAN-B%20&%20PHARMACIST-A_PC-10,11,12,13,14,15,16.pdf",
+   "siteUrl": "https://www.sac.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "328b00fb78f631c6",
+   "org": "GPSC Interview Schedule 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "GPSC Interview Schedule 2026 Out - Download Deputy Manager, Administrative Officer & Other Posts PDF",
+   "officialUrl": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/IP-16122026c.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Gujarat",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gpsc-deputy-manager-class-ii-assistant-director-class-i-interview-schedule-2026-3091450",
+   "pdfUrl": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/IP-16122026c.pdf",
+   "siteUrl": "https://gpsc.gujarat.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "53a3d30e6f2c55c5",
+   "org": "GPSC Veterinary Officer Interview Schedule 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "GPSC Veterinary Officer Interview Schedule 2026 Out - Download Phase 5 PDF & Call Letter",
+   "officialUrl": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/DIP-142-202425.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Gujarat",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gpsc-veterinary-officer-interview-schedule-2026-3090281",
+   "pdfUrl": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/DIP-142-202425.pdf",
+   "siteUrl": "https://gpsc.gujarat.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "9d681475684cbce2",
+   "org": "Gujarat TET-I 2027",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Gujarat TET-I 2027 Notification Out – Check Eligibility, Apply Online from 15 December, Exam Date",
+   "officialUrl": "https://ojas.gujarat.gov.in/",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Gujarat",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gujarat-tet-i-2027-notification-3088599",
+   "pdfUrl": "https://www.sebexam.org/AdvertiseFiles/2026/tet-i%20exam-2027%20notification_122026.pdf",
+   "siteUrl": "https://www.sebexam.org/",
+   "applyUrl": "https://ojas.gujarat.gov.in/"
+  },
+  {
+   "id": "11b83377b12d7b9b",
+   "org": "GPSSB Multi Purpose Health Worker",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "GPSSB Multi Purpose Health Worker Admit Card 2026 Out- Download Here",
+   "officialUrl": "http://gpssb.gujarat.gov.in/",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Gujarat",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gpssb-multi-purpose-health-worker-admit-card-2026-3044335",
+   "pdfUrl": "",
+   "siteUrl": "http://gpssb.gujarat.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "336e93ef851cbf47",
+   "org": "Gujarat Police LRD/Constable & PSI Ground Call Letter 2026",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Gujarat Police LRD/Constable & PSI Ground Call Letter 2026 - Download call letter at ojas.gujarat.gov.in",
+   "officialUrl": "https://ojas.gujarat.gov.in/",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Gujarat",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gujarat-police-lrd-constable-and-psi-ground-call-letter-2026-3034595",
+   "pdfUrl": "",
+   "siteUrl": "https://ojas.gujarat.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a55f4d47f3aa0d75",
+   "org": "GPSC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "GPSC Exam Schedule 2026 Released - Check Schedule & Details",
+   "officialUrl": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/INPED-08-01-2026.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Gujarat",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gpsc-exam-schedule-2026-3034563",
+   "pdfUrl": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/INPED-08-01-2026.pdf",
+   "siteUrl": "https://gpsc.gujarat.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "d34838b82e43c0b9",
+   "org": "PGIMS Rohtak Faculty",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "PGIMS Rohtak Faculty Recruitment 2026 Notification Out for 154 Senior Professor and Assistant Professor Posts",
+   "officialUrl": "https://www.uhsr.ac.in/sites/default/files/2026-12/advt-pgimspgids.pdf",
+   "lastDate": "2027-01-22",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/pgims-rohtak-faculty-recruitment-2026-3093758",
+   "pdfUrl": "https://www.uhsr.ac.in/sites/default/files/2026-12/advt-pgimspgids.pdf",
+   "siteUrl": "https://www.uhsr.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "bb8639812aabedd9",
+   "org": "DLSA Para Legal Volunteers",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DLSA Para Legal Volunteers Recruitment 2026 – Apply Offline for 50 Posts",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec03706608cfdbcc1886bb7eea5513f9/uploads/2026/12/2026121862.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/dlsa-para-legal-volunteers-recruitment-2026-3092153",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec03706608cfdbcc1886bb7eea5513f9/uploads/2026/12/2026121862.pdf",
+   "siteUrl": "https://narnaul.dcourts.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "fe7544b330882576",
+   "org": "Haryana Police Constable PMT Candidates List & Date 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Haryana Police Constable PMT Candidates List & Date 2026 Out - Male Constable (General Duty), Female Constable (General Duty) & Other Posts PDF",
+   "officialUrl": "https://hssc.gov.in/",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/haryana-police-constable-pmt-candidates-list-and-date-2026-out-3090886",
+   "pdfUrl": "",
+   "siteUrl": "https://hssc.gov.in/",
+   "applyUrl": "https://adv012026.hryssc.com/"
+  },
+  {
+   "id": "9d83f54f013b2591",
+   "org": "HTET",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "HTET Exam City Intimation Slip 2026 Out - Download Link Here",
+   "officialUrl": "",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official website link not found"
+   },
+   "state": "Haryana",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_LINK"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/htet-exam-city-intimation-slip-2026-3055461",
+   "pdfUrl": "",
+   "siteUrl": "",
+   "applyUrl": ""
+  },
+  {
+   "id": "f8d194399fcc8cfc",
+   "org": "RITES Deputy General Manager (Civil)",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RITES Deputy General Manager (Civil) Recruitment 2026 – Apply Online",
+   "officialUrl": "http://www.rites.com/",
+   "lastDate": "2027-01-27",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Haryana",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rites-deputy-general-manager-civil-tunnel-recruitment-2026-3093737",
+   "pdfUrl": "",
+   "siteUrl": "http://www.rites.com/",
+   "applyUrl": "http://www.rites.com/"
+  },
+  {
+   "id": "f98d15723aed4444",
+   "org": "SVSU Deputy Librarian",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "SVSU Deputy Librarian Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://svsu.ac.in/wp-content/uploads/2026/12/Deputy%20Lib-%20Advt%20No.%20SVSU-2026-Estt-NT-A%20&%20B-%20-062.pdf",
+   "lastDate": "2027-01-13",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/svsu-deputy-librarian-recruitment-2026-3093717",
+   "pdfUrl": "https://svsu.ac.in/wp-content/uploads/2026/12/Deputy%20Lib-%20Advt%20No.%20SVSU-2026-Estt-NT-A%20&%20B-%20-062.pdf",
+   "siteUrl": "https://www.svsu.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ef070f72d3c1404d",
+   "org": "DLSA Gurugram Para Legal Volunteer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DLSA Gurugram Para Legal Volunteer Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec02326fb04c3abf030fe3f4e341f39b/uploads/2026/12/2026122349.pdf",
+   "lastDate": "2027-01-04",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/dlsa-gurugram-para-legal-volunteer-recruitment-2026-3093695",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec02326fb04c3abf030fe3f4e341f39b/uploads/2026/12/2026122349.pdf",
+   "siteUrl": "https://gurugram.dcourts.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "645644423c16d4ca",
+   "org": "IICA Technical Lead-IT & Platform Delivery",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IICA Technical Lead-IT & Platform Delivery Recruitment 2026 – Apply Online",
+   "officialUrl": "https://iica.nic.in/Images/Vacancy-2026/Vacancy-Circular-23.12.2026.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iica-technical-lead-it-platform-delivery-recruitment-2026-3093596",
+   "pdfUrl": "https://iica.nic.in/Images/Vacancy-2026/Vacancy-Circular-23.12.2026.pdf",
+   "siteUrl": "https://iica.nic.in/",
+   "applyUrl": "https://forms.gle/KMrKZRe58JaaMPSU8"
+  },
+  {
+   "id": "f19892d782886469",
+   "org": "RCB Project Technical Support III",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RCB Project Technical Support III Recruitment 2026 – Walkin",
+   "officialUrl": "https://rcb.res.in/files/advertisement-files/advt._no._51_project_2026_hr.pdf",
+   "lastDate": "2027-01-27",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rcb-project-technical-support-iii-recruitment-2026-3093510",
+   "pdfUrl": "https://rcb.res.in/files/advertisement-files/advt._no._51_project_2026_hr.pdf",
+   "siteUrl": "https://rcb.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "669d237077853b37",
+   "org": "THSTI",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "THSTI Recruitment 2026 – Walkin for 2 Data Manager, Project Assistant Posts",
+   "officialUrl": "https://thsti.res.in/public/upload/news/1797340248img.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/thsti-recruitment-2026-project-assistant-data-manager-3090840",
+   "pdfUrl": "https://thsti.res.in/public/upload/news/1797340248img.pdf",
+   "siteUrl": "https://thsti.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "13bda7f45f775dfb",
+   "org": "AJNIFM Ayurvedic Doctor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "AJNIFM Ayurvedic Doctor Recruitment 2027 – Apply Offline",
+   "officialUrl": "https://ajnifm.ac.in/sites/default/files/brochure/NoticeVacancyAyurDoc.pdf",
+   "lastDate": "2027-01-01",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ajnifm-ayurvedic-doctor-recruitment-2027-3087426",
+   "pdfUrl": "https://ajnifm.ac.in/sites/default/files/brochure/NoticeVacancyAyurDoc.pdf",
+   "siteUrl": "https://www.ajnifm.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6342f98b7f6e5e60",
+   "org": "RITES GGM GM",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RITES GGM GM Recruitment 2026 – Apply for Group General Manager / General Manager Civil Post",
+   "officialUrl": "https://www.rites.com/",
+   "lastDate": "2027-01-16",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Haryana",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rites-ggm-gm-civil-recruitment-2026-3087366",
+   "pdfUrl": "",
+   "siteUrl": "https://www.rites.com/",
+   "applyUrl": "https://www.rites.com/"
+  },
+  {
+   "id": "e75f078e0f9de1ca",
+   "org": "Old Civil Hospital Ambala",
+   "region": "india",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Old Civil Hospital Ambala Recruitment 2026 - Walkin for Medical Physicist cum Radiation Safety Officer/ Radiation Therapy Technologist Posts",
+   "officialUrl": "https://nhmharyana.gov.in/Writereaddata/userfiles/file/pdfs/AMB_%20ADVERTISEMNENT09072026.pdf",
+   "lastDate": "2027-03-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Private company / school: owner check"
+   },
+   "state": "Haryana",
+   "status": "waiting",
+   "reasons": [
+    "PRIVATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/old-civil-hospital-ambala-recruitment-2026-walkin-for-medical-physicist-cum-radiation-safety-officer-radiation-therapy-technologist-posts-3058756",
+   "pdfUrl": "https://nhmharyana.gov.in/Writereaddata/userfiles/file/pdfs/AMB_%20ADVERTISEMNENT09072026.pdf",
+   "siteUrl": "https://nhmharyana.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a6fefc2f1c2380e9",
+   "org": "AIIMS Bilaspur Assistant Blood Transfusion Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "AIIMS Bilaspur Assistant Blood Transfusion Officer Recruitment 2026 – Apply Online",
+   "officialUrl": "https://aiimsbilaspur.edu.in/sites/default/files/2026-12/Advt.%20ABTO%20Dec%202026.pdf",
+   "lastDate": "2027-01-29",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Himachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-bilaspur-assistant-blood-transfusion-officer-recruitment-2026-3094156",
+   "pdfUrl": "https://aiimsbilaspur.edu.in/sites/default/files/2026-12/Advt.%20ABTO%20Dec%202026.pdf",
+   "siteUrl": "https://aiimsbilaspur.edu.in/",
+   "applyUrl": "https://aiimsbilaspur.edu.in/"
+  },
+  {
+   "id": "3fa046a91bdd9abd",
+   "org": "IRCS Kullu",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IRCS Kullu Recruitment 2026 – Apply Offline for 7 Senior Prosthetist/Orthotist, Trans Disciplinary Special Educator and More Posts",
+   "officialUrl": "https://cdn.s3waas.gov.in/s368d30a9594728bc39aa24be94b319d21/uploads/2026/12/17963834252865.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Himachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ircs-kullu-recruitment-2026-sr-prosthetist-orthotist-3087838",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s368d30a9594728bc39aa24be94b319d21/uploads/2026/12/17963834252865.pdf",
+   "siteUrl": "https://hpkullu.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "8fb8532506cbdcac",
+   "org": "JKSSB",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "JKSSB Recruitment 2026 – Apply Online for 178 Driver, ANM and More Posts",
+   "officialUrl": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+   "lastDate": "2027-02-17",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jammu & Kashmir",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2027-driver-anm-electrician-3087029",
+   "pdfUrl": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+   "siteUrl": "https://www.jkssb.nic.in/",
+   "applyUrl": "https://www.jkssb.nic.in/"
+  },
+  {
+   "id": "d5947fdf04311e15",
+   "org": "NPCC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NPCC Recruitment 2026 – Walkin for 13 Site Engineer, Junior Engineer Posts",
+   "officialUrl": "https://www.npcc.gov.in/",
+   "lastDate": "2027-02-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jammu & Kashmir",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/npcc-recruitment-2026-junior-engineer-site-engineer-3092091",
+   "pdfUrl": "http://npcc.gov.in/writereaddata/others/Advt.%20No.%20351.pdf",
+   "siteUrl": "https://www.npcc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "cbcb6d148457a07c",
+   "org": "JKSSB",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "JKSSB Recruitment 2027 Notification Out - Online Application for 130 Electrician, Plumber and More Posts",
+   "officialUrl": "https://jkssb.nic.in/Pdf/Instructions_Notice_04OF2026_15122026.pdf",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jammu & Kashmir",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-apply-online-for-130-electrician-plumber-and-more-posts-3050883",
+   "pdfUrl": "https://jkssb.nic.in/Pdf/Instructions_Notice_04OF2026_15122026.pdf",
+   "siteUrl": "https://jkssb.nic.in/",
+   "applyUrl": "https://jkssb.nic.in/Pdf/Instructions_Notice_04OF2026_15122026.pdf"
+  },
+  {
    "id": "8044478d32fd5e9d",
    "org": "JKSSB",
    "region": "india",
@@ -7327,33 +8075,6 @@
    "pdfUrl": "https://jkssb.nic.in/Pdf/Advertisement_Notification_14OF2026_26122026.pdf",
    "siteUrl": "https://www.jkssb.nic.in/",
    "applyUrl": "https://www.jkssb.nic.in/"
-  },
-  {
-   "id": "4bbec5d0617e6a59",
-   "org": "SVIMS Faculty",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "SVIMS Faculty Recruitment 2026 – Apply Offline for 76 Professor, Associate & Assistant Professor Posts",
-   "officialUrl": "https://svimstpt.ap.nic.in/jobs_files/facultynoti-27122026.pdf",
-   "lastDate": "2027-01-20",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Andhra Pradesh",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/svims-recruitment-2026-assistant-professor-3094405",
-   "pdfUrl": "https://svimstpt.ap.nic.in/jobs_files/facultynoti-27122026.pdf",
-   "siteUrl": "https://svimstpt.ap.nic.in/",
-   "applyUrl": ""
   },
   {
    "id": "7a6b462d832b52fd",
@@ -7498,36 +8219,6 @@
    "applyUrl": ""
   },
   {
-   "id": "940f6f07e7acc0f0",
-   "org": "Homi Bhabha Cancer Hospital Visakhapatnam",
-   "region": "india",
-   "sector": "private",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "Homi Bhabha Cancer Hospital Visakhapatnam Recruitment 2026 – Walkin for 5 Fire Man, Fire Supervisor Posts",
-   "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-27",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Private company / school: owner check"
-   },
-   "state": "Andhra Pradesh",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "PRIVATE"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/homi-bhabha-cancer-hospital-visakhapatnam-recruitment-2026-fire-man-3094112",
-   "pdfUrl": "",
-   "siteUrl": "https://tmc.gov.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "3303912a3b6ee409",
    "org": "ANGRAU Lady Physical Director (Physical Education)",
    "region": "india",
@@ -7552,33 +8243,6 @@
    "postUrl": "https://www.freejobalert.com/articles/angrau-lady-physical-director-recruitment-2026-3094068",
    "pdfUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/LadyPD_Naira.pdf",
    "siteUrl": "https://angrau.ac.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "26f3f5e6cded22d3",
-   "org": "IGNCA Project Assistant (Finance & Accounts)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "IGNCA Project Assistant (Finance & Accounts) Recruitment 2026 – Walkin",
-   "officialUrl": "https://ignca.gov.in/vaccancy/24122026-Adv-Project%20Assistant-tirupati.pdf",
-   "lastDate": "2027-01-27",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Andhra Pradesh",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/ignca-project-assistant-accounts-recruitment-2026-3094061",
-   "pdfUrl": "https://ignca.gov.in/vaccancy/24122026-Adv-Project%20Assistant-tirupati.pdf",
-   "siteUrl": "https://ignca.gov.in/",
    "applyUrl": ""
   },
   {
@@ -7719,6 +8383,33 @@
    "applyUrl": ""
   },
   {
+   "id": "8e483fa0e68d67f1",
+   "org": "Andhra University DPIIT-IPR Chair Professor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "Andhra University DPIIT-IPR Chair Professor Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://www.andhrauniversity.edu.in/file-desk/updates/19-12-2026/6b2638dc97d1d.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/andhra-university-dpiit-ipr-chair-professor-recruitment-2026-3092260",
+   "pdfUrl": "https://www.andhrauniversity.edu.in/file-desk/updates/19-12-2026/6b2638dc97d1d.pdf",
+   "siteUrl": "https://www.andhrauniversity.edu.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "73dad198d2ab606f",
    "org": "ICAR-CRRI-RCRRS Young Professional I",
    "region": "india",
@@ -7800,35 +8491,6 @@
    "pdfUrl": "",
    "siteUrl": "https://rrb.indianrailways.gov.in/",
    "applyUrl": "https://rrb.indianrailways.gov.in/"
-  },
-  {
-   "id": "864e8d465ddce2cf",
-   "org": "HBCH&RC Muzaffarpur Multi-Tasking Staff",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "HBCH&RC Muzaffarpur Multi-Tasking Staff Recruitment 2026 – Walkin for 18 Posts",
-   "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-27",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Bihar",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-multi-tasking-staff-mts-recruitment-2026-3094176",
-   "pdfUrl": "",
-   "siteUrl": "https://tmc.gov.in/",
-   "applyUrl": ""
   },
   {
    "id": "59c55faadf24780b",
@@ -8080,33 +8742,6 @@
    "applyUrl": ""
   },
   {
-   "id": "4a5d55fca1e1cf64",
-   "org": "BIADA",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "BIADA Recruitment 2026 – Apply Online for 14 General Manager, Deputy General Manager Posts",
-   "officialUrl": "https://biada1.bihar.gov.in/pdf/5710.pdf",
-   "lastDate": "2027-01-13",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Bihar",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/biada-recruitment-2026-general-manager-deputy-general-manager-3090107",
-   "pdfUrl": "https://biada1.bihar.gov.in/pdf/5710.pdf",
-   "siteUrl": "https://biada1.bihar.gov.in/Recruitment.aspx",
-   "applyUrl": "https://biada1.bihar.gov.in/Recruitment.aspx"
-  },
-  {
    "id": "9110cfef3fbcfe3f",
    "org": "Collectorate West Champaran Gender Specialist",
    "region": "india",
@@ -8131,33 +8766,6 @@
    "postUrl": "https://www.freejobalert.com/articles/collectorate-west-champaran-gender-specialist-recruitment-2026-3089539",
    "pdfUrl": "https://cdn.s3waas.gov.in/s3c6e19e830859f2cb9f7c8f8cacb8d2a6/uploads/2026/12/17968967987533.pdf",
    "siteUrl": "https://westchamparan.nic.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "4000cb32d6e2b2db",
-   "org": "Collectorate East Champaran",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "Collectorate East Champaran Recruitment 2026 – Walkin for 8 Office Assistant, Cook and More Posts",
-   "officialUrl": "https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17966362069548.pdf",
-   "lastDate": "2027-01-12",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Bihar",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/collectorate-east-champaran-recruitment-2026-office-assistant-cook-3088498",
-   "pdfUrl": "https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17966362069548.pdf",
-   "siteUrl": "https://eastchamparan.nic.in/",
    "applyUrl": ""
   },
   {
