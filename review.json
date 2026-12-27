@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T04:35:59.502Z",
+ "at": "2026-12-27T06:32:05.714Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -693,7 +693,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.assamcareer.com"
+    "www.assamcareer.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.assamcareer.com/2020/12/apgcl-recruitment.html",
    "pdfUrl": "https://apsc.nic.in/advt_2026/Advt_14_2026_APGCL.pdf",
@@ -1128,7 +1129,7 @@
     "level": "high",
     "reason": "Official website"
    },
-   "state": "",
+   "state": "Andhra Pradesh",
    "status": "live",
    "reasons": [],
    "via": [
@@ -1468,7 +1469,8 @@
    ],
    "via": [
     "www.freejobalert.com",
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.assamcareer.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/rrc-er-recruitment-2026-fitter-electrician-carpenter-3090654",
    "pdfUrl": "",
@@ -2263,7 +2265,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2026/bpsc-assistant-director-27-2026/",
    "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
@@ -2345,7 +2348,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2026/bpsc-ageqd-advt-22-2026/",
    "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
@@ -4227,7 +4231,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2026/ndv-apprentice-form-dec-2026/",
    "pdfUrl": "https://indiannavy.gov.in/sites/default/files/2026-12/Advertisement%20for%20Enrollment%20of%20Designated%20Trade%20Apprentices%20at%20Naval%20Dockyard%20Apprentices%20School%2C%20Visakhapatnam%20for%202027-28%20Batch.pdf",
@@ -4625,7 +4630,8 @@
     "NO_OFFICIAL_PDF"
    ],
    "via": [
-    "www.assamcareer.com"
+    "www.assamcareer.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.assamcareer.com/2021/06/gauhati-university.html",
    "pdfUrl": "",
@@ -6297,6 +6303,117 @@
    "applyUrl": ""
   },
   {
+   "id": "ea38152ba3a07198",
+   "org": "DSCI Housekeeping Staff/Safai Karamchari",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DSCI Housekeeping Staff/Safai Karamchari Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.icsil.in/",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/dsci-housekeeping-staff-safai-karamchari-unskilled-recruitment-2026-3094138",
+   "pdfUrl": "",
+   "siteUrl": "https://www.icsil.in/",
+   "applyUrl": "https://www.icsil.in/"
+  },
+  {
+   "id": "4c8b1a58b20ea004",
+   "org": "BJRMH",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "BJRMH Recruitment 2026 – Walk-in for 5 Senior Resident Posts",
+   "officialUrl": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wbjrmh.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Delhi",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bjrmh-recruitment-2026-senior-resident-3094093",
+   "pdfUrl": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wbjrmh.pdf",
+   "siteUrl": "https://health.delhi.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ad7f81e069e52fdc",
+   "org": "Lady Irwin College Administrative Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Lady Irwin College Administrative Officer Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://www.du.ac.in/uploads/new-web/24122026-Deputation%20AO%2024.12.2026.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Delhi",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/lady-irwin-college-administrative-officer-recruitment-2026-3094082",
+   "pdfUrl": "https://www.du.ac.in/uploads/new-web/24122026-Deputation%20AO%2024.12.2026.pdf",
+   "siteUrl": "https://www.ladyirwin.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "cb8cc94e83df4a05",
+   "org": "IGNCA",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IGNCA Recruitment 2026 – Walkin for 2 Carpenter, Archive Attendant Posts",
+   "officialUrl": "https://ignca.gov.in/vaccancy/24122026-Adv-Carpenter.pdf",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Delhi",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ignca-recruitment-2026-carpenter-archive-attendant-3094045",
+   "pdfUrl": "https://ignca.gov.in/vaccancy/24122026-Adv-Carpenter.pdf",
+   "siteUrl": "https://ignca.gov.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "c5a2fa75f8aed716",
    "org": "AIIMS Senior Consultant (Centre for Community Medicine)",
    "region": "india",
@@ -6377,6 +6494,33 @@
    "postUrl": "https://www.freejobalert.com/articles/department-of-fisheries-deputy-director-civil-recruitment-2026-3093995",
    "pdfUrl": "https://vacancy.dopt.gov.in/Uploads/FISH_11zonPUODM.pdf",
    "siteUrl": "https://dopt.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "02a6397a1bf7db62",
+   "org": "IARI Young Professional II (Microbiology)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IARI Young Professional II (Microbiology) Recruitment 2026 – Walkin",
+   "officialUrl": "https://iari.res.in/files/jobs/Young_professional_II_14122026.pdf",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Delhi",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iari-young-professional-ii-recruitment-2026-3090321",
+   "pdfUrl": "https://iari.res.in/files/jobs/Young_professional_II_14122026.pdf",
+   "siteUrl": "https://www.iari.res.in/",
    "applyUrl": ""
   },
   {
@@ -7129,76 +7273,1010 @@
    "pdfUrl": "",
    "siteUrl": "http://recruitment.iitgn.ac.in/projectstaff/",
    "applyUrl": "http://recruitment.iitgn.ac.in/projectstaff/"
+  },
+  {
+   "id": "277f333880847488",
+   "org": "AIIMS Rajkot Project Technical Support II",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "AIIMS Rajkot Project Technical Support II Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.aiimsrajkot.edu.in/api/files/Contractual%20staff%20advertisement%20for%20the%20Project%20AIIMS%20Rajkot.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Gujarat",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-rajkot-project-technical-support-ii-recruitment-2026-3090650",
+   "pdfUrl": "https://www.aiimsrajkot.edu.in/api/files/Contractual%20staff%20advertisement%20for%20the%20Project%20AIIMS%20Rajkot.pdf",
+   "siteUrl": "https://www.aiimsrajkot.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "8044478d32fd5e9d",
+   "org": "JKSSB",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "JKSSB Recruitment 2026 – Apply Online for 274 Sub-Inspector, Sub-Inspector Posts",
+   "officialUrl": "https://jkssb.nic.in/Pdf/Advertisement_Notification_14OF2026_26122026.pdf",
+   "lastDate": "2027-02-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jammu & Kashmir",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-sub-inspector-sub-inspector-telecommunication-3094395",
+   "pdfUrl": "https://jkssb.nic.in/Pdf/Advertisement_Notification_14OF2026_26122026.pdf",
+   "siteUrl": "https://www.jkssb.nic.in/",
+   "applyUrl": "https://www.jkssb.nic.in/"
+  },
+  {
+   "id": "4bbec5d0617e6a59",
+   "org": "SVIMS Faculty",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "SVIMS Faculty Recruitment 2026 – Apply Offline for 76 Professor, Associate & Assistant Professor Posts",
+   "officialUrl": "https://svimstpt.ap.nic.in/jobs_files/facultynoti-27122026.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/svims-recruitment-2026-assistant-professor-3094405",
+   "pdfUrl": "https://svimstpt.ap.nic.in/jobs_files/facultynoti-27122026.pdf",
+   "siteUrl": "https://svimstpt.ap.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "7a6b462d832b52fd",
+   "org": "NALCO Non Executive Trade Test & PEME Shortlist 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "NALCO Non Executive Trade Test & PEME Shortlist 2026 Out - Download Operator Gr.III, SUPT(JOT)-Operator & Other Posts PDF",
+   "officialUrl": "",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found · Official website link not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF",
+    "NO_OFFICIAL_LINK"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nalco-non-executive-trade-test-and-peme-shortlist-2026-3093326",
+   "pdfUrl": "",
+   "siteUrl": "",
+   "applyUrl": ""
+  },
+  {
+   "id": "f3975d44c8fd9e3e",
+   "org": "RRB NTPC UG Application Status 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "RRB NTPC UG Application Status 2026 Out – Check Accepted or Rejected Status",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrb-ntpc-undergraduate-application-status-2026-3090057",
+   "pdfUrl": "",
+   "siteUrl": "https://rrb.indianrailways.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6bf3a490b09f47df",
+   "org": "APPSC Forest Range Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "APPSC Forest Range Officer Admit Card 2025 OUT Download Link psc.ap.gov.in",
+   "officialUrl": "https://applications-psc.ap.gov.in/Download_HallTickets/",
+   "lastDate": "2027-01-26",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/appsc-forest-range-officer-admit-card-2025-3002474",
+   "pdfUrl": "",
+   "siteUrl": "https://applications-psc.ap.gov.in/Download_HallTickets/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ff7bd01afa8cfd6a",
+   "org": "Andhra University",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "Andhra University Recruitment 2026 – Walkin for 4 Medical Officer, Radiographer and More Posts",
+   "officialUrl": "https://www.andhrauniversity.edu.in/file-desk/updates/26-12-2026/6b2f8cd08a56c.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/andhra-university-recruitment-2026-medical-officer-radiographer-3094346",
+   "pdfUrl": "https://www.andhrauniversity.edu.in/file-desk/updates/26-12-2026/6b2f8cd08a56c.pdf",
+   "siteUrl": "https://andhrauniversity.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "569fe256fc3b427b",
+   "org": "East Godavari District Court Special Judicial Magistrate",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "East Godavari District Court Special Judicial Magistrate Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec01a0ba2648acd23dc7a5829968ce53/uploads/2026/12/2026122587.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/east-godavari-district-court-recruitment-2026-special-judicial-3094226",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec01a0ba2648acd23dc7a5829968ce53/uploads/2026/12/2026122587.pdf",
+   "siteUrl": "https://eastgodavari.dcourts.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "940f6f07e7acc0f0",
+   "org": "Homi Bhabha Cancer Hospital Visakhapatnam",
+   "region": "india",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "Homi Bhabha Cancer Hospital Visakhapatnam Recruitment 2026 – Walkin for 5 Fire Man, Fire Supervisor Posts",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-27",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Private company / school: owner check"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "PRIVATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/homi-bhabha-cancer-hospital-visakhapatnam-recruitment-2026-fire-man-3094112",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "3303912a3b6ee409",
+   "org": "ANGRAU Lady Physical Director (Physical Education)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "ANGRAU Lady Physical Director (Physical Education) Recruitment 2026 – Walkin",
+   "officialUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/LadyPD_Naira.pdf",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/angrau-lady-physical-director-recruitment-2026-3094068",
+   "pdfUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/LadyPD_Naira.pdf",
+   "siteUrl": "https://angrau.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "26f3f5e6cded22d3",
+   "org": "IGNCA Project Assistant (Finance & Accounts)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "IGNCA Project Assistant (Finance & Accounts) Recruitment 2026 – Walkin",
+   "officialUrl": "https://ignca.gov.in/vaccancy/24122026-Adv-Project%20Assistant-tirupati.pdf",
+   "lastDate": "2027-01-27",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ignca-project-assistant-accounts-recruitment-2026-3094061",
+   "pdfUrl": "https://ignca.gov.in/vaccancy/24122026-Adv-Project%20Assistant-tirupati.pdf",
+   "siteUrl": "https://ignca.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "8a7522ed5944f634",
+   "org": "ANGRAU Research Associate (Soil Science)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "ANGRAU Research Associate (Soil Science) Recruitment 2026 – Walkin",
+   "officialUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/RA_RARS_LAMNoti_.pdf",
+   "lastDate": "2027-01-09",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/angrau-research-associate-ra-recruitment-2026-3094003",
+   "pdfUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/RA_RARS_LAMNoti_.pdf",
+   "siteUrl": "https://angrau.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e31a8186beeebcde",
+   "org": "District Court, Kadapa Special Judicial Magistrate of II Class",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "District Court, Kadapa Special Judicial Magistrate of II Class Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec03333cb763facc6ce398ff83845f22/uploads/2026/12/2026122486.pdf",
+   "lastDate": "2027-01-18",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/district-court-kadapa-recruitment-2026-special-judicial-magistrate-3093901",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec03333cb763facc6ce398ff83845f22/uploads/2026/12/2026122486.pdf",
+   "siteUrl": "https://kadapa.dcourts.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6297aa44f190d90d",
+   "org": "ANGRAU Lady Physical Director",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "ANGRAU Lady Physical Director Recruitment 2026 – Walkin",
+   "officialUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/LPD_AG_BPT_.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/angrau-lady-physical-director-recruitment-2026-3093645",
+   "pdfUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/LPD_AG_BPT_.pdf",
+   "siteUrl": "https://angrau.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a2dc43848293c27a",
+   "org": "ANGRAU Part time Medical Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "ANGRAU Part time Medical Officer Recruitment 2026 – Walk-in",
+   "officialUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/PTMO_AG_PVDL.pdf",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/angrau-part-time-medical-officer-recruitment-2026-3093495",
+   "pdfUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/PTMO_AG_PVDL.pdf",
+   "siteUrl": "https://angrau.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "50712f659fd18dd3",
+   "org": "TMC HBCHRC Visakhapatnam Senior Resident",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "TMC HBCHRC Visakhapatnam Senior Resident Recruitment 2026 – Walkin",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tmc-hbchrc-visakhapatnam-senior-resident-recruitment-2026-3092922",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "73dad198d2ab606f",
+   "org": "ICAR-CRRI-RCRRS Young Professional I",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "ICAR-CRRI-RCRRS Young Professional I Recruitment 2026 – Walkin",
+   "officialUrl": "https://icar-crri.in/wp-content/uploads/2026/12/EAP-490.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-crri-rcrrs-young-professional-i-yp-i-recruitment-2026-3091527",
+   "pdfUrl": "https://icar-crri.in/wp-content/uploads/2026/12/EAP-490.pdf",
+   "siteUrl": "https://icar-crri.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "d55fb4db0cb054bd",
+   "org": "RRB NTPC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "RRB NTPC Admit Card 2026 Out - Download CBT 1 Hall Ticket",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "lastDate": "2027-01-26",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrb-ntpc-admit-card-2026-3093320",
+   "pdfUrl": "",
+   "siteUrl": "https://rrb.indianrailways.gov.in/",
+   "applyUrl": "https://rrb.indianrailways.gov.in/"
+  },
+  {
+   "id": "4d11e8569c301335",
+   "org": "RRB NTPC UG City Intimation Slip 2026-27 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "RRB NTPC UG City Intimation Slip 2026-27 Out - Check CBT 1 Exam City and Date Here",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "lastDate": "2027-01-26",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrb-ntpc-ug-city-intimation-slip-2026-3093831",
+   "pdfUrl": "",
+   "siteUrl": "https://rrb.indianrailways.gov.in/",
+   "applyUrl": "https://rrb.indianrailways.gov.in/"
+  },
+  {
+   "id": "864e8d465ddce2cf",
+   "org": "HBCH&RC Muzaffarpur Multi-Tasking Staff",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "HBCH&RC Muzaffarpur Multi-Tasking Staff Recruitment 2026 – Walkin for 18 Posts",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-27",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-multi-tasking-staff-mts-recruitment-2026-3094176",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "59c55faadf24780b",
+   "org": "AIIMS Patna Faculty",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "AIIMS Patna Faculty Recruitment 2026 – Apply Online for 42 Professor, Associate Professor and More Posts",
+   "officialUrl": "https://api.aiimspatna.edu.in/advertisement/Medical%20Faculty%20Recruitment%20Advertisement%20Dated%2022122026.pdf",
+   "lastDate": "2027-02-05",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-patna-faculty-recruitment-2026-apply-online-for-42-professor-associate-professor-and-more-posts-3093085",
+   "pdfUrl": "https://api.aiimspatna.edu.in/advertisement/Medical%20Faculty%20Recruitment%20Advertisement%20Dated%2022122026.pdf",
+   "siteUrl": "https://aiimspatna.edu.in/",
+   "applyUrl": "https://aiimspatna.edu.in/"
+  },
+  {
+   "id": "bfe3b35d2354f11b",
+   "org": "BSSC Stenographer/Steno Typist Grade III 2025 Correction Form 2026",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "BSSC Stenographer/Steno Typist Grade III 2025 Correction Form 2026 - Edit Link",
+   "officialUrl": "https://bssc.bihar.gov.in/Advertisement/4613_notice.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bssc-stenographer-correction-edit-form-2026-3075690",
+   "pdfUrl": "https://bssc.bihar.gov.in/Advertisement/4613_notice.pdf",
+   "siteUrl": "https://bssc.bihar.gov.in/",
+   "applyUrl": "https://bsscsteno.cbrt.co.in/login"
+  },
+  {
+   "id": "62779646cb84cfc0",
+   "org": "BPSC 70th CCE Final",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "BPSC 70th CCE Final Result 2026 - Download CCE Merit List PDF at bpsc.bihar.gov.in",
+   "officialUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-Integrated-70th-CCE-CCE_BPSC-20260620-6lmcuq.pdf",
+   "lastDate": "2027-01-26",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bpsc-70th-cce-final-result-2026-3054902",
+   "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-Integrated-70th-CCE-CCE_BPSC-20260620-6lmcuq.pdf",
+   "siteUrl": "https://bpsc.bihar.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "72927ae5d7b0234b",
+   "org": "DCPU Katihar Support Person",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "DCPU Katihar Support Person Recruitment 2027 – Apply Offline for 40 Posts",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3b5b41fac0361d157d9673ecb926af5ae/uploads/2026/12/17967226178043.pdf",
+   "lastDate": "2027-01-05",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/dcpu-katihar-support-person-recruitment-2027-3088756",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3b5b41fac0361d157d9673ecb926af5ae/uploads/2026/12/17967226178043.pdf",
+   "siteUrl": "https://katihar.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "d918502aa9ebabbb",
+   "org": "BPSC Research Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "BPSC Research Officer Recruitment 2027 (Short Notice) – Apply Online",
+   "officialUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Notice-1_BPSC-20261225-2rcpk6.pdf",
+   "lastDate": "2027-01-28",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bpsc-research-officer-recruitment-2027-3094368",
+   "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Notice-1_BPSC-20261225-2rcpk6.pdf",
+   "siteUrl": "https://www.bpsc.bihar.gov.in/",
+   "applyUrl": "https://www.bpsc.bihar.gov.in/"
+  },
+  {
+   "id": "cd9d7404191d479b",
+   "org": "AIIMS Patna Research Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "AIIMS Patna Research Assistant Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://api.aiimspatna.edu.in/advertisement/advt-NO.-986C-FMAIIMSPAT2026-22122026.pdf",
+   "lastDate": "2027-01-28",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-patna-research-assistant-recruitment-2026-apply-offline-3093350",
+   "pdfUrl": "https://api.aiimspatna.edu.in/advertisement/advt-NO.-986C-FMAIIMSPAT2026-22122026.pdf",
+   "siteUrl": "https://www.aiimspatna.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "29d9237d498c9117",
+   "org": "CNLU Patna Programme Coordinator (Lawyers’ Fellowship)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "CNLU Patna Programme Coordinator (Lawyers’ Fellowship) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-53-Program-Coordinator-Fellowship.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cnlu-patna-programme-coordinator-lawyers-fellowship-recruitment-2026-3092703",
+   "pdfUrl": "https://www.cnlu.ac.in/wp-content/uploads/2026/12/Advt.-No.-53-Program-Coordinator-Fellowship.pdf",
+   "siteUrl": "https://www.cnlu.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "44158bc61429ca21",
+   "org": "HBCH&RC Muzaffarpur",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "HBCH&RC Muzaffarpur Recruitment 2026 – Walkin for 3 Junior Research Fellow, Technician Posts",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-recruitment-2026-technician-junior-research-fellow-3092161",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "17c720225801d4b5",
+   "org": "HBCH&RC Muzaffarpur Quality Manager",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "HBCH&RC Muzaffarpur Quality Manager Recruitment 2026 – Walkin",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-quality-manager-recruitment-2026-3091625",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "4a5d55fca1e1cf64",
+   "org": "BIADA",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "BIADA Recruitment 2026 – Apply Online for 14 General Manager, Deputy General Manager Posts",
+   "officialUrl": "https://biada1.bihar.gov.in/pdf/5710.pdf",
+   "lastDate": "2027-01-13",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/biada-recruitment-2026-general-manager-deputy-general-manager-3090107",
+   "pdfUrl": "https://biada1.bihar.gov.in/pdf/5710.pdf",
+   "siteUrl": "https://biada1.bihar.gov.in/Recruitment.aspx",
+   "applyUrl": "https://biada1.bihar.gov.in/Recruitment.aspx"
+  },
+  {
+   "id": "9110cfef3fbcfe3f",
+   "org": "Collectorate West Champaran Gender Specialist",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "Collectorate West Champaran Gender Specialist Recruitment 2026 – Apply Online",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3c6e19e830859f2cb9f7c8f8cacb8d2a6/uploads/2026/12/17968967987533.pdf",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/collectorate-west-champaran-gender-specialist-recruitment-2026-3089539",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3c6e19e830859f2cb9f7c8f8cacb8d2a6/uploads/2026/12/17968967987533.pdf",
+   "siteUrl": "https://westchamparan.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "4000cb32d6e2b2db",
+   "org": "Collectorate East Champaran",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "Collectorate East Champaran Recruitment 2026 – Walkin for 8 Office Assistant, Cook and More Posts",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17966362069548.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Bihar",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/collectorate-east-champaran-recruitment-2026-office-assistant-cook-3088498",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17966362069548.pdf",
+   "siteUrl": "https://eastchamparan.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e3e015309a5c38d6",
+   "org": "Kerala PSC Various Post Short List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "Kerala PSC Various Post Short List 2026 Out - Download Woman Fire and Rescue Officer & Junior Instructor PDF",
+   "officialUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-12/Shortlist375202502_20261221.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kerala-psc-woman-fire-and-rescue-officer-and-junior-instructor-short-list-2026-3093359",
+   "pdfUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-12/Shortlist375202502_20261221.pdf",
+   "siteUrl": "https://www.keralapsc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "36749dd7d0238adf",
+   "org": "VSSC Scientist/Engineer-SC Interview Schedule 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "VSSC Scientist/Engineer-SC Interview Schedule 2026 Out - Download Interview Shortlist PDF (Advt. 336)",
+   "officialUrl": "https://www.vssc.gov.in/media-vssc/pdf/recruitments/rmts/336/Interview_Schedule_21122026.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/vssc-scientist-engineer-sc-interview-schedule-2026-3092871",
+   "pdfUrl": "https://www.vssc.gov.in/media-vssc/pdf/recruitments/rmts/336/Interview_Schedule_21122026.pdf",
+   "siteUrl": "https://www.vssc.gov.in/",
+   "applyUrl": "https://www.vssc.gov.in/media-vssc/pdf/recruitments/rmts/336/Interview_Schedule_21122026.pdf"
+  },
+  {
+   "id": "629f510fe5934b20",
+   "org": "TNPSC Group 4 Hall Ticket 2027",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "TNPSC Group 4 Hall Ticket 2027 – Check Release Date and Download Link",
+   "officialUrl": "https://tnpsc.gov.in/document/english/group_english.pdf",
+   "lastDate": "2027-01-26",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tnpsc-group-4-hall-ticket-2027-3092956",
+   "pdfUrl": "https://tnpsc.gov.in/document/english/group_english.pdf",
+   "siteUrl": "https://www.tnpsc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a6671a724bb8eb95",
+   "org": "WBP Jail Police",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "WBP Jail Police Exam Date 2026 Out - Check Warder and Female Warder Exam Schedule",
+   "officialUrl": "https://prb.wb.gov.in/uploads/recruitment/179801849293536.pdf",
+   "lastDate": "2027-01-26",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "West Bengal",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/wbp-jail-police-exam-date-2026-3093950",
+   "pdfUrl": "https://prb.wb.gov.in/uploads/recruitment/179801849293536.pdf",
+   "siteUrl": "https://prb.wb.gov.in/",
+   "applyUrl": ""
   }
  ],
  "errors": [
-  "https://ssc.gov.in/: fetch failed / ECONNRESET / read ECONNRESET",
-  "https://upsc.gov.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND upsc.gov.in",
-  "https://www.rrbcdg.gov.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND www.rrbcdg.gov.in",
-  "https://joinindianarmy.nic.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND joinindianarmy.nic.in",
-  "https://indiapostgdsonline.gov.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND indiapostgdsonline.gov.in",
-  "https://nta.ac.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND nta.ac.in",
-  "https://apsc.nic.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND apsc.nic.in",
-  "https://apsc.nic.in/advt_2026.php: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND apsc.nic.in",
-  "https://slprbassam.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND slprbassam.in",
-  "https://ghconline.gov.in/index.php/recruitment/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND ghconline.gov.in",
-  "https://nhm.assam.gov.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND nhm.assam.gov.in",
-  "https://dhs.assam.gov.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND dhs.assam.gov.in",
-  "https://sebaonline.org/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND sebaonline.org",
-  "https://ahsec.assam.gov.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND ahsec.assam.gov.in",
-  "https://gauhati.ac.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND gauhati.ac.in",
-  "https://sbi.co.in/web/careers/current-openings: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND sbi.co.in",
-  "https://www.ibps.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND www.ibps.in",
-  "https://opportunities.rbi.org.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND opportunities.rbi.org.in",
-  "https://www.nabard.org/careers-notices.aspx: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND www.nabard.org",
+  "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
+  "https://www.nabard.org/careers-notices.aspx: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.nabard.org:443, timeout: 10000ms)",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://www.oil-india.com/advertisement-list: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND www.oil-india.com",
-  "https://www.nrl.co.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND www.nrl.co.in",
-  "https://ongcindia.com/web/eng/career/recruitment-notice: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND ongcindia.com",
-  "https://iocl.com/Latest-Job-Opening: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND iocl.com",
-  "https://www.aai.aero/en/careers/recruitment: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND www.aai.aero",
-  "https://www.ncs.gov.in/: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND www.ncs.gov.in",
-  "https://www.assamcareer.com/search?max-results=60: fetch failed",
-  "https://www.freejobalert.com/latest-notifications/: fetch failed",
-  "https://www.sarkariresult.com/latestjob/: fetch failed",
-  "https://www.freejobalert.com/ap-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/arunachal-pradesh-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/bihar-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/chhattisgarh-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/delhi-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/goa-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/gujarat-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/haryana-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/hp-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/jk-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/jharkhand-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/karnataka-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/kerala-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/mp-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/maharashtra-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/manipur-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/meghalaya-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/mizoram-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/nagaland-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/odisha-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/punjab-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/rajasthan-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/sikkim-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/tn-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/telangana-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/tripura-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/up-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/uttarakhand-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/wb-government-jobs/: fetch failed",
-  "https://www.freejobalert.com/articles/ccrh-recruitment-2026-consultant-senior-research-fellow-3093512: fetch failed",
-  "https://www.freejobalert.com/articles/aiims-new-delhi-neurology-recruitment-2026-project-research-scientist-3094261: fetch failed",
-  "https://www.freejobalert.com/articles/dsci-housekeeping-staff-safai-karamchari-unskilled-recruitment-2026-3094138: fetch failed",
-  "https://www.freejobalert.com/articles/bjrmh-recruitment-2026-senior-resident-3094093: fetch failed",
-  "https://www.freejobalert.com/articles/lbsh-senior-resident-recruitment-2026-3094090: fetch failed",
-  "https://www.freejobalert.com/articles/sddmasc-recruitment-2026-senior-resident-3094086: fetch failed",
-  "https://www.freejobalert.com/articles/lady-irwin-college-administrative-officer-recruitment-2026-3094082: fetch failed",
-  "https://www.freejobalert.com/articles/ignca-recruitment-2026-carpenter-archive-attendant-3094045: fetch failed",
-  "https://www.freejobalert.com/articles/iari-young-professional-ii-recruitment-2026-3090321: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/ndfdc-recruitment-2026-chief-manager-assistant-manager-3083810: The operation was aborted due to timeout"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
 }
