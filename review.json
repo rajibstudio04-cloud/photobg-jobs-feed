@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T12:34:04.741Z",
+ "at": "2026-12-27T15:33:36.904Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -4206,7 +4206,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2027/upsrtc-conductor-all-district/",
    "pdfUrl": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
@@ -8852,6 +8853,782 @@
    "applyUrl": "https://www.iitdh.ac.in/sites/default/files/2026-12/Draft%20Advertisement%20General_Quality%20control%20engineer%20post_1.pdf"
   },
   {
+   "id": "4e23550a75935fcc",
+   "org": "NMPA Pilot",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NMPA Pilot Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://newmangaloreport.gov.in/sites/default/files/2026-12/Notification%20of%20Pilot%2014122026%20%281%29.pdf",
+   "lastDate": "2027-06-14",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nmpa-pilot-recruitment-2026-3090530",
+   "pdfUrl": "https://newmangaloreport.gov.in/sites/default/files/2026-12/Notification%20of%20Pilot%2014122026%20%281%29.pdf",
+   "siteUrl": "https://newmangaloreport.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e9eab393f7ba362c",
+   "org": "NMPA Financial Advisor and Chief Accounts Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NMPA Financial Advisor and Chief Accounts Officer Recruitment 2026 – Apply Online",
+   "officialUrl": "https://newmangaloreport.gov.in/index.php/sites/default/files/2026-12/Notification%20of%20FACAO%20with%20Annexure%20I%20to%20III%20dated%2014122026.pdf",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nmpa-financial-advisor-and-chief-accounts-officer-fa-recruitment-2026-3090528",
+   "pdfUrl": "https://newmangaloreport.gov.in/index.php/sites/default/files/2026-12/Notification%20of%20FACAO%20with%20Annexure%20I%20to%20III%20dated%2014122026.pdf",
+   "siteUrl": "https://newmangaloreport.gov.in/",
+   "applyUrl": "https://onlinevacancy.shipmin.nic.in/"
+  },
+  {
+   "id": "2b0afc8840d2d65b",
+   "org": "UIDAI Director",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "UIDAI Director Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://www.uidai.gov.in/",
+   "lastDate": "2027-02-10",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Karnataka",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/uidai-director-technology-recruitment-2026-3090119",
+   "pdfUrl": "",
+   "siteUrl": "https://www.uidai.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "3579f4275d392f2b",
+   "org": "RRI Science Communicator",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RRI Science Communicator - Social Media Recruitment 2027 – Apply Online",
+   "officialUrl": "https://www.rri.res.in/sites/default/files/other-openings/Advt_27_2026.pdf",
+   "lastDate": "2027-01-05",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rri-science-communicator-social-media-recruitment-2027-3087504",
+   "pdfUrl": "https://www.rri.res.in/sites/default/files/other-openings/Advt_27_2026.pdf",
+   "siteUrl": "https://www.rri.res.in/",
+   "applyUrl": "https://safal2.rri.res.in/"
+  },
+  {
+   "id": "ddd6846bd8cc079c",
+   "org": "CABS DRDO Junior Research Fellow",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "CABS DRDO Junior Research Fellow Recruitment 2027 – Apply Online for 18 Posts",
+   "officialUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCABS_JRF27112026.pdf",
+   "lastDate": "2027-01-24",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cabs-drdo-recruitment-2027-junior-research-fellow-jrf-3085544",
+   "pdfUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCABS_JRF27112026.pdf",
+   "siteUrl": "https://www.drdo.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "8ab66b5e49ed212f",
+   "org": "Kerala High Court Technical person for e-Sewa Kendra",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Kerala High Court Technical person for e-Sewa Kendra Recruitment 2026 – Apply Online for 162 Posts",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec037a430339c10c642c4b2251756fd1/uploads/2026/12/2026122495.pdf",
+   "lastDate": "2027-02-05",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kerala-high-court-technical-person-for-e-sewa-kendra-recruitment-2026-3093462",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec037a430339c10c642c4b2251756fd1/uploads/2026/12/2026122495.pdf",
+   "siteUrl": "https://hckrecruitment.keralacourts.in/",
+   "applyUrl": "https://hckrecruitment.keralacourts.in/"
+  },
+  {
+   "id": "a0b736e734cc0675",
+   "org": "KPESRB Skilled Worker Fitter",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "KPESRB Skilled Worker Fitter Recruitment 2027 – Apply Online",
+   "officialUrl": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/047-2026-Skilled-Worker-Fitter-FIRST-NCA-Notification-for-LC-AI-Steel-and-Industrial-Forgings-Limited.pdf",
+   "lastDate": "2027-01-22",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kpesrb-skilled-worker-fitter-recruitment-2027-3094382",
+   "pdfUrl": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/047-2026-Skilled-Worker-Fitter-FIRST-NCA-Notification-for-LC-AI-Steel-and-Industrial-Forgings-Limited.pdf",
+   "siteUrl": "https://kpesrb.kerala.gov.in/",
+   "applyUrl": "https://kpesrb.kerala.gov.in/"
+  },
+  {
+   "id": "6af7c9ae0211031b",
+   "org": "SWAK Data Entry Operator",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "SWAK Data Entry Operator Recruitment 2026 – Walkin",
+   "officialUrl": "https://envt.kerala.gov.in/storage/2026/12/SWAK-DEO-Notification.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/swak-data-entry-operator-recruitment-2026-3094158",
+   "pdfUrl": "https://envt.kerala.gov.in/storage/2026/12/SWAK-DEO-Notification.pdf",
+   "siteUrl": "https://envt.kerala.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "4c006cfd1fd8577e",
+   "org": "RARS (SZ), Vellayani Project Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "RARS (SZ), Vellayani Project Assistant Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.kau.in/sites/default/files/announcements/walk_in_interview_5.pdf",
+   "lastDate": "2027-01-22",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rars-sz-vellayani-project-assistant-recruitment-2026-3093949",
+   "pdfUrl": "https://www.kau.in/sites/default/files/announcements/walk_in_interview_5.pdf",
+   "siteUrl": "https://www.kau.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6095c7c39ef666ed",
+   "org": "ICAR-CPCRI Field Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICAR-CPCRI Field Assistant Recruitment 2026 – Walkin",
+   "officialUrl": "https://cpcri.gov.in/filemgr/webfs/vacancy/Field_Assistant12012027.pdf",
+   "lastDate": "2027-01-08",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-cpcri-field-assistant-recruitment-2026-3093843",
+   "pdfUrl": "https://cpcri.gov.in/filemgr/webfs/vacancy/Field_Assistant12012027.pdf",
+   "siteUrl": "https://cpcri.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "129a37b1ba31a839",
+   "org": "FSI",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "FSI Recruitment 2026 – Apply Offline for 3 Carpenter, Slipway Worker and More Posts",
+   "officialUrl": "https://fsi.gov.in/sites/default/files/job-opportunities-document/Kochi%20Base%20Vacancy%20Notification.pdf",
+   "lastDate": "2027-02-26",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/fsi-recruitment-2026-carpenter-slipway-worker-3093679",
+   "pdfUrl": "https://fsi.gov.in/sites/default/files/job-opportunities-document/Kochi%20Base%20Vacancy%20Notification.pdf",
+   "siteUrl": "https://fsi.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2eef1dca5dadb0c6",
+   "org": "KAU Assistant Professor (Agricultural Statistics)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "KAU Assistant Professor (Agricultural Statistics) Recruitment 2026 – Walk-in",
+   "officialUrl": "https://kau.in/",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kau-assistant-professor-agricultural-statistics-recruitment-2026-3093480",
+   "pdfUrl": "",
+   "siteUrl": "https://kau.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "12cdc120a8a60fdc",
+   "org": "ICAR-CIFT Young Professional I (PME Cell)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICAR-CIFT Young Professional I (PME Cell) Recruitment 2026 – Walkin",
+   "officialUrl": "https://cift.res.in/uploads/userfiles/Doc019.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-cift-young-professional-i-recruitment-2026-3093209",
+   "pdfUrl": "https://cift.res.in/uploads/userfiles/Doc019.pdf",
+   "siteUrl": "https://www.cift.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "49edad7708b5a91e",
+   "org": "ICAR-CPCRI",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICAR-CPCRI Recruitment 2026 – Walkin for 2 Project Fellow, Field Assistant Posts",
+   "officialUrl": "https://cpcri.gov.in/filemgr/webfs/vacancy/Advt_21_12_2026.pdf",
+   "lastDate": "2027-01-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-cpcri-recruitment-2026-field-assistant-project-fellow-3092964",
+   "pdfUrl": "https://cpcri.gov.in/filemgr/webfs/vacancy/Advt_21_12_2026.pdf",
+   "siteUrl": "https://cpcri.icar.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "822deca12af120e4",
+   "org": "SCTIMST",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "SCTIMST Apprentice Trainee in Pathology Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.sctimst.ac.in/",
+   "lastDate": "2027-01-22",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/sctimst-apprentice-trainee-in-pathology-recruitment-2026-3092844",
+   "pdfUrl": "",
+   "siteUrl": "https://www.sctimst.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "22f8ef5b2950fa9d",
+   "org": "ICAR-CIFT Young Professional-II",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICAR-CIFT Young Professional-II Recruitment 2026 – Walk-in",
+   "officialUrl": "https://cift.res.in/uploads/userfiles/DOC122126-12212026154727.pdf",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-cift-young-professional-ii-recruitment-2026-3092591",
+   "pdfUrl": "https://cift.res.in/uploads/userfiles/DOC122126-12212026154727.pdf",
+   "siteUrl": "https://cift.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "0d04795ebd4bab54",
+   "org": "Kasaragod District Court Confidential Assistant Grade II",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Kasaragod District Court Confidential Assistant Grade II Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec037a430339c10c642c4b2251756fd1/uploads/2026/12/2026121573.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kasaragod-district-court-confidential-assistant-grade-recruitment-2026-3090844",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec037a430339c10c642c4b2251756fd1/uploads/2026/12/2026121573.pdf",
+   "siteUrl": "https://districts.ecourts.gov.in/kasaragod",
+   "applyUrl": ""
+  },
+  {
+   "id": "ba44bc877b2d1be5",
+   "org": "CoPA Deputy Chief Mechanical Engineer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "CoPA Deputy Chief Mechanical Engineer Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cochinport.gov.in/uploads/tenders_attachments/career_1220_1797327658_655.pdf",
+   "lastDate": "2027-02-15",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/copa-deputy-chief-mechanical-engineer-mechanical-recruitment-2026-3090685",
+   "pdfUrl": "https://cochinport.gov.in/uploads/tenders_attachments/career_1220_1797327658_655.pdf",
+   "siteUrl": "https://www.cochinport.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "dd5873e68062ac42",
+   "org": "Spices Board Publicity Trainees",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Spices Board Publicity Trainees Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.indianspices.com/sites/default/files/Notification%20for%20PR%20trainees(3)(1)(1)(1).pdf",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/spices-board-publicity-trainees-recruitment-2026-walkin-3090212",
+   "pdfUrl": "https://www.indianspices.com/sites/default/files/Notification%20for%20PR%20trainees(3)(1)(1)(1).pdf",
+   "siteUrl": "https://www.indianspices.com/",
+   "applyUrl": "http://spicesboard.in/recruitment/"
+  },
+  {
+   "id": "59cc02a743d1d44a",
+   "org": "CUSAT Assistant Professor (Ship Technology)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "CUSAT Assistant Professor (Ship Technology) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://recruit.cusat.ac.in/files/NOTIFICATION_494.pdf",
+   "lastDate": "2027-01-09",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cusat-assistant-professor-ship-technology-recruitment-2026-3089329",
+   "pdfUrl": "https://recruit.cusat.ac.in/files/NOTIFICATION_494.pdf",
+   "siteUrl": "https://recruit.cusat.ac.in/",
+   "applyUrl": "https://recruit.cusat.ac.in/"
+  },
+  {
+   "id": "bfa97014471e60aa",
+   "org": "Kudumbashree Public Relations Intern",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Kudumbashree Public Relations Intern Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.kudumbashree.org/storage//files/roayf_vacancy-notification-pr-intern-tvm-district.pdf",
+   "lastDate": "2026-12-30",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kudumbashree-public-relations-intern-recruitment-2026-3088961",
+   "pdfUrl": "https://www.kudumbashree.org/storage//files/roayf_vacancy-notification-pr-intern-tvm-district.pdf",
+   "siteUrl": "https://www.kudumbashree.org/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e76e43a370cf313d",
+   "org": "ICAR CTCRI MTS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICAR CTCRI MTS Recruitment 2026 – Apply Offline for 21 Multi-Tasking Staff Posts",
+   "officialUrl": "https://www.ctcri.icar.gov.in/",
+   "lastDate": "2027-01-29",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-ctcri-multi-tasking-staff-recruitment-2027-3086870",
+   "pdfUrl": "",
+   "siteUrl": "https://www.ctcri.icar.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "dceea691a556ef87",
+   "org": "Cochin Port Authority Deputy Chief Vigilance Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Cochin Port Authority Deputy Chief Vigilance Officer Recruitment 2027 – Apply Offline",
+   "officialUrl": "https://cochinport.gov.in/uploads/tenders_attachments/career_1216_1795671825_268.pdf",
+   "lastDate": "2027-01-27",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cochin-port-authority-deputy-chief-vigilance-officer-recruitment-2027-3085548",
+   "pdfUrl": "https://cochinport.gov.in/uploads/tenders_attachments/career_1216_1795671825_268.pdf",
+   "siteUrl": "https://cochinport.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "69b60f37bf40067e",
+   "org": "BOBCAPS Retail Broking –Cluster Head",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "BOBCAPS Retail Broking –Cluster Head Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.bobcaps.in/media/itrbwa32/jd-retail-broking-cluster-head.pdf",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bobcaps-retail-broking-cluster-head-recruitment-2026-apply-online-3084230",
+   "pdfUrl": "https://www.bobcaps.in/media/itrbwa32/jd-retail-broking-cluster-head.pdf",
+   "siteUrl": "https://www.bobcaps.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "623a6cc5b31d7a9e",
+   "org": "IISER Thiruvananthapuram Shortlisted Candidates List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IISER Thiruvananthapuram Shortlisted Candidates List 2026 Out - Download Various Regular Posts PDF",
+   "officialUrl": "https://www.iisertvm.ac.in/",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iiser-thiruvananthapuram-shortlisted-candidates-list-2026-3093858",
+   "pdfUrl": "",
+   "siteUrl": "https://www.iisertvm.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "cc377d325b1a7825",
+   "org": "ICMR NITHR",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICMR NITHR Recruitment 2026 Notification Out for 31 Posts, 10th Pass to PG Candidates Eligible",
+   "officialUrl": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798087745_advt07hindi.PDF",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icmr-nithr-recruitment-2026-deo-driver-semi-skilled-3093871",
+   "pdfUrl": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798087745_advt07hindi.PDF",
+   "siteUrl": "https://www.nirth.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "51205cb1f23f543c",
+   "org": "NDVSU Teaching Associate",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NDVSU Teaching Associate Recruitment 2027 – Apply Offline",
+   "officialUrl": "https://www.ndvsu.org/",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Madhya Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ndvsu-teaching-associate-contractual-recruitment-2027-3094371",
+   "pdfUrl": "",
+   "siteUrl": "https://www.ndvsu.org/",
+   "applyUrl": ""
+  },
+  {
+   "id": "cd98abea677bd0b3",
+   "org": "IIT Indore Senior Research Fellow (Computer Science and Engineering)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IIT Indore Senior Research Fellow (Computer Science and Engineering) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.iiti.ac.in/uploads/career/2026/Dec/0cc5ba4f19f14edbd27ef3ae8b616a7c.pdf",
+   "lastDate": "2027-01-04",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iit-indore-senior-research-fellow-srf-computer-recruitment-2026-3094293",
+   "pdfUrl": "https://www.iiti.ac.in/uploads/career/2026/Dec/0cc5ba4f19f14edbd27ef3ae8b616a7c.pdf",
+   "siteUrl": "https://people.iiti.ac.in/~puneet/",
+   "applyUrl": ""
+  },
+  {
    "id": "8044478d32fd5e9d",
    "org": "JKSSB",
    "region": "india",
@@ -8991,33 +9768,6 @@
    "postUrl": "https://www.freejobalert.com/articles/andhra-university-recruitment-2026-medical-officer-radiographer-3094346",
    "pdfUrl": "https://www.andhrauniversity.edu.in/file-desk/updates/26-12-2026/6b2f8cd08a56c.pdf",
    "siteUrl": "https://andhrauniversity.edu.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "569fe256fc3b427b",
-   "org": "East Godavari District Court Special Judicial Magistrate",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "East Godavari District Court Special Judicial Magistrate Recruitment 2026 – Apply Offline",
-   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec01a0ba2648acd23dc7a5829968ce53/uploads/2026/12/2026122587.pdf",
-   "lastDate": "2027-01-07",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Andhra Pradesh",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/east-godavari-district-court-recruitment-2026-special-judicial-3094226",
-   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec01a0ba2648acd23dc7a5829968ce53/uploads/2026/12/2026122587.pdf",
-   "siteUrl": "https://eastgodavari.dcourts.gov.in/",
    "applyUrl": ""
   },
   {
@@ -9707,6 +10457,62 @@
    "postUrl": "https://www.freejobalert.com/articles/shri-hublal-adarsh-sanskrit-mahavidyalaya-teacher-recruitment-2026-3094411",
    "pdfUrl": "https://www.ssvv.ac.in/download/advt/advt-2026/hublal_smv_advt.pdf",
    "siteUrl": "https://ssvv.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "12030e6c6040db6f",
+   "org": "Enforcement Directorate",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "Enforcement Directorate Recruitment 2027 – 124 Legal Consultant Posts",
+   "officialUrl": "https://enforcementdirectorate.gov.in/media/vacancy-documents/da8b065c-15af-4e79-9b7e-2ea33787cdbd_Notice%20for%20hiring%20the%20additional%20124%20LCs.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2026/12/ed.html",
+   "pdfUrl": "https://enforcementdirectorate.gov.in/media/vacancy-documents/da8b065c-15af-4e79-9b7e-2ea33787cdbd_Notice%20for%20hiring%20the%20additional%20124%20LCs.pdf",
+   "siteUrl": "https://enforcementdirectorate.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "7b5974bf8e8e328a",
+   "org": "QISCET",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "QISCET Recruitment 2026 – Walkin for 4 Professor, Associate Professor and More Posts",
+   "officialUrl": "https://qiscet.edu.in/",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/qiscet-recruitment-2026-professor-associate-professor-3094419",
+   "pdfUrl": "",
+   "siteUrl": "https://qiscet.edu.in/",
    "applyUrl": ""
   }
  ],
