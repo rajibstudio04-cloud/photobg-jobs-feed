@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T06:33:10.692Z",
+ "at": "2026-12-28T13:17:43.177Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -2299,7 +2299,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2026/isro-ursc-technician-driver-04-26/",
    "pdfUrl": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Dec/NoticeforCBT_17122026.pdf",
@@ -10608,6 +10609,118 @@
    "applyUrl": ""
   },
   {
+   "id": "c9830126ff1e0faa",
+   "org": "TNPSC CTSE Non Interview Post II",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "TNPSC CTSE Non Interview Post II Notification 2026 Out for 1166 Posts - Apply Online",
+   "officialUrl": "https://tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tnpsc-recruitment-2027-assistant-engineer-and-chemist-3087596",
+   "pdfUrl": "https://tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf",
+   "siteUrl": "https://www.tnpsc.gov.in/",
+   "applyUrl": "https://www.tnpscexams.in/"
+  },
+  {
+   "id": "d329ea18fd97b70a",
+   "org": "Gandhigram Rural Institute Guest Faculty / Teaching Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Gandhigram Rural Institute Guest Faculty / Teaching Assistant Recruitment 2026 – Walk-in",
+   "officialUrl": "https://www.ruraluniv.ac.in/",
+   "lastDate": "2026-12-29",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gandhigram-rural-institute-guest-faculty-teaching-recruitment-2026-3090769",
+   "pdfUrl": "",
+   "siteUrl": "https://www.ruraluniv.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "045a49f49da404e2",
+   "org": "Chennai Port Authority Traffic Manager",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Chennai Port Authority Traffic Manager Recruitment 2027 – Apply Online",
+   "officialUrl": "https://www.chennaiport.gov.in/",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/chennai-port-authority-traffic-manager-recruitment-2027-apply-online-3084678",
+   "pdfUrl": "",
+   "siteUrl": "https://www.chennaiport.gov.in/",
+   "applyUrl": "https://onlinevacancy.shipmin.nic.in/"
+  },
+  {
+   "id": "042dd41e77b0fc49",
+   "org": "BEL ITI",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "BEL ITI Apprentice Recruitment 2026 – Walkin for 15 Posts",
+   "officialUrl": "https://bel-india.in/wp-content/uploads/2026/12/FINAL_2026-27_ITI-WEB-AD.pdf",
+   "lastDate": "2027-01-13",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bel-recruitment-2026-iti-apprentice-3093340",
+   "pdfUrl": "https://bel-india.in/wp-content/uploads/2026/12/FINAL_2026-27_ITI-WEB-AD.pdf",
+   "siteUrl": "http://www.bel-india.in/",
+   "applyUrl": "https://apprenticeshipindia.gov.in/"
+  },
+  {
    "id": "8044478d32fd5e9d",
    "org": "JKSSB",
    "region": "india",
@@ -12069,12 +12182,501 @@
    "pdfUrl": "https://iiita.ac.in/sites/default/files/Nov2026_advertisement_dll.pdf",
    "siteUrl": "https://www.iiita.ac.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "865d5bd84d053206",
+   "org": "CRPF",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "CRPF Admit Card 2026 Out - Download Constable Tradesman PET PST Hall Ticket",
+   "officialUrl": "https://rect.crpf.gov.in/",
+   "lastDate": "2027-01-27",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/crpf-tradesman-pet-pst-admit-card-2026-3088046",
+   "pdfUrl": "",
+   "siteUrl": "https://rect.crpf.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "912a2a09d7caa104",
+   "org": "CRPF Constable Tradesman",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "CRPF Constable Tradesman Recruitment 2026 - Apply Online for 9195 Posts",
+   "officialUrl": "https://rect.crpf.gov.in/Upload/Recruitment/Recruitment%20Notice%20103042026-720.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/crpf-constable-tradesmen-recruitment-2026-apply-online-for-9195-posts-3044777",
+   "pdfUrl": "https://rect.crpf.gov.in/Upload/Recruitment/Recruitment%20Notice%20103042026-720.pdf",
+   "siteUrl": "https://crpf.gov.in/",
+   "applyUrl": "https://recruitment.crpf.gov.in/"
+  },
+  {
+   "id": "d154c3ae9623da3b",
+   "org": "Goa Samagra Shiksha",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Goa Samagra Shiksha Recruitment 2026 – Walkin for 100 Technical Assistant, Accountant and More Posts",
+   "officialUrl": "https://www.goa.gov.in/wp-content/uploads/2026/12/GSS-Advertisement-2026-27.pdf",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Goa",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/goa-samagra-shiksha-recruitment-2026-technical-assistant-accountant-3094618",
+   "pdfUrl": "https://www.goa.gov.in/wp-content/uploads/2026/12/GSS-Advertisement-2026-27.pdf",
+   "siteUrl": "https://goa.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e3324c52a7b6fcfa",
+   "org": "BISAG-N Young Professional",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "BISAG-N Young Professional Recruitment 2027 – Apply Offline for 200 Posts",
+   "officialUrl": "https://bisag-n.gov.in/",
+   "lastDate": "2027-01-22",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bisag-n-young-professional-recruitment-2027-3094615",
+   "pdfUrl": "",
+   "siteUrl": "https://bisag-n.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "c4fc367eca7f3794",
+   "org": "CSIR-NEIST",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "CSIR-NEIST Recruitment 2026 – Apply Online for 43 Technician (Technical Group – II) Posts",
+   "officialUrl": "https://www.neist.res.in/public/storage/documents/1798454264_TE_Advertisement_Full_Final.pdf",
+   "lastDate": "2027-01-26",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Assam",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/csir-neist-recruitment-2026-technician-technical-group-ii-1-3094607",
+   "pdfUrl": "https://www.neist.res.in/public/storage/documents/1798454264_TE_Advertisement_Full_Final.pdf",
+   "siteUrl": "https://www.neist.res.in/",
+   "applyUrl": "https://www.neist.res.in/"
+  },
+  {
+   "id": "16163bca7200d040",
+   "org": "SVPNPA",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "SVPNPA Recruitment 2026 – Apply Offline for 24 Stenographer, Laboratory Technician and More Posts",
+   "officialUrl": "http://www.svpnpa.gov.in/",
+   "lastDate": "2027-02-13",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/svpnpa-recruitment-2026-apply-offline-for-24-stenographer-laboratory-technician-and-more-posts-3094601",
+   "pdfUrl": "",
+   "siteUrl": "http://www.svpnpa.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2a9d0a42c1300d3d",
+   "org": "GSVM Medical College Faculty",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "GSVM Medical College Faculty Recruitment 2027 – Walkin for 132 Professor, Associate & Assistant Professor Posts",
+   "officialUrl": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf",
+   "lastDate": "2026-12-29",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gsvm-medical-college-faculty-recruitment-2027-3094514",
+   "pdfUrl": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf",
+   "siteUrl": "https://gsvmmedicalcollege.com/",
+   "applyUrl": ""
+  },
+  {
+   "id": "728ac2a842aa7130",
+   "org": "Mayiladuthurai CEMONC Staff Nurse Final Selection List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Mayiladuthurai CEMONC Staff Nurse Final Selection List 2026 Out - Download Selected Candidates PDF",
+   "officialUrl": "https://cdn.s3waas.gov.in/s33871bd64012152bfb53fdf04b401193f/uploads/2026/12/17984396518047.pdf",
+   "lastDate": "2027-01-27",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mayiladuthurai-cemonc-staff-nurse-final-selection-list-2026-3094590",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s33871bd64012152bfb53fdf04b401193f/uploads/2026/12/17984396518047.pdf",
+   "siteUrl": "https://mayiladuthurai.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "18c5fddd402c92bc",
+   "org": "AIIMS Madurai Senior Resident Written Test",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "AIIMS Madurai Senior Resident Written Test Result 2026 Out - Download Shortlisted Candidates List PDF",
+   "officialUrl": "https://aiimsmadurai.edu.in/downloads/2026/SRJR/NOV/SR%20-%20Written%20Test%20Result%201-.pdf",
+   "lastDate": "2027-01-27",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-madurai-senior-resident-written-test-result-2026-3094581",
+   "pdfUrl": "https://aiimsmadurai.edu.in/downloads/2026/SRJR/NOV/SR%20-%20Written%20Test%20Result%201-.pdf",
+   "siteUrl": "https://aiimsmadurai.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "9684f01b55ec9583",
+   "org": "KEA KREIS Teacher Provisional",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "KEA KREIS Teacher Provisional Result 2026 Out - Download KK Cadre Marks & Revised Key Notice PDF",
+   "officialUrl": "https://cetonline.karnataka.gov.in/keawebentry456/kreiskk2026/KK_1PROVISIONAl24122026kannada.pdf",
+   "lastDate": "2027-01-27",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kea-kreis-teacher-provisional-result-2026-3094569",
+   "pdfUrl": "https://cetonline.karnataka.gov.in/keawebentry456/kreiskk2026/KK_1PROVISIONAl24122026kannada.pdf",
+   "siteUrl": "https://cetonline.karnataka.gov.in/kea/",
+   "applyUrl": ""
+  },
+  {
+   "id": "c997f470a202bab2",
+   "org": "KPSC Junior Engineer and Assistant Librarian",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "KPSC Junior Engineer and Assistant Librarian Admit Card 2025 OUT kpsc.kar.nic.in",
+   "officialUrl": "https://kpsconline.karnataka.gov.in/HomePage/Index.html",
+   "lastDate": "2027-01-27",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kpsc-junior-engineer-and-assistant-librarian-admit-card-2025-3002389",
+   "pdfUrl": "",
+   "siteUrl": "https://kpsconline.karnataka.gov.in/HomePage/Index.html",
+   "applyUrl": ""
+  },
+  {
+   "id": "4d7874fdff46c1f9",
+   "org": "ICAR-CPCRI Project Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "ICAR-CPCRI Project Assistant Recruitment 2026 – Walkin for 22 Posts",
+   "officialUrl": "https://cpcri.gov.in/filemgr/webfs/vacancy/Walk-in-intrerview_Project_Asst__Selection.pdf",
+   "lastDate": "2027-01-26",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-cpcri-project-assistant-palm-climber-recruitment-2026-3094620",
+   "pdfUrl": "https://cpcri.gov.in/filemgr/webfs/vacancy/Walk-in-intrerview_Project_Asst__Selection.pdf",
+   "siteUrl": "https://cpcri.icar.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6419be99b4db902d",
+   "org": "IIA Design and Analysis Engineer (Electronics)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "IIA Design and Analysis Engineer (Electronics) Recruitment 2026 – Walk-in",
+   "officialUrl": "https://www.iiap.res.in/iia_jobs/sites/default/files/DesignAnalysisEngineerElectronics.pdf",
+   "lastDate": "2027-01-19",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iia-design-and-analysis-engineer-electronics-recruitment-2026-3094529",
+   "pdfUrl": "https://www.iiap.res.in/iia_jobs/sites/default/files/DesignAnalysisEngineerElectronics.pdf",
+   "siteUrl": "https://www.iiap.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "398fd1c309b9ee8c",
+   "org": "IBPS Clerk",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "IBPS Clerk Recruitment 2026 (CRP CSA-XVI) Last Date Extended - Apply Online 11403 Posts",
+   "officialUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+   "lastDate": "2027-01-05",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Himachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ibps-clerk-recruitment-2026-apply-online-for-crp-csa-xvi-posts-3060464",
+   "pdfUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+   "siteUrl": "https://www.ibps.in/",
+   "applyUrl": "https://www.ibps.in/"
+  },
+  {
+   "id": "acc8888f4afeb001",
+   "org": "MH-ESIS Part-Time Specialist",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "MH-ESIS Part-Time Specialist Recruitment 2026 – Walkin",
+   "officialUrl": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_NOTIFICATION_Appointment_Of_Part_Time_Specialist_on_a_Contract_Basis_at_ESI_Society_Hospital_Mulund_W_1798443022.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Maharashtra",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mh-esis-part-time-specialist-dermatologist-recruitment-2026-3094516",
+   "pdfUrl": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_NOTIFICATION_Appointment_Of_Part_Time_Specialist_on_a_Contract_Basis_at_ESI_Society_Hospital_Mulund_W_1798443022.pdf",
+   "siteUrl": "https://esic.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "64582b1bee04dc88",
+   "org": "IIITDM Kancheepuram Research Intern",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "IIITDM Kancheepuram Research Intern Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.iiitdm.ac.in/",
+   "lastDate": "2027-01-04",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iiitdm-kancheepuram-research-intern-recruitment-2026-3094587",
+   "pdfUrl": "http://old.iiitdm.ac.in/img/Recruitment/2026/Advt_SRIC_DrKannadasan.pdf",
+   "siteUrl": "https://www.iiitdm.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "b59bc8924a1a63c3",
+   "org": "AIIMS Raebareli",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "AIIMS Raebareli Recruitment 2026 – Apply Offline for 3 Medical Superintendent, Nursing Superintendent and More Posts",
+   "officialUrl": "https://www.aiimsrbl.edu.in/",
+   "lastDate": "2027-02-11",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-raebareli-recruitment-2026-medical-superintendent-3094558",
+   "pdfUrl": "",
+   "siteUrl": "https://www.aiimsrbl.edu.in/",
+   "applyUrl": ""
   }
  ],
  "errors": [
-  "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
-  "https://www.nabard.org/careers-notices.aspx: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.nabard.org:443, timeout: 10000ms)",
+  "https://www.freejobalert.com/latest-notifications/: The operation was aborted due to timeout",
+  "https://www.assamcareer.com/: fetch failed / ECONNRESET / Client network socket disconnected before secure TLS connection was established",
+  "https://www.sarkariresult.com/latestjob/: The operation was aborted due to timeout",
+  "https://ssc.gov.in/: The operation was aborted due to timeout",
+  "https://upsc.gov.in/: The operation was aborted due to timeout",
+  "https://www.rrbcdg.gov.in/: fetch failed / ETIMEDOUT / connect ETIMEDOUT 203.176.113.43:443",
+  "https://ghconline.gov.in/index.php/recruitment/: The operation was aborted due to timeout",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 4C3C0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
+  "https://www.nabard.org/careers-notices.aspx: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://iocl.com/Latest-Job-Opening: HTTP 307"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307",
+  "https://www.freejobalert.com/nagaland-government-jobs/: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/telangana-government-jobs/: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/articles/iiits-visiting-faculty-recruitment-2026-3094495: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/articles/cgssb-forest-guard-admit-card-2026-3094580: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/articles/amc-recruitment-2026-deo-laboratory-technician-3091747: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/articles/mayiladuthurai-staff-nurse-merit-list-2026-3094591: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/articles/rrb-technician-grade-i-cen-02-2026-result-2026-3094476: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/articles/district-employment-office-arwal-attenders-recruitment-2026-3094531: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/articles/drda-saran-computer-operator-recruitment-2026-apply-offline-3094497: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/articles/iit-bhilai-recruitment-2026-junior-research-fellow-research-associate-3094510: fetch failed",
+  "https://www.freejobalert.com/articles/icmr-project-research-scientist-iii-medical-recruitment-2026-3094605: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/articles/ilbs-project-research-scientist-i-recruitment-2026-3094594: The operation was aborted due to timeout",
+  "https://www.freejobalert.com/articles/niot-recruitment-2026-consultant-3091397: fetch failed",
+  "https://www.freejobalert.com/articles/tnjfu-farm-manager-contractual-recruitment-2026-3094182: The operation was aborted due to timeout"
  ]
 }
