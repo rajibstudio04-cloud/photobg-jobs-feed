@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T15:33:36.904Z",
+ "at": "2026-12-28T02:34:16.120Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -137,24 +137,6 @@
    "title": "Notification List of selected Constables/LNKs/NKs/HCs in connection with the Departmental Examination held on 22-11-2026 for promotion to the rank of ASI (UB) a",
    "officialUrl": "https://slprbassam.in/pdf/Notice2026/16122026/ASI_UB_final_select_list_final.pdf",
    "kind": "result",
-   "lastDate": "2027-01-17",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "status": "live"
-  },
-  {
-   "id": "7abe1ce1ed452e85",
-   "org": "SLPRB Assam",
-   "region": "assam",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-18",
-   "title": "Notification regarding downloading of Admit Card for Written Test by all the eligible Constables/LNKs/NKs/HCs for departmental examination for promotion to the ",
-   "officialUrl": "https://slprbassam.in/pdf/Notice2026/12112026/notification_admit_download_DPE2026_ASI_UB.pdf",
-   "kind": "admit",
    "lastDate": "2027-01-17",
    "trust": {
     "score": 80,
@@ -733,37 +715,6 @@
    "applyUrl": "https://upsconline.nic.in/"
   },
   {
-   "id": "5ad305057b0cd855",
-   "org": "WAMUL Guwahati",
-   "region": "assam",
-   "sector": "psu",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "WAMUL Guwahati Recruitment 2026 – 4 Assistant Dairy Posts",
-   "officialUrl": "https://www.purabi.org/",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Assam",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.assamcareer.com",
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.assamcareer.com/2021/05/wamul-guwahati-recruitment.html",
-   "pdfUrl": "",
-   "siteUrl": "https://www.purabi.org/",
-   "applyUrl": "http://recruitment.purabi.coop/guidelines"
-  },
-  {
    "id": "366d03f8e3e010c7",
    "org": "DUIET",
    "region": "india",
@@ -871,7 +822,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.assamcareer.com"
+    "www.assamcareer.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.assamcareer.com/2021/07/rgipt-sivasagar.html",
    "pdfUrl": "https://rgipt.ac.in/site/writereaddata/siteContent/202612151528337928JRF_MoPSW-Project.pdf",
@@ -1706,33 +1658,6 @@
    "applyUrl": "https://www.barcocesexam.in/"
   },
   {
-   "id": "6209ec70c7009e81",
-   "org": "ITAT",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "ITAT Recruitment 2026 – Apply Online for 21 Judicial Member, Accountant Member and More Posts",
-   "officialUrl": "https://itat.gov.in/public/files/upload/1796733344-dhUGZj4H-CMS.pdf",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/itat-recruitment-2026-judicial-member-accountant-member-3088816",
-   "pdfUrl": "https://itat.gov.in/public/files/upload/1796733344-dhUGZj4H-CMS.pdf",
-   "siteUrl": "https://itat.gov.in/",
-   "applyUrl": "https://limbs.gov.in/ITAT/"
-  },
-  {
    "id": "32729fcd83e68e7a",
    "org": "HOCL Executive Director & Unit-In-Charge",
    "region": "india",
@@ -1899,33 +1824,6 @@
    "postUrl": "https://www.freejobalert.com/articles/iifcl-projects-individual-consultant-recruitment-2026-apply-online-3059032",
    "pdfUrl": "https://iifclprojects.in/wp-content/uploads/2026/07/FInal-advertisement-_for-Consultants-on-Contract_17-July-2026.pdf",
    "siteUrl": "https://iifclprojects.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "53cd0e515535bd30",
-   "org": "NESAC",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "NESAC Recruitment 2026 – Walkin for 12 Project Associate, Junior Research Fellow and More Posts",
-   "officialUrl": "https://nesac.gov.in/assets/resources/2026/12/Recruitment-Advertisement-Bilingual-151226_Final.pdf",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Meghalaya",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/nesac-recruitment-2026-project-associate-junior-research-fellow-3090561",
-   "pdfUrl": "https://nesac.gov.in/assets/resources/2026/12/Recruitment-Advertisement-Bilingual-151226_Final.pdf",
-   "siteUrl": "https://nesac.gov.in/category/career/",
    "applyUrl": ""
   },
   {
@@ -2186,64 +2084,6 @@
    "pdfUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
    "siteUrl": "https://www.drdo.gov.in/",
    "applyUrl": "https://nats.education.gov.in/"
-  },
-  {
-   "id": "2d41a2fef3bd1b8f",
-   "org": "Indian Airforce AFCAT 01/2027 Batch",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Indian Airforce AFCAT 01/2027 Batch Recruitment 2026 Edit / Correction Form for Post",
-   "officialUrl": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/airforce-afcat-01-2027/",
-   "pdfUrl": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
-   "siteUrl": "https://afcat.edcil.co.in/index.html",
-   "applyUrl": "https://cdn.digialm.com/EForms/configuredHtml/33192/103253/NGfDzQxPB76GkSLNkx/login.html"
-  },
-  {
-   "id": "1b2ced882353358a",
-   "org": "Join Indian Coast Guard ICG As Assistant Commandant",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "Join Indian Coast Guard ICG As Assistant Commandant – General Duty and Technical Batch 2028 Course",
-   "officialUrl": "https://joinindiancoastguard.cdac.in/",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/coast-guard-cgcat-2028/",
-   "pdfUrl": "",
-   "siteUrl": "https://joinindiancoastguard.cdac.in/",
-   "applyUrl": "https://cdn.digialm.com/EForms/configuredHtml/33239/103262/QeWgJkBzAWo6uP1Blm/Signup.html"
   },
   {
    "id": "c401b501c9b4d7da",
@@ -3114,36 +2954,6 @@
    "pdfUrl": "https://www.ecil.co.in/jobs/Advt_13_2026.pdf",
    "siteUrl": "https://www.ecil.co.in/",
    "applyUrl": "https://ecerecprd01.ecil.gov.in/ecilerec#"
-  },
-  {
-   "id": "aa56c4bbc44e9780",
-   "org": "508 Army Base Workshop Chheoki Prayagraj Recruitments 2026",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-20",
-   "title": "508 Army Base Workshop Chheoki Prayagraj Recruitments 2026 Online Form",
-   "officialUrl": "https://www.apprenticeshipindia.gov.in/",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.sarkariresult.com",
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/508-army-base-workshop-2026/",
-   "pdfUrl": "",
-   "siteUrl": "https://www.apprenticeshipindia.gov.in/",
-   "applyUrl": "https://www.apprenticeshipindia.gov.in/"
   },
   {
    "id": "40e9eaf40c474f0a",
@@ -5362,33 +5172,6 @@
    "applyUrl": ""
   },
   {
-   "id": "a38181686e14d296",
-   "org": "NHM Jharkhand Scrutiny List 2026 Out",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "NHM Jharkhand Scrutiny List 2026 Out - Download Radiologist, Cardiologist, ENT & Other Posts PDF",
-   "officialUrl": "https://jrhms.jharkhand.gov.in/uploads/reports/9a8c1a32-1f46-49e4-a138-a50ff9080477.pdf",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Jharkhand",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/nhm-jharkhand-scrutiny-list-radiologist-cardiologist-obstetrics-gynaecology-2026-3094338",
-   "pdfUrl": "https://jrhms.jharkhand.gov.in/uploads/reports/9a8c1a32-1f46-49e4-a138-a50ff9080477.pdf",
-   "siteUrl": "https://jrhms.jharkhand.gov.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "0a55ed08e5932258",
    "org": "NHM Jharkhand SMO Scrutiny List 2026 Out",
    "region": "india",
@@ -6613,33 +6396,6 @@
    "applyUrl": ""
   },
   {
-   "id": "cfc7be8e54f018e9",
-   "org": "MoHFW Deputy Director (PMSSY)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "MoHFW Deputy Director (PMSSY) Recruitment 2026 – Apply Offline",
-   "officialUrl": "https://mohfw-dohfw.gov.in/static/uploads/2026/12/6c744ec7ee2e522096fbb0105e2e0def.pdf",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Rajasthan",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/mohfw-deputy-director-administration-recruitment-2026-3093721",
-   "pdfUrl": "https://mohfw-dohfw.gov.in/static/uploads/2026/12/6c744ec7ee2e522096fbb0105e2e0def.pdf",
-   "siteUrl": "https://www.mohfw-dohfw.gov.in/offerings/vacancies",
-   "applyUrl": ""
-  },
-  {
    "id": "7340d1cf089ccd98",
    "org": "DA&FW Assistant Soil Conservation Officer",
    "region": "india",
@@ -6718,33 +6474,6 @@
    "postUrl": "https://www.freejobalert.com/articles/jnu-senior-research-fellow-recruitment-2026-3093407",
    "pdfUrl": "https://jnu.ac.in/sites/default/files/career/ApplicationForm-SRF-AKSarkar-Dec%2026.pdf",
    "siteUrl": "https://www.jnu.ac.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "57687cd848c86ced",
-   "org": "GeM Chief Manager",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "GeM Chief Manager – Buyer Management – Central Ministries & CPSEs Recruitment 2026 – Apply Online",
-   "officialUrl": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/jd-chief-manager-buyer-management-central-ministri_1798004366.pdf",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Delhi",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/gem-chief-manager-buyer-management-central-ministries-recruitment-2026-3093402",
-   "pdfUrl": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/jd-chief-manager-buyer-management-central-ministri_1798004366.pdf",
-   "siteUrl": "https://gem.gov.in/",
    "applyUrl": ""
   },
   {
@@ -7246,36 +6975,6 @@
    "pdfUrl": "https://iima.ac.in/sites/default/files/2026-12/CSA_RA_Dec_2026_IIMA.pdf",
    "siteUrl": "https://www.iima.ac.in/",
    "applyUrl": "https://iima.ac.in/sites/default/files/2026-12/CSA_RA_Dec_2026_IIMA.pdf"
-  },
-  {
-   "id": "8c039ea1a18bcc60",
-   "org": "IIT Gandhinagar Project Associate II (Biological Sciences an",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "IIT Gandhinagar Project Associate II (Biological Sciences and Engineering) Recruitment 2026 – Apply Online",
-   "officialUrl": "http://recruitment.iitgn.ac.in/projectstaff/",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Gujarat",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/iit-gandhinagar-project-associate-ii-recruitment-2026-3091121",
-   "pdfUrl": "",
-   "siteUrl": "http://recruitment.iitgn.ac.in/projectstaff/",
-   "applyUrl": "http://recruitment.iitgn.ac.in/projectstaff/"
   },
   {
    "id": "277f333880847488",
@@ -8797,62 +8496,6 @@
    "applyUrl": ""
   },
   {
-   "id": "217b4d15ad249ec1",
-   "org": "NRLM Karnataka Cluster Supervisor",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online",
-   "officialUrl": "https://jobsksrlps.karnataka.gov.in/",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Karnataka",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/nrlm-karnataka-cluster-supervisor-skill-recruitment-2026-3091697",
-   "pdfUrl": "",
-   "siteUrl": "https://jobsksrlps.karnataka.gov.in/",
-   "applyUrl": "https://jobsksrlps.karnataka.gov.in/"
-  },
-  {
-   "id": "28fbd06929909028",
-   "org": "IIT Dharwad Civil Quality Control Engineer",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "IIT Dharwad Civil Quality Control Engineer Recruitment 2026 – Apply Online",
-   "officialUrl": "https://www.iitdh.ac.in/sites/default/files/2026-12/Draft%20Advertisement%20General_Quality%20control%20engineer%20post_1.pdf",
-   "lastDate": "2026-12-27",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Karnataka",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/iit-dharwad-civil-quality-control-engineer-recruitment-2026-3091482",
-   "pdfUrl": "https://www.iitdh.ac.in/sites/default/files/2026-12/Draft%20Advertisement%20General_Quality%20control%20engineer%20post_1.pdf",
-   "siteUrl": "https://www.iitdh.ac.in/",
-   "applyUrl": "https://www.iitdh.ac.in/sites/default/files/2026-12/Draft%20Advertisement%20General_Quality%20control%20engineer%20post_1.pdf"
-  },
-  {
    "id": "4e23550a75935fcc",
    "org": "NMPA Pilot",
    "region": "india",
@@ -9626,6 +9269,475 @@
    "postUrl": "https://www.freejobalert.com/articles/iit-indore-senior-research-fellow-srf-computer-recruitment-2026-3094293",
    "pdfUrl": "https://www.iiti.ac.in/uploads/career/2026/Dec/0cc5ba4f19f14edbd27ef3ae8b616a7c.pdf",
    "siteUrl": "https://people.iiti.ac.in/~puneet/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ce9a807591efb3c5",
+   "org": "IIT Indore Junior Research Fellow (Chemistry)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IIT Indore Junior Research Fellow (Chemistry) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.iiti.ac.in/uploads/career/2026/Dec/984c3564d4be3daed4fa31584bd181eb.pdf",
+   "lastDate": "2027-01-21",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-chemistry-recruitment-2026-3093396",
+   "pdfUrl": "https://www.iiti.ac.in/uploads/career/2026/Dec/984c3564d4be3daed4fa31584bd181eb.pdf",
+   "siteUrl": "https://iiti.ac.in/people/~biswarup/research.html",
+   "applyUrl": ""
+  },
+  {
+   "id": "f8d29d5740c195cd",
+   "org": "IIT Indore IPR Chair (Humanities and Social Sciences)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IIT Indore IPR Chair (Humanities and Social Sciences) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.iiti.ac.in/uploads/career/2026/Dec/b92f8e5fc743605b87e5acb1ddb92a16.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iit-indore-ipr-chair-humanities-and-social-sciences-recruitment-2026-3092073",
+   "pdfUrl": "https://www.iiti.ac.in/uploads/career/2026/Dec/b92f8e5fc743605b87e5acb1ddb92a16.pdf",
+   "siteUrl": "https://www.iiti.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "09b8cd14f203c93e",
+   "org": "Government Polytechnic College Betul Skilled Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Government Polytechnic College Betul Skilled Assistant Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdn.s3waas.gov.in/s31534b76d325a8f591b52d302e7181331/uploads/2026/12/17975797441205.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/government-polytechnic-college-betul-skilled-recruitment-2026-3091926",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s31534b76d325a8f591b52d302e7181331/uploads/2026/12/17975797441205.pdf",
+   "siteUrl": "https://betul.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ee3cbeb428f57781",
+   "org": "IISER Bhopal Investment Program Manager",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IISER Bhopal Investment Program Manager Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.iiserb.ac.in/assets_external/vacancy/r&d/1c052aab69cea33525dce7fc1ff3d09a.pdf",
+   "lastDate": "2027-01-22",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iiser-bhopal-investment-program-manager-recruitment-2026-3091681",
+   "pdfUrl": "https://www.iiserb.ac.in/assets_external/vacancy/r&d/1c052aab69cea33525dce7fc1ff3d09a.pdf",
+   "siteUrl": "https://www.iiserb.ac.in/",
+   "applyUrl": "https://forms.gle/b9FXHSVSXpAntAr6A"
+  },
+  {
+   "id": "c08b3d50491c944c",
+   "org": "Samrat Vikramaditya Vishwavidyalaya Visiting Vidwan",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Samrat Vikramaditya Vishwavidyalaya Visiting Vidwan Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://vikramuniv.ac.in/uploads/gallery/media/1797320096-7782672176b20eda00f7b0!Visiting%20Faculty%20Advertisement%20Institute%20of%20Dairy%20Technology%20(2).pdf?1797320342",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/samrat-vikramaditya-vishwavidyalaya-recruitment-2026-visiting-vidwan-3090652",
+   "pdfUrl": "https://vikramuniv.ac.in/uploads/gallery/media/1797320096-7782672176b20eda00f7b0!Visiting%20Faculty%20Advertisement%20Institute%20of%20Dairy%20Technology%20(2).pdf?1797320342",
+   "siteUrl": "https://www.vikramuniv.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "853e9e6ffd4eaf91",
+   "org": "NCL HEMM Operator Trainee DV List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NCL HEMM Operator Trainee DV List 2026 Out - Download Document Verification Schedule PDF",
+   "officialUrl": "https://www.nclcil.in/media/documents/Notice_No_E495_HEMM_Operator_Trainee.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Madhya Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ncl-hemm-operator-trainee-dv-list-2026-3094340",
+   "pdfUrl": "https://www.nclcil.in/media/documents/Notice_No_E495_HEMM_Operator_Trainee.pdf",
+   "siteUrl": "https://www.nclcil.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "f35448a650c5fbea",
+   "org": "MPPSC ADPPO",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "MPPSC ADPPO Result 2026 Out - Download Written Exam Merit List and Interview Shortlist PDF",
+   "officialUrl": "https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mppsc-adppo-result-2026-3093176",
+   "pdfUrl": "https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf",
+   "siteUrl": "https://mppsc.mp.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a054e78d4b2ff474",
+   "org": "NCL ITI Trade",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NCL ITI Trade Apprentice DV Date 2026 Out - Download Additional Document Verification Notice PDF",
+   "officialUrl": "https://www.nclcil.in/media/documents/NAPS_ITI.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Madhya Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ncl-iti-trade-apprentice-dv-date-2026-3092508",
+   "pdfUrl": "https://www.nclcil.in/media/documents/NAPS_ITI.pdf",
+   "siteUrl": "https://www.nclcil.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "0ad4ae2a408cb66f",
+   "org": "NCL Score Card 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NCL Score Card 2026 Out – Download HEMM Operator, Paramedical Staff and Overseer CBT Marks",
+   "officialUrl": "https://www.nclcil.in/",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ncl-score-card-2026-3088605",
+   "pdfUrl": "",
+   "siteUrl": "https://www.nclcil.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "41e7009b4ca1cffa",
+   "org": "NCL",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NCL Apprentice 3rd Waiting List 2026 Out - Download ITI, Graduate & Diploma Selected Candidates PDF",
+   "officialUrl": "https://www.nclcil.in/media/documents/Annexure_A_MOKE2sA.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Madhya Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ncl-apprentice-3rd-waiting-list-electrician-fitter-2026-3087255",
+   "pdfUrl": "https://www.nclcil.in/media/documents/Annexure_A_MOKE2sA.pdf",
+   "siteUrl": "https://www.nclcil.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "3aaa19e65bb07153",
+   "org": "MP High Court Final Select List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "MP High Court Final Select List 2026 Out - Download Class IV, Lift Man & Driver Waiting List PDF",
+   "officialUrl": "https://mphc.gov.in/storage/PDF/web_pdf/ME/Result%20Class-IV%20HC-2025%20with%20notification%2002.12.2026.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mp-high-court-employees-lift-man-driver-final-select-list-2026-3087149",
+   "pdfUrl": "https://mphc.gov.in/storage/PDF/web_pdf/ME/Result%20Class-IV%20HC-2025%20with%20notification%2002.12.2026.pdf",
+   "siteUrl": "https://mphc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e4d6beb3c144e74d",
+   "org": "WCL DV Schedule 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "WCL DV Schedule 2026 Out - Download Mining Sirdar & Assistant Foreman (Electrical) Provisional Merit List PDF",
+   "officialUrl": "https://www.westerncoal.in/",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Madhya Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/wcl-mining-sirdar-assistant-foreman-grade-c-dv-schedule-2026-3087137",
+   "pdfUrl": "",
+   "siteUrl": "https://www.westerncoal.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2db65a1c7462e6eb",
+   "org": "DLSA Vidisha Driver Interview and Driving Test Date 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DLSA Vidisha Driver Interview and Driving Test Date 2026 Out - Download Candidate List PDF",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0549c0fa7f96aa0a5fb95c62909d51/uploads/2026/11/2026113044.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Madhya Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/dlsa-vidisha-driver-interview-and-driving-test-date-2026-3086336",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0549c0fa7f96aa0a5fb95c62909d51/uploads/2026/11/2026113044.pdf",
+   "siteUrl": "https://vidisha.dcourts.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "7167863206459079",
+   "org": "MPSSB Teacher",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "MPSSB Teacher Exam Date 2025 Announced at esb.mp.gov.in Exam details here",
+   "officialUrl": "https://esb.mp.gov.in/Rulebooks/RB_2024/MSTST_PSTST_2024_examdate_04042025.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mpssb-teacher-exam-date-2025-3005010",
+   "pdfUrl": "https://esb.mp.gov.in/Rulebooks/RB_2024/MSTST_PSTST_2024_examdate_04042025.pdf",
+   "siteUrl": "https://esb.mp.gov.in/",
+   "applyUrl": "https://esb.mp.gov.in/Rulebooks/RB_2024/MSTST_PSTST_2024_examdate_04042025.pdf"
+  },
+  {
+   "id": "edb002e2b0ea6e73",
+   "org": "BAVMC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "BAVMC Recruitment 2026 – Walkin for 45 Junior Resident, Senior Resident and More Posts",
+   "officialUrl": "https://webadmin.pmc.gov.in/sites/default/files/2026-12/bavmc-jahirat-vidyarthi%3Dpade-15-12-2026.pdf",
+   "lastDate": "2027-01-09",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Maharashtra",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bavmc-recruitment-2026-junior-resident-senior-resident-3090814",
+   "pdfUrl": "https://webadmin.pmc.gov.in/sites/default/files/2026-12/bavmc-jahirat-vidyarthi%3Dpade-15-12-2026.pdf",
+   "siteUrl": "https://www.bavmcpune.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "89bca5d25781df7f",
+   "org": "Zilla Parishad Bhandara Medical Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Zilla Parishad Bhandara Medical Officer Recruitment 2026 – Apply Online",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3a8baa56554f96369ab93e4f3bb068c22/uploads/2026/12/17981090428652.pdf",
+   "lastDate": "2027-01-03",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Maharashtra",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/zilla-parishad-bhandara-contractual-medical-officer-recruitment-2026-3094018",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3a8baa56554f96369ab93e4f3bb068c22/uploads/2026/12/17981090428652.pdf",
+   "siteUrl": "https://bhandara.gov.in/",
+   "applyUrl": "https://forms.gle/QuZ77KuHV8Ny4XW9"
+  },
+  {
+   "id": "83421c3ea7dd44c8",
+   "org": "ACTREC Project Technical Support III",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ACTREC Project Technical Support III Recruitment 2026 – Walk-in",
+   "officialUrl": "https://actrec.gov.in/sites/default/files/2026-12/Final%20Advt-250-PTS-III.pdf",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Maharashtra",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/actrec-project-technical-support-iii-recruitment-2026-3093956",
+   "pdfUrl": "https://actrec.gov.in/sites/default/files/2026-12/Final%20Advt-250-PTS-III.pdf",
+   "siteUrl": "https://www.actrec.gov.in/",
    "applyUrl": ""
   },
   {
@@ -10514,12 +10626,187 @@
    "pdfUrl": "",
    "siteUrl": "https://qiscet.edu.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "536560a2c26d1b47",
+   "org": "Mission Basundhara 4.0",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Mission Basundhara 4.0 – Online Apply for Land Services",
+   "officialUrl": "https://basundhara.assam.gov.in/Docs/SOP%20BASUNDHARA%20Services.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Assam",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/10/mission-basundhara.html",
+   "pdfUrl": "https://basundhara.assam.gov.in/Docs/SOP%20BASUNDHARA%20Services.pdf",
+   "siteUrl": "https://basundhara.assam.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e0d4f361224ed392",
+   "org": "Gyanmarg Academy Numaligarh",
+   "region": "assam",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Gyanmarg Academy Numaligarh Recruitment – PGT Post",
+   "officialUrl": "",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official website link not found · Private company / school: owner check"
+   },
+   "state": "Assam",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "NO_OFFICIAL_LINK",
+    "PRIVATE"
+   ],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2019/01/gyanmarg-academy-numaligarh-recruitment.html",
+   "pdfUrl": "",
+   "siteUrl": "",
+   "applyUrl": ""
+  },
+  {
+   "id": "f59a05e182417c73",
+   "org": "Punjab and Haryana High Court Additional District & Sessions Judge",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts",
+   "officialUrl": "https://highcourtchd.gov.in/sub_pages/left_menu/recruitments/judicialofficers/openings/advts_hsjs_28122026_ae710.pdf",
+   "lastDate": "2027-01-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/punjab-and-haryana-high-court-additional-district-recruitment-2026-3094423",
+   "pdfUrl": "https://highcourtchd.gov.in/sub_pages/left_menu/recruitments/judicialofficers/openings/advts_hsjs_28122026_ae710.pdf",
+   "siteUrl": "https://www.highcourtchd.gov.in/",
+   "applyUrl": "https://www.highcourtchd.gov.in/"
+  },
+  {
+   "id": "7ee1a620261a4002",
+   "org": "Kerala PSC Security Guard Short List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Kerala PSC Security Guard Short List 2026 Out - Download Oil Palm India Physical Measurement List PDF",
+   "officialUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-12/approved_shortlist.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kerala-psc-security-guard-short-list-2026-3092551",
+   "pdfUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-12/approved_shortlist.pdf",
+   "siteUrl": "https://www.keralapsc.gov.in/",
+   "applyUrl": "https://www.keralapsc.gov.in/"
+  },
+  {
+   "id": "9715b08230e915db",
+   "org": "IOCL Haldia Refinery",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "IOCL Haldia Refinery Apprentice 4th DV List 2026 Out - Download Trade & Technician Apprentice Shortlist PDF",
+   "officialUrl": "https://iocl.com/admin/img/Apprenticeships/Files/663e3517ac8e427daa67072963fa99b8.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "West Bengal",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iocl-haldia-refinery-apprentice-4th-dv-list-2026-3093945",
+   "pdfUrl": "https://iocl.com/admin/img/Apprenticeships/Files/663e3517ac8e427daa67072963fa99b8.pdf",
+   "siteUrl": "https://iocl.com/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ed1b588942fe2b65",
+   "org": "WBSSC Group C and D",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "WBSSC Group C and D Exam Date 2026 Out for 8478 Posts at westbengalssc.com Check Details Here",
+   "officialUrl": "http://westbengalssc.com/",
+   "lastDate": "2027-01-27",
+   "kind": "admit",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "West Bengal",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/wbssc-group-c-and-d-exam-date-2026-3036079",
+   "pdfUrl": "",
+   "siteUrl": "http://westbengalssc.com/",
+   "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: curl 60 curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain was issued by an authority that is not tr",
   "https://www.nabard.org/careers-notices.aspx: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.nabard.org:443, timeout: 10000ms)",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://iocl.com/Latest-Job-Opening: HTTP 307"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307",
+  "https://www.freejobalert.com/articles/kerala-psc-various-post-assistant-manager-technician-gr-ii-final-answer-key-2026-3092604: The operation was aborted due to timeout"
  ]
 }
