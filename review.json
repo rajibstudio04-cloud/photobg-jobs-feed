@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T03:33:06.583Z",
+ "at": "2026-12-28T06:33:10.692Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -3174,7 +3174,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2026/iiit-lucknow-various-post-dec26/",
    "pdfUrl": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
@@ -3284,7 +3285,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.assamcareer.com"
+    "www.assamcareer.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.assamcareer.com/2021/01/guwahati-municipal-corporation.html",
    "pdfUrl": "https://gmc.assam.gov.in/sites/default/files/public_utility/Adv%20for%20OA%20GMC.pdf",
@@ -4525,7 +4527,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.assamcareer.com"
+    "www.assamcareer.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.assamcareer.com/2013/03/rrb-ntpc-under-graduate.html",
    "pdfUrl": "",
@@ -10408,6 +10411,203 @@
    "applyUrl": ""
   },
   {
+   "id": "cee65cd08c23bd98",
+   "org": "PSPCL",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "PSPCL Recruitment 2026 - Last Date Extended for 1450 Lineman and Sub Station Attendant Posts",
+   "officialUrl": "https://www.pspcl.in/Otherlinks/Walkin%20for%20lineman%20and%20ssa/Notice%202%20Website.pdf",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Punjab",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/pspcl-recruitment-2026-sub-station-attendant-lineman-3090606",
+   "pdfUrl": "https://www.pspcl.in/Otherlinks/Walkin%20for%20lineman%20and%20ssa/Notice%202%20Website.pdf",
+   "siteUrl": "https://www.pspcl.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ab23e8a720a69946",
+   "org": "HBCH&RC One Year Fellow (Onco-Pathology)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "HBCH&RC One Year Fellow (Onco-Pathology) Recruitment 2026 – Walkin",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-18",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Punjab",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-one-year-fellow-onco-pathology-recruitment-2026-3093969",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5db442cb980e626a",
+   "org": "IISER Mohali Junior Research Fellow",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IISER Mohali Junior Research Fellow Recruitment 2026 – Walkin",
+   "officialUrl": "https://iisermohali.ac.in/",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Punjab",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iiser-mohali-junior-research-fellow-jrf-recruitment-2026-3092865",
+   "pdfUrl": "",
+   "siteUrl": "https://iisermohali.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "bd3575019b4f4d56",
+   "org": "HBCH Punjab Fireman Cum Liftman",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "HBCH Punjab Fireman Cum Liftman Recruitment 2026 – Walkin",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Punjab",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-punjab-fireman-cum-liftman-recruitment-2026-3092613",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "de473664c9d23ad9",
+   "org": "AIIMS Bathinda",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "AIIMS Bathinda Recruitment 2026 – Walkin for 5 Project Technical Staff, Project Technical Support and More Posts",
+   "officialUrl": "https://aiimsbathinda.edu.in/images/Reqruitment/20261219112603.pdf",
+   "lastDate": "2027-01-15",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Punjab",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-bathinda-recruitment-2026-walkin-for-5-project-technical-staff-project-technical-support-and-more-posts-3092222",
+   "pdfUrl": "https://aiimsbathinda.edu.in/images/Reqruitment/20261219112603.pdf",
+   "siteUrl": "https://www.aiimsbathinda.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "c14e4a42c509f937",
+   "org": "AIIMS Jodhpur Project Research Scientist (Pediatrics)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "AIIMS Jodhpur Project Research Scientist (Pediatrics) Recruitment 2026 – Walkin",
+   "officialUrl": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1798110418_Advertisement%20NRROID.pdf",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Rajasthan",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-non-medical-recruitment-2026-3094056",
+   "pdfUrl": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1798110418_Advertisement%20NRROID.pdf",
+   "siteUrl": "https://aiimsjodhpur.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "3827cf95e914bc31",
+   "org": "Sikkim High Court Sikkim Judicial Service",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Sikkim High Court Sikkim Judicial Service Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://hcs.gov.in/hcs/sites/default/files/Notification/Employment%20Notice%2022.12.2026.pdf",
+   "lastDate": "2027-01-21",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Sikkim",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/sikkim-high-court-sikkim-judicial-service-entry-level-recruitment-2026-3093247",
+   "pdfUrl": "https://hcs.gov.in/hcs/sites/default/files/Notification/Employment%20Notice%2022.12.2026.pdf",
+   "siteUrl": "https://hcs.gov.in/hcs/",
+   "applyUrl": ""
+  },
+  {
    "id": "8044478d32fd5e9d",
    "org": "JKSSB",
    "region": "india",
@@ -11439,6 +11639,435 @@
    "postUrl": "https://www.freejobalert.com/articles/wbssc-group-c-and-d-exam-date-2026-3036079",
    "pdfUrl": "",
    "siteUrl": "http://westbengalssc.com/",
+   "applyUrl": ""
+  },
+  {
+   "id": "b2e293cb2dc8b381",
+   "org": "WAPCOS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "WAPCOS Recruitment 2027 – Apply Online for Expert, Engineer and More Posts",
+   "officialUrl": "https://www.wapcos.co.in/",
+   "lastDate": "2027-03-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/wapcos-recruitment-2027-apply-online-for-expert-engineer-and-more-posts-3075907",
+   "pdfUrl": "",
+   "siteUrl": "https://www.wapcos.co.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "7ef79afa29fc3a11",
+   "org": "NTA SWAYAM Semester",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "NTA SWAYAM Semester Exam IMB26_MG250 Advance City Intimation Slip 2026 Out - Check City Online @ nta.ac.in",
+   "officialUrl": "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nta-swayam-semester-exam-imb26-mg250-advance-city-intimation-slip-2026-3094463",
+   "pdfUrl": "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf",
+   "siteUrl": "https://nta.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "70853daa35455091",
+   "org": "RRB NTPC Graduate Final",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "RRB NTPC Graduate Final Result 2026 Out – Download Zone Wise 06/2025 Merit List PDF",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "lastDate": "2027-01-27",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrb-ntpc-graduate-final-result-2026-3092185",
+   "pdfUrl": "",
+   "siteUrl": "https://rrb.indianrailways.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2179d9846cb135bf",
+   "org": "Korea Gram Panchayat Sachiv Computer Skill Test 2026 Postponed",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Korea Gram Panchayat Sachiv Computer Skill Test 2026 Postponed - Check Official Notice PDF",
+   "officialUrl": "https://cdn.s3waas.gov.in/s37750ca3559e5b8e1f44210283368fc16/uploads/2026/12/17983583996786.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/korea-gram-panchayat-sachiv-computer-skill-test-2026-postponed-3094461",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s37750ca3559e5b8e1f44210283368fc16/uploads/2026/12/17983583996786.pdf",
+   "siteUrl": "https://korea.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "18cf3365ef0ca559",
+   "org": "RRB Group D",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "RRB Group D Recruitment 2027 - 35,600 Level 1 Vacancies, Check Application Dates",
+   "officialUrl": "https://rrb.indianrailways.gov.in/",
+   "lastDate": "2027-02-03",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrb-group-d-recruitment-2027-3094452",
+   "pdfUrl": "",
+   "siteUrl": "https://rrb.indianrailways.gov.in/",
+   "applyUrl": "https://www.rrbapply.gov.in/"
+  },
+  {
+   "id": "6e9406694521c08a",
+   "org": "Gurugram Court",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Gurugram Court Recruitment 2027 – Apply Offline for 94 Process Server and Peon Posts",
+   "officialUrl": "https://gurugram.dcourts.gov.in/",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gurugram-court-recruitment-2027-3094434",
+   "pdfUrl": "",
+   "siteUrl": "https://gurugram.dcourts.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5ee2a69f9ae8f7c6",
+   "org": "Sainik School Chittorgarh TGT Computer Science Call Letter 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Sainik School Chittorgarh TGT Computer Science Call Letter 2026 Out - Download PDF",
+   "officialUrl": "https://sschittorgarh.edu.in/SSC_ADM/images/537877CALL%20LETTER%20FOR%20RECURITMENT%20-%20NOTICE%20FORMAT%20-%20TGT%20COMPUTER%20SCIENCE%20-%2021.12.26.pdf",
+   "lastDate": "2027-01-27",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/sainik-school-chittorgarh-tgt-computer-science-call-letter-2026-3094445",
+   "pdfUrl": "https://sschittorgarh.edu.in/SSC_ADM/images/537877CALL%20LETTER%20FOR%20RECURITMENT%20-%20NOTICE%20FORMAT%20-%20TGT%20COMPUTER%20SCIENCE%20-%2021.12.26.pdf",
+   "siteUrl": "https://sschittorgarh.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "18036a60323675a8",
+   "org": "NIELIT Delhi Empanelment List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "NIELIT Delhi Empanelment List 2026 Out - Download Programmer, Sr. Programmer & Sr. System Analyst PDF",
+   "officialUrl": "https://www.nielit.gov.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nielit-delhi-empanelment-list-2026-3094450",
+   "pdfUrl": "",
+   "siteUrl": "https://www.nielit.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a213a4dd638ea22d",
+   "org": "Chandigarh District Court Eligible List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Chandigarh District Court Eligible List 2026 Out - Download Chowkidar, Gate Keeper & Parking Attendant PDF",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122674.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Chandigarh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/chandigarh-district-court-chowkidar-gate-keeper-eligible-list-2026-3094448",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec014db0f8b0fc895da263fd77fc8aec/uploads/2026/12/2026122674.pdf",
+   "siteUrl": "https://chandigarh.dcourts.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5c20467cd876a2c3",
+   "org": "UP TGT 2021 Petitioners",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "UP TGT 2021 Petitioners Result 2026 Out - Check Provisionally Selected List",
+   "officialUrl": "https://upessc.up.gov.in/Notice/ca34-40ff-4002-3257-3708.pdf",
+   "lastDate": "2027-01-27",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/up-tgt-2021-petitioners-result-3094441",
+   "pdfUrl": "https://upessc.up.gov.in/Notice/ca34-40ff-4002-3257-3708.pdf",
+   "siteUrl": "https://upessc.up.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "8bd918bb962386dd",
+   "org": "NTPC Associate",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "NTPC Associate Recruitment 2027 – Apply Online",
+   "officialUrl": "https://ntpc.co.in/",
+   "lastDate": "2027-01-02",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ntpc-associate-recruitment-2027-apply-online-3094469",
+   "pdfUrl": "",
+   "siteUrl": "https://ntpc.co.in/",
+   "applyUrl": "https://forms.gle/qi1AJpBezGvfZGKY6"
+  },
+  {
+   "id": "c2027ea92dfaac68",
+   "org": "Gujarat Police PSI DV List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Gujarat Police PSI DV List 2026 Out - 1,154 Qualified, Check Category-Wise Cut-Off Marks",
+   "officialUrl": "https://gprb.gujarat.gov.in/",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "Gujarat",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gujarat-police-psi-dv-list-2026-3094436",
+   "pdfUrl": "",
+   "siteUrl": "https://gprb.gujarat.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "141db1eb46780742",
+   "org": "RCF Kapurthala Sports Quota",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "RCF Kapurthala Sports Quota Recruitment 2027 – Apply Offline",
+   "officialUrl": "https://rcf.indianrailways.gov.in/",
+   "lastDate": "2027-01-18",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Punjab",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rcf-kapurthala-sports-quota-recruitment-2027-3094440",
+   "pdfUrl": "",
+   "siteUrl": "https://rcf.indianrailways.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "d667babfff4df9b8",
+   "org": "TN MAWS Sanitary Inspector Common Rank List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "TN MAWS Sanitary Inspector Common Rank List 2026 Out - Download CRL PDF",
+   "officialUrl": "https://www.tnurbantree.tn.gov.in/wp-content/uploads/2026/12/Sanitary-Inspector-CRL-Dated-15-12-2026.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tn-maws-sanitary-inspector-common-rank-list-2026-3091375",
+   "pdfUrl": "https://www.tnurbantree.tn.gov.in/wp-content/uploads/2026/12/Sanitary-Inspector-CRL-Dated-15-12-2026.pdf",
+   "siteUrl": "https://www.tnurbantree.tn.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5362aecd88f44bbb",
+   "org": "IIITA",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "IIITA Recruitment 2026 – Apply Online for 2 Research Associate, Junior Research Fellow Posts",
+   "officialUrl": "https://iiita.ac.in/sites/default/files/Nov2026_advertisement_dll.pdf",
+   "lastDate": "2027-06-30",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iiita-recruitment-2026-junior-research-fellow-research-associate-3083918",
+   "pdfUrl": "https://iiita.ac.in/sites/default/files/Nov2026_advertisement_dll.pdf",
+   "siteUrl": "https://www.iiita.ac.in/",
    "applyUrl": ""
   }
  ],
