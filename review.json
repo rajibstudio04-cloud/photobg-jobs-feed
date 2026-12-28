@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T13:17:43.177Z",
+ "at": "2026-12-28T15:32:01.208Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -10721,6 +10721,571 @@
    "applyUrl": "https://apprenticeshipindia.gov.in/"
   },
   {
+   "id": "d6af0573a33cc8c3",
+   "org": "TANUVAS",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "TANUVAS Recruitment 2026 – Walkin for 3 Project Associate, Scientific Administrative Assistant and More Posts",
+   "officialUrl": "https://tanuvas.ac.in/admin/uploads/vacancies/1797836647.pdf",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tanuvas-recruitment-2026-project-associate-3092437",
+   "pdfUrl": "https://tanuvas.ac.in/admin/uploads/vacancies/1797836647.pdf",
+   "siteUrl": "https://www.tanuvas.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "0a85182fa0e8c7f3",
+   "org": "Amrita Assistant Professor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Amrita Assistant Professor Recruitment 2027 – Apply Online",
+   "officialUrl": "https://www.amrita.edu/",
+   "lastDate": "2027-03-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/amrita-assistant-professor-recruitment-2027-3085985",
+   "pdfUrl": "",
+   "siteUrl": "https://www.amrita.edu/",
+   "applyUrl": ""
+  },
+  {
+   "id": "99b1dd65d21c6fb4",
+   "org": "CSMCARI Junior Research Fellow",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "CSMCARI Junior Research Fellow Recruitment 2026 – Walkin",
+   "officialUrl": "https://ccras.nic.in/wp-content/uploads/2026/12/07122026-CSM-JRF-vaccancy.pdf",
+   "lastDate": "2026-12-30",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/csmcari-recruitment-2026-junior-research-fellow-jrf-3088327",
+   "pdfUrl": "https://ccras.nic.in/wp-content/uploads/2026/12/07122026-CSM-JRF-vaccancy.pdf",
+   "siteUrl": "https://csmcarichennai.ccras.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a380d41d48fddab0",
+   "org": "Chennai Port Authority Superintending Engineer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Chennai Port Authority Superintending Engineer Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.chennaiport.gov.in/",
+   "lastDate": "2026-12-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/chpa-superintending-engineer-civil-recruitment-2026-3081474",
+   "pdfUrl": "",
+   "siteUrl": "https://www.chennaiport.gov.in/",
+   "applyUrl": "http://onlinevacancy.shipmin.nic.in/"
+  },
+  {
+   "id": "1ab1c7780b5244a1",
+   "org": "ChPA Deputy Chief Vigilance Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ChPA Deputy Chief Vigilance Officer Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.chennaiport.gov.in/",
+   "lastDate": "2027-02-05",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/chpa-deputy-chief-vigilance-officer-class-i-recruitment-2026-3093862",
+   "pdfUrl": "",
+   "siteUrl": "https://www.chennaiport.gov.in/",
+   "applyUrl": "http://onlinevacancy.shipmin.nic.in/"
+  },
+  {
+   "id": "62fae8f1397c719b",
+   "org": "UIIC Chief Information Security Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "UIIC Chief Information Security Officer Recruitment 2026 – Apply Online",
+   "officialUrl": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Notification_CISO%20Engagement%202026.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/uiic-chief-information-security-officer-ciso-recruitment-2026-3093126",
+   "pdfUrl": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Notification_CISO%20Engagement%202026.pdf",
+   "siteUrl": "https://uiic.co.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "9b91106272e36624",
+   "org": "Kanniyakumari District Child Protection Unit Case Worker",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Kanniyakumari District Child Protection Unit Case Worker Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdn.s3waas.gov.in/s38fe0093bb30d6f8c31474bd0764e6ac0/uploads/2026/12/17978542302950.pdf",
+   "lastDate": "2027-01-05",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kanniyakumari-district-child-protection-unit-case-recruitment-2026-3092761",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s38fe0093bb30d6f8c31474bd0764e6ac0/uploads/2026/12/17978542302950.pdf",
+   "siteUrl": "http://www.kanniyakumari.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "97d63320a0c93b72",
+   "org": "UIIC AO",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "UIIC AO Result 2026 Out - Download Generalists & Hindi Officers Roll Number List PDF",
+   "officialUrl": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/List%20of%20candidates%20shortlisted%20for%20Interview%20AO%202026.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/uiic-ao-administrative-officer-result-2026-3094256",
+   "pdfUrl": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/List%20of%20candidates%20shortlisted%20for%20Interview%20AO%202026.pdf",
+   "siteUrl": "https://uiic.co.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "c1fd06d5d09b7b52",
+   "org": "ISRO IPRC Written",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ISRO IPRC Written Exam Candidate List 2026 Out - Download Advt IPRC/RMT/2026/01 Registration No PDF",
+   "officialUrl": "https://www.iprc.gov.in/files/general/Application_no_of_all_selected_candidate_for_written_exam-1-1.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/isro-iprc-written-exam-candidate-list-2026-3093763",
+   "pdfUrl": "https://www.iprc.gov.in/files/general/Application_no_of_all_selected_candidate_for_written_exam-1-1.pdf",
+   "siteUrl": "https://www.iprc.gov.in/careers.html",
+   "applyUrl": "https://www.iprc.gov.in/files/general/Application_no_of_all_selected_candidate_for_written_exam-1-1.pdf"
+  },
+  {
+   "id": "d6e0ab9608443da9",
+   "org": "NIT Trichy Faculty Interview 2026 Rescheduled",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NIT Trichy Faculty Interview 2026 Rescheduled - Revised Dates to Be Notified, Check Notice PDF",
+   "officialUrl": "https://nitt.edu/home/other/jobs/faculty_recruitment_2026/Notice_Fac_Rect_2026.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-trichy-faculty-interview-2026-rescheduled-3093491",
+   "pdfUrl": "https://nitt.edu/home/other/jobs/faculty_recruitment_2026/Notice_Fac_Rect_2026.pdf",
+   "siteUrl": "https://nitt.edu/home/other/jobs/faculty_recruitment_2026/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e5be50a9662771ac",
+   "org": "NRSC Research Scientist Interview Shortlist 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "NRSC Research Scientist Interview Shortlist 2026 Out - Download RS23, RS24 & RS25 PDF",
+   "officialUrl": "https://www.nrsc.gov.in/nrscnew/assets/pdf/careers_active/Results/RS23%20Hosting%20shortlist%20for%20interviews.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Telangana",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nrsc-research-scientist-interview-shortlist-2026-3092820",
+   "pdfUrl": "https://www.nrsc.gov.in/nrscnew/assets/pdf/careers_active/Results/RS23%20Hosting%20shortlist%20for%20interviews.pdf",
+   "siteUrl": "https://www.nrsc.gov.in/",
+   "applyUrl": "https://www.nrsc.gov.in/nrscnew/assets/pdf/careers_active/Results/RS23%20Hosting%20shortlist%20for%20interviews.pdf"
+  },
+  {
+   "id": "1d77a4a26ab027aa",
+   "org": "TSPSC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "TSPSC Result 2025 Announced. Direct Link to Check TSPSC Group I Services Result 2025 tspsc.gov.in",
+   "officialUrl": "https://tspsc.gov.in/",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Telangana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tspsc-group-i-services-result-2025-3002510",
+   "pdfUrl": "",
+   "siteUrl": "https://tspsc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5862b17e57b928f0",
+   "org": "PJTAU Teaching Associate (Full time)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "PJTAU Teaching Associate (Full time) Recruitment 2026 – Walk-in",
+   "officialUrl": "https://pjtau.edu.in/",
+   "lastDate": "2027-01-08",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Telangana",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/pjtau-teaching-associate-full-time-recruitment-2026-3094074",
+   "pdfUrl": "",
+   "siteUrl": "https://pjtau.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "42d01c8b0d11c16f",
+   "org": "Collector Office, Mulugu District",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Collector Office, Mulugu District Recruitment 2026 – Apply Offline for 5 Typist, Junior Assistant and More Posts",
+   "officialUrl": "https://cdn.s3waas.gov.in/s389f0fd5c927d466d6ec9a21b9ac34ffa/uploads/2026/12/17980942417426.pdf",
+   "lastDate": "2027-02-06",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Telangana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/collector-office-mulugu-district-recruitment-2026-typist-3093886",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s389f0fd5c927d466d6ec9a21b9ac34ffa/uploads/2026/12/17980942417426.pdf",
+   "siteUrl": "https://mulugu.telangana.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "877410d7372ce98f",
+   "org": "Salar Jung Museum CCTV cum Fire Alarm System Supervisor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Salar Jung Museum CCTV cum Fire Alarm System Supervisor Recruitment 2026 – Apply Online",
+   "officialUrl": "https://salarjungmuseum.in/",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Telangana",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/salar-jung-museum-cctv-cum-fire-alarm-system-recruitment-2026-3093470",
+   "pdfUrl": "",
+   "siteUrl": "https://salarjungmuseum.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6459f1a3d3c92238",
+   "org": "UoH Guest Faculty (School of Medical Sciences)",
+   "region": "india",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "UoH Guest Faculty (School of Medical Sciences) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://uohyd.ac.in/careers-uoh/files/postings/12054.pdf",
+   "lastDate": "2026-12-29",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Private company / school: owner check"
+   },
+   "state": "Telangana",
+   "status": "waiting",
+   "reasons": [
+    "PRIVATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/uoh-guest-faculty-recruitment-2026-3092659",
+   "pdfUrl": "https://uohyd.ac.in/careers-uoh/files/postings/12054.pdf",
+   "siteUrl": "https://uohyd.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "21538fc40784d07c",
+   "org": "CSIR-NGRI Principal Project Associate",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "CSIR-NGRI Principal Project Associate Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.ngri.res.in/upload/uploadfiles/files/pp122026-17122026.pdf",
+   "lastDate": "2027-01-08",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Telangana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/csir-ngri-principal-project-associate-recruitment-2026-3092264",
+   "pdfUrl": "https://www.ngri.res.in/upload/uploadfiles/files/pp122026-17122026.pdf",
+   "siteUrl": "https://www.ngri.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "3a45e6c57bb62f65",
+   "org": "DLSA Warangal Para Legal Volunteers",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DLSA Warangal Para Legal Volunteers Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0451e6d6e679953c6311757004d8cb/uploads/2026/12/2026121825.pdf",
+   "lastDate": "2027-01-05",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Telangana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/dlsa-warangal-para-legal-volunteers-recruitment-2026-3091906",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0451e6d6e679953c6311757004d8cb/uploads/2026/12/2026121825.pdf",
+   "siteUrl": "https://ecourts.warangal.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "586e90acc5d5ccc0",
+   "org": "ICAR-IIMR Young Professional-I",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICAR-IIMR Young Professional-I Recruitment 2026 – Walk-in",
+   "officialUrl": "https://millets.res.in/ad/Notification-CCF-NPP.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Telangana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-iimr-young-professional-i-recruitment-2026-3091869",
+   "pdfUrl": "https://millets.res.in/ad/Notification-CCF-NPP.pdf",
+   "siteUrl": "https://www.millets.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "bcf4a91ef8a3a112",
+   "org": "PJTAU Teaching Associate (Central Instrumentation Cell)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "PJTAU Teaching Associate (Central Instrumentation Cell) Recruitment 2026 – Walkin",
+   "officialUrl": "https://pjtau.edu.in/wp-content/uploads/2026/12/TA-notification-CIC-lab.pdf",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Telangana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/pjtau-teaching-associate-central-instrumentation-cell-recruitment-2026-3091679",
+   "pdfUrl": "https://pjtau.edu.in/wp-content/uploads/2026/12/TA-notification-CIC-lab.pdf",
+   "siteUrl": "https://pjtau.edu.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "8044478d32fd5e9d",
    "org": "JKSSB",
    "region": "india",
@@ -11415,35 +11980,6 @@
    "applyUrl": ""
   },
   {
-   "id": "36749dd7d0238adf",
-   "org": "VSSC Scientist/Engineer-SC Interview Schedule 2026 Out",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "VSSC Scientist/Engineer-SC Interview Schedule 2026 Out - Download Interview Shortlist PDF (Advt. 336)",
-   "officialUrl": "https://www.vssc.gov.in/media-vssc/pdf/recruitments/rmts/336/Interview_Schedule_21122026.pdf",
-   "lastDate": "",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Last date not found"
-   },
-   "state": "Kerala",
-   "status": "waiting",
-   "reasons": [
-    "NO_LAST_DATE"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/vssc-scientist-engineer-sc-interview-schedule-2026-3092871",
-   "pdfUrl": "https://www.vssc.gov.in/media-vssc/pdf/recruitments/rmts/336/Interview_Schedule_21122026.pdf",
-   "siteUrl": "https://www.vssc.gov.in/",
-   "applyUrl": "https://www.vssc.gov.in/media-vssc/pdf/recruitments/rmts/336/Interview_Schedule_21122026.pdf"
-  },
-  {
    "id": "629f510fe5934b20",
    "org": "TNPSC Group 4 Hall Ticket 2027",
    "region": "india",
@@ -11752,35 +12288,6 @@
    "postUrl": "https://www.freejobalert.com/articles/wbssc-group-c-and-d-exam-date-2026-3036079",
    "pdfUrl": "",
    "siteUrl": "http://westbengalssc.com/",
-   "applyUrl": ""
-  },
-  {
-   "id": "b2e293cb2dc8b381",
-   "org": "WAPCOS",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-28",
-   "title": "WAPCOS Recruitment 2027 – Apply Online for Expert, Engineer and More Posts",
-   "officialUrl": "https://www.wapcos.co.in/",
-   "lastDate": "2027-03-31",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Delhi",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/wapcos-recruitment-2027-apply-online-for-expert-engineer-and-more-posts-3075907",
-   "pdfUrl": "",
-   "siteUrl": "https://www.wapcos.co.in/",
    "applyUrl": ""
   },
   {
@@ -12238,33 +12745,6 @@
    "applyUrl": "https://recruitment.crpf.gov.in/"
   },
   {
-   "id": "d154c3ae9623da3b",
-   "org": "Goa Samagra Shiksha",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-28",
-   "title": "Goa Samagra Shiksha Recruitment 2026 – Walkin for 100 Technical Assistant, Accountant and More Posts",
-   "officialUrl": "https://www.goa.gov.in/wp-content/uploads/2026/12/GSS-Advertisement-2026-27.pdf",
-   "lastDate": "2027-01-11",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Goa",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/goa-samagra-shiksha-recruitment-2026-technical-assistant-accountant-3094618",
-   "pdfUrl": "https://www.goa.gov.in/wp-content/uploads/2026/12/GSS-Advertisement-2026-27.pdf",
-   "siteUrl": "https://goa.gov.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "e3324c52a7b6fcfa",
    "org": "BISAG-N Young Professional",
    "region": "india",
@@ -12313,7 +12793,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.assamcareer.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/csir-neist-recruitment-2026-technician-technical-group-ii-1-3094607",
    "pdfUrl": "https://www.neist.res.in/public/storage/documents/1798454264_TE_Advertisement_Full_Final.pdf",
@@ -12380,14 +12861,14 @@
    "applyUrl": ""
   },
   {
-   "id": "728ac2a842aa7130",
-   "org": "Mayiladuthurai CEMONC Staff Nurse Final Selection List 2026 Out",
+   "id": "1e8e12f3a3781384",
+   "org": "Mayiladuthurai Staff Nurse Merit List 2026 Out",
    "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-28",
-   "title": "Mayiladuthurai CEMONC Staff Nurse Final Selection List 2026 Out - Download Selected Candidates PDF",
-   "officialUrl": "https://cdn.s3waas.gov.in/s33871bd64012152bfb53fdf04b401193f/uploads/2026/12/17984396518047.pdf",
+   "title": "Mayiladuthurai Staff Nurse Merit List 2026 Out - Download Selected Candidates & Withheld List PDF",
+   "officialUrl": "https://cdn.s3waas.gov.in/s33871bd64012152bfb53fdf04b401193f/uploads/2026/12/17984395922682.pdf",
    "lastDate": "2027-01-27",
    "kind": "result",
    "trust": {
@@ -12401,8 +12882,8 @@
    "via": [
     "www.freejobalert.com"
    ],
-   "postUrl": "https://www.freejobalert.com/articles/mayiladuthurai-cemonc-staff-nurse-final-selection-list-2026-3094590",
-   "pdfUrl": "https://cdn.s3waas.gov.in/s33871bd64012152bfb53fdf04b401193f/uploads/2026/12/17984396518047.pdf",
+   "postUrl": "https://www.freejobalert.com/articles/mayiladuthurai-staff-nurse-merit-list-2026-3094591",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s33871bd64012152bfb53fdf04b401193f/uploads/2026/12/17984395922682.pdf",
    "siteUrl": "https://mayiladuthurai.nic.in/",
    "applyUrl": ""
   },
@@ -12458,6 +12939,36 @@
    "postUrl": "https://www.freejobalert.com/articles/kea-kreis-teacher-provisional-result-2026-3094569",
    "pdfUrl": "https://cetonline.karnataka.gov.in/keawebentry456/kreiskk2026/KK_1PROVISIONAl24122026kannada.pdf",
    "siteUrl": "https://cetonline.karnataka.gov.in/kea/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6536eba75b8560ce",
+   "org": "ILBS Project Research Scientist I",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "ILBS Project Research Scientist I Recruitment 2026 – Apply Online",
+   "officialUrl": "https://ilbs.in/",
+   "lastDate": "2027-02-15",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ilbs-project-research-scientist-i-recruitment-2026-3094594",
+   "pdfUrl": "",
+   "siteUrl": "https://ilbs.in/",
    "applyUrl": ""
   },
   {
@@ -12650,33 +13161,96 @@
    "pdfUrl": "",
    "siteUrl": "https://www.aiimsrbl.edu.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "7db01a765c949863",
+   "org": "Jamshedpur DCPU Assistant cum Data Entry Operator Computer T",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "Jamshedpur DCPU Assistant cum Data Entry Operator Computer Test Date 2026 Out - Download Notice PDF",
+   "officialUrl": "https://cdn.s3waas.gov.in/s33dc4876f3f08201c7c76cb71fa1da439/uploads/2026/12/17984415685143.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/jamshedpur-dcpu-assistant-cum-deo-computer-test-date-2026-3094643",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s33dc4876f3f08201c7c76cb71fa1da439/uploads/2026/12/17984415685143.pdf",
+   "siteUrl": "https://jamshedpur.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "74d6570fc0bb5439",
+   "org": "MP ESB Subedar Steno & ASI",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "MP ESB Subedar Steno & ASI Result 2026 Out - Download Subedar (Stenographer) & Asst. Sub-Inspector First Phase Result",
+   "officialUrl": "https://esb.mp.gov.in/",
+   "lastDate": "2027-01-27",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mp-esb-subedar-steno-and-asi-result-2026-3094642",
+   "pdfUrl": "",
+   "siteUrl": "https://esb.mp.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "b49a61cfd9e5deae",
+   "org": "District Magistrate Office, Banaskantha District Public Prosecutor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "District Magistrate Office, Banaskantha District Public Prosecutor Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdn.s3waas.gov.in/s38ebda540cbcc4d7336496819a46a1b68/uploads/2026/12/17984583954036.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Gujarat",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/district-magistrate-office-banaskantha-district-recruitment-2026-3094634",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s38ebda540cbcc4d7336496819a46a1b68/uploads/2026/12/17984583954036.pdf",
+   "siteUrl": "https://banaskantha.nic.in/",
+   "applyUrl": ""
   }
  ],
  "errors": [
-  "https://www.freejobalert.com/latest-notifications/: The operation was aborted due to timeout",
-  "https://www.assamcareer.com/: fetch failed / ECONNRESET / Client network socket disconnected before secure TLS connection was established",
-  "https://www.sarkariresult.com/latestjob/: The operation was aborted due to timeout",
-  "https://ssc.gov.in/: The operation was aborted due to timeout",
-  "https://upsc.gov.in/: The operation was aborted due to timeout",
-  "https://www.rrbcdg.gov.in/: fetch failed / ETIMEDOUT / connect ETIMEDOUT 203.176.113.43:443",
-  "https://ghconline.gov.in/index.php/recruitment/: The operation was aborted due to timeout",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 4C3C0000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
+  "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 88290000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://www.nabard.org/careers-notices.aspx: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://iocl.com/Latest-Job-Opening: HTTP 307",
-  "https://www.freejobalert.com/nagaland-government-jobs/: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/telangana-government-jobs/: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/iiits-visiting-faculty-recruitment-2026-3094495: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/cgssb-forest-guard-admit-card-2026-3094580: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/amc-recruitment-2026-deo-laboratory-technician-3091747: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/mayiladuthurai-staff-nurse-merit-list-2026-3094591: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/rrb-technician-grade-i-cen-02-2026-result-2026-3094476: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/district-employment-office-arwal-attenders-recruitment-2026-3094531: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/drda-saran-computer-operator-recruitment-2026-apply-offline-3094497: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/iit-bhilai-recruitment-2026-junior-research-fellow-research-associate-3094510: fetch failed",
-  "https://www.freejobalert.com/articles/icmr-project-research-scientist-iii-medical-recruitment-2026-3094605: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/ilbs-project-research-scientist-i-recruitment-2026-3094594: The operation was aborted due to timeout",
-  "https://www.freejobalert.com/articles/niot-recruitment-2026-consultant-3091397: fetch failed",
-  "https://www.freejobalert.com/articles/tnjfu-farm-manager-contractual-recruitment-2026-3094182: The operation was aborted due to timeout"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
 }
