@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T15:32:01.208Z",
+ "at": "2026-12-29T03:02:43.990Z",
  "review": [
   {
    "id": "7c126ce27889c582",
@@ -1063,34 +1063,6 @@
    "postUrl": "https://www.freejobalert.com/articles/cbi-suaps-attender-sub-staff-recruitment-2026-3092163",
    "pdfUrl": "",
    "siteUrl": "https://www.centralbankofindia.co.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "3913dc9336720a2c",
-   "org": "DCCB Appraiser",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "DCCB Appraiser Recruitment 2026 – Apply Offline",
-   "officialUrl": "https://visakhapatnamdccb.bank.in/api/uploads/notifications/20261218084501_6fe56810_Post_of_Appraisers_in_the_DCCB.pdf",
-   "lastDate": "2026-12-28",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Andhra Pradesh",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com",
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/dccb-appraiser-recruitment-2026-3092095",
-   "pdfUrl": "https://visakhapatnamdccb.bank.in/api/uploads/notifications/20261218084501_6fe56810_Post_of_Appraisers_in_the_DCCB.pdf",
-   "siteUrl": "https://visakhapatnamdccb.bank.in/",
    "applyUrl": ""
   },
   {
@@ -4190,7 +4162,8 @@
     "SITE_NOT_IN_APP"
    ],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2026/ahc-uphjs-2026/",
    "pdfUrl": "https://www.allahabadhighcourt.in/event/event_28021_24-12-2026.pdf",
@@ -11286,6 +11259,368 @@
    "applyUrl": ""
   },
   {
+   "id": "b340fb8219764aa2",
+   "org": "TPSC Assistant Professor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "TPSC Assistant Professor Result 2026: 1st Phase Interview List Released",
+   "officialUrl": "https://tpsc.tripura.gov.in/sites/default/files/Recommendation%20List%20Asstt%20Professor.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tripura",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tpsc-assistant-professor-result-2026-3059886",
+   "pdfUrl": "https://tpsc.tripura.gov.in/sites/default/files/Recommendation%20List%20Asstt%20Professor.pdf",
+   "siteUrl": "https://tpsc.tripura.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2529c8ada3f7a510",
+   "org": "CSIR NBRI",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "CSIR NBRI Recruitment 2026 – Walkin for 38 Project Associate, Project Assistant and More Posts",
+   "officialUrl": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
+   "lastDate": "2027-01-18",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/csir-nbri-recruitment-2026-walkin-for-38-project-associate-project-assistant-and-more-posts-3090590",
+   "pdfUrl": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
+   "siteUrl": "https://nbri.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "8eb95295ac4d2fc3",
+   "org": "ASMC Bahraich Faculty",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ASMC Bahraich Faculty Recruitment 2026: 56 Posts, Walk-in",
+   "officialUrl": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/12/17974889361492.pdf",
+   "lastDate": "2027-02-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/asmc-bahraich-faculty-recruitment-2026-3091591",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/12/17974889361492.pdf",
+   "siteUrl": "https://www.asmcbrh.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "bbfeec54ba8e34eb",
+   "org": "District Court Badaun Special Judicial Magistrate",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "District Court Badaun Special Judicial Magistrate Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec05656f0dbf9392657eed7feefc4867/uploads/2026/12/2026122412.pdf",
+   "lastDate": "2027-02-25",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/district-court-badaun-special-judicial-magistrate-recruitment-2026-3094130",
+   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec05656f0dbf9392657eed7feefc4867/uploads/2026/12/2026122412.pdf",
+   "siteUrl": "https://budaun.dcourts.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "f60b28d7c0a4cfc3",
+   "org": "IIT (BHU) Junior Research Fellow (Computer Science and Engineering)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IIT (BHU) Junior Research Fellow (Computer Science and Engineering) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cse_quantum.pdf",
+   "lastDate": "2027-01-18",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iit-bhu-junior-research-fellow-computer-science-recruitment-2026-3093581",
+   "pdfUrl": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cse_quantum.pdf",
+   "siteUrl": "https://www.iitbhu.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "bb594c529c208827",
+   "org": "IIT Kanpur Deputy Project Manager (Electrical Engineering)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IIT Kanpur Deputy Project Manager (Electrical Engineering) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://iitk.ac.in/",
+   "lastDate": "2027-01-15",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iit-kanpur-deputy-project-manager-electrical-recruitment-2026-3093301",
+   "pdfUrl": "",
+   "siteUrl": "https://iitk.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "cc302fff62b207c4",
+   "org": "Lucknow University Subject Expert of History",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Lucknow University Subject Expert of History Recruitment 2026 – Walkin",
+   "officialUrl": "https://lkouniv.ac.in/site/writereaddata/siteContent/202612221814273366896_221226.pdf",
+   "lastDate": "2027-02-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/lucknow-university-subject-expert-of-history-recruitment-2026-3093299",
+   "pdfUrl": "https://lkouniv.ac.in/site/writereaddata/siteContent/202612221814273366896_221226.pdf",
+   "siteUrl": "https://www.lkouniv.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6cea3a5b68751a5a",
+   "org": "GSVM Medical College Senior Project Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "GSVM Medical College Senior Project Assistant Recruitment 2026 – Walkin",
+   "officialUrl": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/New-Doc-12-22-2026-10.08.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gsvm-medical-college-senior-project-assistant-recruitment-2026-3093275",
+   "pdfUrl": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/New-Doc-12-22-2026-10.08.pdf",
+   "siteUrl": "https://gsvmmedicalcollege.com/",
+   "applyUrl": ""
+  },
+  {
+   "id": "166526bb988db644",
+   "org": "GSVM Kanpur Senior Medical Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "GSVM Kanpur Senior Medical Officer Recruitment 2026 – Walkin",
+   "officialUrl": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/New-Doc-12-22-2026-17.09.pdf",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gsvm-kanpur-senior-medical-officer-recruitment-2026-3093269",
+   "pdfUrl": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/New-Doc-12-22-2026-17.09.pdf",
+   "siteUrl": "https://gsvmmedicalcollege.com/",
+   "applyUrl": ""
+  },
+  {
+   "id": "9f61650f7607a942",
+   "org": "DDU Gorakhpur University Project Staff",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "DDU Gorakhpur University Project Staff Recruitment 2026 – Walkin",
+   "officialUrl": "https://ddugu.ac.in/pdf/202612221221353205429-NOTICEFILE-MKS-Project-Manpower.pdf",
+   "lastDate": "2027-03-09",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ddu-gorakhpur-university-project-staff-recruitment-2026-3092991",
+   "pdfUrl": "https://ddugu.ac.in/pdf/202612221221353205429-NOTICEFILE-MKS-Project-Manpower.pdf",
+   "siteUrl": "https://ddugu.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "29dc8776c8fb7c41",
+   "org": "KGBV Jalaun",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "KGBV Jalaun Recruitment 2026 – Apply Offline for 9 Peon, Lab Assistant and More Posts",
+   "officialUrl": "https://cdn.s3waas.gov.in/s34c5bde74a8f110656874902f07378009/uploads/2026/12/17978328215513.pdf",
+   "lastDate": "2027-01-03",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kgbv-jalaun-recruitment-2026-peon-lab-assistant-cook-3092927",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s34c5bde74a8f110656874902f07378009/uploads/2026/12/17978328215513.pdf",
+   "siteUrl": "https://jalaun.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2249213c64e1021c",
+   "org": "KGMU Senior Resident (Sports Medicine)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "KGMU Senior Resident (Sports Medicine) Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://www.kgmcindia.edu/",
+   "lastDate": "2026-12-29",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kgmu-senior-resident-un-registered-recruitment-2026-3092318",
+   "pdfUrl": "",
+   "siteUrl": "https://www.kgmcindia.edu/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2c276c31e98fc127",
+   "org": "Etawah District Court Vehicle Driver",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Etawah District Court Vehicle Driver Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://www.allahabadhighcourt.in/event/event_27904_17-12-2026.pdf",
+   "lastDate": "2027-01-03",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/etawah-district-court-vehicle-driver-recruitment-2026-apply-offline-3091610",
+   "pdfUrl": "https://www.allahabadhighcourt.in/event/event_27904_17-12-2026.pdf",
+   "siteUrl": "https://www.allahabadhighcourt.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "8044478d32fd5e9d",
    "org": "JKSSB",
    "region": "india",
@@ -11533,35 +11868,6 @@
    "postUrl": "https://www.freejobalert.com/articles/angrau-part-time-medical-officer-recruitment-2026-3093495",
    "pdfUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/PTMO_AG_PVDL.pdf",
    "siteUrl": "https://angrau.ac.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "50712f659fd18dd3",
-   "org": "TMC HBCHRC Visakhapatnam Senior Resident",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "TMC HBCHRC Visakhapatnam Senior Resident Recruitment 2026 – Walkin",
-   "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-20",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Andhra Pradesh",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/tmc-hbchrc-visakhapatnam-senior-resident-recruitment-2026-3092922",
-   "pdfUrl": "",
-   "siteUrl": "https://tmc.gov.in/",
    "applyUrl": ""
   },
   {
@@ -13244,13 +13550,235 @@
    "pdfUrl": "https://cdn.s3waas.gov.in/s38ebda540cbcc4d7336496819a46a1b68/uploads/2026/12/17984583954036.pdf",
    "siteUrl": "https://banaskantha.nic.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "3034f40a27892064",
+   "org": "JKSSB",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "JKSSB Recruitment 2026 – Apply Online for 1346 Constable Posts",
+   "officialUrl": "https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf",
+   "lastDate": "2027-03-09",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jammu & Kashmir",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-executive-police-3094708",
+   "pdfUrl": "https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf",
+   "siteUrl": "https://www.jkssb.nic.in/",
+   "applyUrl": "https://www.jkssb.nic.in/"
+  },
+  {
+   "id": "f26f387595d387db",
+   "org": "JKSSB",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "JKSSB Recruitment 2026 – Apply Online for 1111 Constable, Constable Posts",
+   "officialUrl": "https://jkssb.nic.in/Pdf/Advertisement_16OF2026_28122026.pdf",
+   "lastDate": "2027-03-16",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jammu & Kashmir",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-armed-constable-sdrf-3094704",
+   "pdfUrl": "https://jkssb.nic.in/Pdf/Advertisement_16OF2026_28122026.pdf",
+   "siteUrl": "https://www.jkssb.nic.in/",
+   "applyUrl": "https://www.jkssb.nic.in/"
+  },
+  {
+   "id": "7f66b98697e54203",
+   "org": "CMD Kerala Assistant Manager",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "CMD Kerala Assistant Manager Result 2026 Out - Download Written Test Result",
+   "officialUrl": "https://cmd.kerala.gov.in/",
+   "lastDate": "2027-01-28",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cmd-kerala-assistant-manager-result-2026-3091872",
+   "pdfUrl": "",
+   "siteUrl": "https://cmd.kerala.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "c99ed4fd9884d99c",
+   "org": "TNPSC Annual Planner 2027 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "TNPSC Annual Planner 2027 Out – Check Group 1, 2, 2A, 4 and Technical Services Exam Dates",
+   "officialUrl": "https://www.tnpsc.gov.in/",
+   "lastDate": "2027-01-28",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tnpsc-annual-planner-2027-3088774",
+   "pdfUrl": "",
+   "siteUrl": "https://www.tnpsc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "590241f187f2d5aa",
+   "org": "TNPSC Annual Planner 2026 OUT",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "TNPSC Annual Planner 2026 OUT – Download Exam Schedule PDF",
+   "officialUrl": "https://tnpsc.gov.in/english/annual_planner.html",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official notification PDF not found"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tnpsc-annual-planner-2026-3032038",
+   "pdfUrl": "",
+   "siteUrl": "https://tnpsc.gov.in/english/annual_planner.html",
+   "applyUrl": ""
+  },
+  {
+   "id": "beec603c4eacf143",
+   "org": "TNUSRB SI Hall Ticket 2025 OUT",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "TNUSRB SI Hall Ticket 2025 OUT - Download Here",
+   "officialUrl": "https://tnusrb.tn.gov.in/",
+   "lastDate": "2027-01-28",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tnusrb-si-hall-ticket-2025-3032034",
+   "pdfUrl": "",
+   "siteUrl": "https://tnusrb.tn.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "44c509d566acf704",
+   "org": "Madras High Court Skill Test",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "Madras High Court Skill Test Result 2025 OUT (Direct Link) - Download Marks @mhc.tn.gov.in",
+   "officialUrl": "https://www.mhc.tn.gov.in/",
+   "lastDate": "2027-01-28",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/madras-high-court-skill-test-marks-result-2025-out-3032793",
+   "pdfUrl": "",
+   "siteUrl": "https://www.mhc.tn.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "9841edd4c841e1c3",
+   "org": "HBCH MPMMCC Varanasi Physician Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "HBCH MPMMCC Varanasi Physician Assistant Recruitment 2026 – Apply Online",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-03",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-mpmmcc-varanasi-physician-assistant-ab-pmjay-recruitment-2026-3094692",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": "https://forms.gle/vTBSfDbSoYD7KQTu5"
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 88290000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 14370000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://www.nabard.org/careers-notices.aspx: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://iocl.com/Latest-Job-Opening: HTTP 307"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307",
+  "https://www.aai.aero/en/careers/recruitment: fetch failed / ECONNRESET / read ECONNRESET"
  ]
 }
