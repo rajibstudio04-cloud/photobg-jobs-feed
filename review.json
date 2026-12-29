@@ -1,6 +1,24 @@
 {
- "at": "2026-12-29T12:32:08.260Z",
+ "at": "2026-12-29T15:32:15.486Z",
  "review": [
+  {
+   "id": "d7553d6eba73fc5c",
+   "org": "National Testing Agency",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "Notification Admit Cards for Common Entrance Examination for Army Cadet College ACC (10+2) / ACC(Graduate) – January 2027- Reg.",
+   "officialUrl": "https://nta.ac.in/Download/Notice/Notice_20261228203515.pdf",
+   "kind": "admit",
+   "lastDate": "2027-01-28",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
   {
    "id": "7c126ce27889c582",
    "org": "Assam Public Service Commission",
@@ -462,6 +480,24 @@
    "officialUrl": "https://sbi.co.in/webfiles/uploads/files_2627/11/Biodata_Form_for_PO.pdf",
    "kind": "admit",
    "lastDate": "2027-01-19",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "status": "live"
+  },
+  {
+   "id": "81238af750145184",
+   "org": "State Bank of India",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "Notification . THE LINK FOR DOWNLOADING THE INTERVIEW CALL LETTERS WILL BE MADE AVAILABLE SHORTLY -->",
+   "officialUrl": "https://sbi.co.in/webfiles/uploads/files_2627/12/SBIPO-RESULT-2026-27-15-COL-FORMAT.pdf",
+   "kind": "result",
+   "lastDate": "2027-01-28",
    "trust": {
     "score": 80,
     "level": "high",
@@ -1239,7 +1275,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/upsc-assistant-legislative-counsel-grade-iv-of-indian-recruitment-2026-3089870",
    "pdfUrl": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
@@ -3051,7 +3088,8 @@
     "NO_OFFICIAL_PDF"
    ],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2027/up-police-constable-dec26/",
    "pdfUrl": "",
@@ -3780,7 +3818,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/upsc-recruitment-2026-junior-scientific-officer-and-veterinary-officer-3094120",
    "pdfUrl": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
@@ -9857,7 +9896,7 @@
    "addedAt": "2026-12-26",
    "title": "MAHATRANSCO Executive Engineer Recruitment 2027 – Apply Online",
    "officialUrl": "https://www.mahatransco.in/uploads/news/news_1797863258.pdf",
-   "lastDate": "2027-01-07",
+   "lastDate": "2027-01-15",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -9902,6 +9941,35 @@
    "postUrl": "https://www.freejobalert.com/articles/zilla-parishad-parbhani-part-time-yoga-instructor-recruitment-2026-3092705",
    "pdfUrl": "https://cdn.s3waas.gov.in/s39cf81d8026a9018052c429cc4e56739b/uploads/2026/12/17978506628530.pdf",
    "siteUrl": "https://parbhani.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "66311d8e6a1fe300",
+   "org": "TMC-ACTREC Medical Social Worker",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "TMC-ACTREC Medical Social Worker Recruitment 2026 – Walkin",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-19",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Maharashtra",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tmc-actrec-medical-social-worker-recruitment-2026-3092649",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
    "applyUrl": ""
   },
   {
@@ -10244,7 +10312,7 @@
    "addedAt": "2026-12-26",
    "title": "OSSC Nursing Tutor Recruitment 2026 Notification Out for 197 Posts",
    "officialUrl": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
-   "lastDate": "2027-01-04",
+   "lastDate": "2027-01-20",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -10348,6 +10416,65 @@
    "applyUrl": ""
   },
   {
+   "id": "b039af33f5898227",
+   "org": "ICAR-CRRI Young Professional-II (YP-II)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICAR-CRRI Young Professional-II (YP-II) Recruitment 2026 – Walk-in",
+   "officialUrl": "https://crri.icar.gov.in/",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Odisha",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-crri-young-professional-ii-yp-ii-recruitment-2026-3092375",
+   "pdfUrl": "",
+   "siteUrl": "https://crri.icar.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "4a4fa4f112435fa2",
+   "org": "ICAR-CTCRI Skill development training",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ICAR-CTCRI Skill development training Recruitment 2026 – Walkin",
+   "officialUrl": "https://ctcri.org/",
+   "lastDate": "2027-01-25",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Odisha",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-ctcri-skill-development-training-recruitment-2026-3089882",
+   "pdfUrl": "",
+   "siteUrl": "https://ctcri.org/",
+   "applyUrl": ""
+  },
+  {
    "id": "cee65cd08c23bd98",
    "org": "PSPCL",
    "region": "india",
@@ -10385,7 +10512,7 @@
    "addedAt": "2026-12-26",
    "title": "HBCH&RC One Year Fellow (Onco-Pathology) Recruitment 2026 – Walkin",
    "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-18",
+   "lastDate": "2027-01-12",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -10414,7 +10541,7 @@
    "addedAt": "2026-12-26",
    "title": "IISER Mohali Junior Research Fellow Recruitment 2026 – Walkin",
    "officialUrl": "https://iisermohali.ac.in/",
-   "lastDate": "2027-01-11",
+   "lastDate": "2027-01-20",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -10443,7 +10570,7 @@
    "addedAt": "2026-12-26",
    "title": "HBCH Punjab Fireman Cum Liftman Recruitment 2026 – Walkin",
    "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-11",
+   "lastDate": "2027-01-15",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -10491,13 +10618,13 @@
    "applyUrl": ""
   },
   {
-   "id": "d064abbebbe30a2f",
-   "org": "HBCH Sangrur Scientific Assistant",
+   "id": "6f62269553b40f62",
+   "org": "HBCH Sangrur Senior Resident",
    "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-26",
-   "title": "HBCH Sangrur Scientific Assistant Recruitment 2026 – Walkin",
+   "title": "HBCH Sangrur Senior Resident Recruitment 2026 – Walkin",
    "officialUrl": "https://tmc.gov.in/",
    "lastDate": "2026-12-31",
    "kind": "job",
@@ -10514,7 +10641,7 @@
    "via": [
     "www.freejobalert.com"
    ],
-   "postUrl": "https://www.freejobalert.com/articles/hbch-sangrur-scientific-assistant-nuclear-medicine-recruitment-2026-3091964",
+   "postUrl": "https://www.freejobalert.com/articles/hbch-sangrur-senior-resident-recruitment-2026-3087537",
    "pdfUrl": "",
    "siteUrl": "https://tmc.gov.in/",
    "applyUrl": ""
@@ -10574,6 +10701,35 @@
    "applyUrl": ""
   },
   {
+   "id": "47c51b2973156e7f",
+   "org": "IIM Udaipur Manager",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "IIM Udaipur Manager Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.iimu.ac.in/",
+   "lastDate": "2027-01-28",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Rajasthan",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iim-udaipur-manager-marketing-executive-education-recruitment-2026-3084825",
+   "pdfUrl": "",
+   "siteUrl": "https://www.iimu.ac.in/",
+   "applyUrl": "https://careers.iimu.ac.in/"
+  },
+  {
    "id": "3827cf95e914bc31",
    "org": "Sikkim High Court Sikkim Judicial Service",
    "region": "india",
@@ -10628,6 +10784,36 @@
    "applyUrl": "https://www.tnpscexams.in/"
   },
   {
+   "id": "ce764c26147cb7f7",
+   "org": "Salem City Health Society",
+   "region": "india",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Salem City Health Society Recruitment 2026 – Apply Offline for 30 Lab Technician, ANM and More Posts",
+   "officialUrl": "http://salemcorporation.gov.in/download/Notification_ANM,LT,MPHW_2026.pdf",
+   "lastDate": "2027-01-04",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update) · Private company / school: owner check"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP",
+    "PRIVATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/salem-city-health-society-recruitment-2026-apply-offline-for-30-lab-technician-anm-and-more-posts-3082562",
+   "pdfUrl": "http://salemcorporation.gov.in/download/Notification_ANM,LT,MPHW_2026.pdf",
+   "siteUrl": "http://salemcorporation.gov.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "d329ea18fd97b70a",
    "org": "Gandhigram Rural Institute Guest Faculty / Teaching Assistant",
    "region": "india",
@@ -10636,7 +10822,7 @@
    "addedAt": "2026-12-26",
    "title": "Gandhigram Rural Institute Guest Faculty / Teaching Assistant Recruitment 2026 – Walk-in",
    "officialUrl": "https://www.ruraluniv.ac.in/",
-   "lastDate": "2026-12-29",
+   "lastDate": "2027-01-10",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -11086,6 +11272,64 @@
    "applyUrl": ""
   },
   {
+   "id": "f0be20a990a171f7",
+   "org": "PJTAU",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "PJTAU Recruitment 2026 – Walkin for 3 Senior Research Fellow, Young Professional Posts",
+   "officialUrl": "https://pjtau.edu.in/",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Telangana",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/pjtau-recruitment-2026-young-professional-senior-research-fellow-3093851",
+   "pdfUrl": "",
+   "siteUrl": "https://pjtau.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "9da20be08a467b13",
+   "org": "PJTAU Senior Research Fellow",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "PJTAU Senior Research Fellow Recruitment 2026 – Walkin",
+   "officialUrl": "https://pjtau.edu.in/",
+   "lastDate": "2027-01-18",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Telangana",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/pjtau-senior-research-fellow-srf-recruitment-2026-3093617",
+   "pdfUrl": "",
+   "siteUrl": "https://pjtau.edu.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "877410d7372ce98f",
    "org": "Salar Jung Museum CCTV cum Fire Alarm System Supervisor",
    "region": "india",
@@ -11385,33 +11629,6 @@
    "postUrl": "https://www.freejobalert.com/articles/district-court-badaun-special-judicial-magistrate-recruitment-2026-3094130",
    "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec05656f0dbf9392657eed7feefc4867/uploads/2026/12/2026122412.pdf",
    "siteUrl": "https://budaun.dcourts.gov.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "f60b28d7c0a4cfc3",
-   "org": "IIT (BHU) Junior Research Fellow (Computer Science and Engineering)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "IIT (BHU) Junior Research Fellow (Computer Science and Engineering) Recruitment 2026 – Apply Online",
-   "officialUrl": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cse_quantum.pdf",
-   "lastDate": "2027-01-18",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Uttar Pradesh",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/iit-bhu-junior-research-fellow-computer-science-recruitment-2026-3093581",
-   "pdfUrl": "https://iitbhu.ac.in/contents/institute/2026/project/project_jrf_cse_quantum.pdf",
-   "siteUrl": "https://www.iitbhu.ac.in/",
    "applyUrl": ""
   },
   {
@@ -12387,62 +12604,6 @@
    "applyUrl": ""
   },
   {
-   "id": "73dad198d2ab606f",
-   "org": "ICAR-CRRI-RCRRS Young Professional I",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "ICAR-CRRI-RCRRS Young Professional I Recruitment 2026 – Walkin",
-   "officialUrl": "https://icar-crri.in/wp-content/uploads/2026/12/EAP-490.pdf",
-   "lastDate": "2027-01-11",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Andhra Pradesh",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/icar-crri-rcrrs-young-professional-i-yp-i-recruitment-2026-3091527",
-   "pdfUrl": "https://icar-crri.in/wp-content/uploads/2026/12/EAP-490.pdf",
-   "siteUrl": "https://icar-crri.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "3099c3403ea5f9d9",
-   "org": "CCRAS Senior Research Fellow",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "CCRAS Senior Research Fellow Recruitment 2026 – Walkin",
-   "officialUrl": "https://ccras.nic.in/wp-content/uploads/2026/12/11122026-Advertisement-for-the-posts-of-Senior-Research-Fellows.pdf",
-   "lastDate": "2027-01-20",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Andhra Pradesh",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/ccras-senior-research-fellow-ayu-recruitment-2026-3089920",
-   "pdfUrl": "https://ccras.nic.in/wp-content/uploads/2026/12/11122026-Advertisement-for-the-posts-of-Senior-Research-Fellows.pdf",
-   "siteUrl": "https://www.ccras.nic.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "d55fb4db0cb054bd",
    "org": "RRB NTPC",
    "region": "india",
@@ -12577,60 +12738,6 @@
    "postUrl": "https://www.freejobalert.com/articles/bpsc-70th-cce-final-result-2026-3054902",
    "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-Integrated-70th-CCE-CCE_BPSC-20260620-6lmcuq.pdf",
    "siteUrl": "https://bpsc.bihar.gov.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "d918502aa9ebabbb",
-   "org": "BPSC Research Officer",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "BPSC Research Officer Recruitment 2027 (Short Notice) – Apply Online",
-   "officialUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Notice-1_BPSC-20261225-2rcpk6.pdf",
-   "lastDate": "2027-01-28",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Bihar",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/bpsc-research-officer-recruitment-2027-3094368",
-   "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Notice-1_BPSC-20261225-2rcpk6.pdf",
-   "siteUrl": "https://www.bpsc.bihar.gov.in/",
-   "applyUrl": "https://www.bpsc.bihar.gov.in/"
-  },
-  {
-   "id": "cd9d7404191d479b",
-   "org": "AIIMS Patna Research Assistant",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "AIIMS Patna Research Assistant Recruitment 2026 – Apply Offline",
-   "officialUrl": "https://api.aiimspatna.edu.in/advertisement/advt-NO.-986C-FMAIIMSPAT2026-22122026.pdf",
-   "lastDate": "2027-01-28",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Bihar",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/aiims-patna-research-assistant-recruitment-2026-apply-offline-3093350",
-   "pdfUrl": "https://api.aiimspatna.edu.in/advertisement/advt-NO.-986C-FMAIIMSPAT2026-22122026.pdf",
-   "siteUrl": "https://www.aiimspatna.edu.in/",
    "applyUrl": ""
   },
   {
@@ -14700,10 +14807,230 @@
    "pdfUrl": "https://content.dgft.gov.in/Website/dgftprod/5df59955-c5ad-457b-99ce-383ebe90d36e/Advertisement%20of%20YP_DGFT%20HQ%20Copy.pdf",
    "siteUrl": "https://dgft.gov.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "5e1b86974efc3ac1",
+   "org": "CGPSC Chhattisgarh State Service",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "CGPSC Chhattisgarh State Service Exam SSE Recruitment 2027 Online Form for 143 Post",
+   "officialUrl": "https://psc.cg.gov.in/PDFs/advertisement/STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT%20(29-12-2026).pdf",
+   "lastDate": "2027-02-02",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2027/cgpsc-state-service-exam-sse-06-2026/",
+   "pdfUrl": "https://psc.cg.gov.in/PDFs/advertisement/STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT%20(29-12-2026).pdf",
+   "siteUrl": "https://www.psc.cg.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "56ad62353c7979cf",
+   "org": "Indian Oil Corporation Limited Gujarat Refinery",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "Indian Oil Corporation Limited Gujarat Refinery Apprentice Recruitments 2027 : Apply Online for 252 Post",
+   "officialUrl": "https://iocl.com/admin/img/Apprenticeships/Files/1121f9ee26b04c3f8504ea9c9d8bf136.pdf",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Gujarat",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2027/iocl-gujarat-apprentice-dec26/",
+   "pdfUrl": "https://iocl.com/admin/img/Apprenticeships/Files/1121f9ee26b04c3f8504ea9c9d8bf136.pdf",
+   "siteUrl": "https://www.iocl.com/apprenticeships",
+   "applyUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=B0Xxorf6hUGfjbuyZc4E5b2jAXe3eNNGgb2RAXPn2-tUMko0WFhLUzRVTFdSUk5PUUpXM0I4MTczMS4u&route=shorturl"
+  },
+  {
+   "id": "36543d6da596e02b",
+   "org": "Madras High Court Various Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "Madras High Court Various Post Recruitment 2027 : Apply Online for 163 Post",
+   "officialUrl": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf",
+   "lastDate": "2027-01-27",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.sarkariresult.com"
+   ],
+   "postUrl": "https://www.sarkariresult.com/2027/madras-hc-various-post-dec/",
+   "pdfUrl": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf",
+   "siteUrl": "https://www.mhc.tn.gov.in/",
+   "applyUrl": "https://www.mhc.tn.gov.in/recruitment/login"
+  },
+  {
+   "id": "b5a8c62868fedb72",
+   "org": "RRB ALP CBT 1",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "RRB ALP CBT 1 Result 2026 Out - Check CEN 01/2026 Zone-Wise Result PDFs",
+   "officialUrl": "https://rrbbilaspur.gov.in/file/notice/CEN%2001_2026%20english%20.pdf",
+   "lastDate": "2027-01-28",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrb-alp-cbt-1-cen-012026-result-2026-3094955",
+   "pdfUrl": "https://rrbbilaspur.gov.in/file/notice/CEN%2001_2026%20english%20.pdf",
+   "siteUrl": "https://rrb.indianrailways.gov.in/",
+   "applyUrl": "https://www.rrbapply.gov.in/"
+  },
+  {
+   "id": "55eb75c9eba4109f",
+   "org": "IIPA Research Officer (Centre for Urban Studies)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "IIPA Research Officer (Centre for Urban Studies) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.iipa.org.in/cms/public/",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iipa-research-officer-municipal-accounting-recruitment-2026-3094979",
+   "pdfUrl": "",
+   "siteUrl": "https://www.iipa.org.in/cms/public/",
+   "applyUrl": ""
+  },
+  {
+   "id": "d96eb07aba53705f",
+   "org": "THSTI Project Manager (Clinical Development Services Agency)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "THSTI Project Manager (Clinical Development Services Agency) Recruitment 2026 – Walkin",
+   "officialUrl": "https://thsti.res.in/public/upload/news/1798545714img.pdf",
+   "lastDate": "2027-01-07",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/thsti-project-manager-product-management-recruitment-2026-3094949",
+   "pdfUrl": "https://thsti.res.in/public/upload/news/1798545714img.pdf",
+   "siteUrl": "https://thsti.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "eebd602a1357fe10",
+   "org": "Panchayat Samiti Boudh Jogana Sahayaka",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "Panchayat Samiti Boudh Jogana Sahayaka Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://boudh.odisha.gov.in/sites/default/files/2026-12/AnyScanner_12_24_2026.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Odisha",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/panchayat-samiti-boudh-jogana-sahayaka-supply-recruitment-2026-3094989",
+   "pdfUrl": "https://boudh.odisha.gov.in/sites/default/files/2026-12/AnyScanner_12_24_2026.pdf",
+   "siteUrl": "https://www.boudh.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "263360e2f05ea485",
+   "org": "CSIR-CMERI CoEFM Project Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "CSIR-CMERI CoEFM Project Assistant – II Recruitment 2026 – Walkin",
+   "officialUrl": "https://cmeri.res.in/sites/default/files/vacancy/Detail%20Advertsiement%20CoEFM_december.pdf",
+   "lastDate": "2027-01-16",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "West Bengal",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/csir-cmeri-coefm-project-assistant-ii-recruitment-2026-3094993",
+   "pdfUrl": "https://cmeri.res.in/sites/default/files/vacancy/Detail%20Advertsiement%20CoEFM_december.pdf",
+   "siteUrl": "https://www.cmeri.res.in/",
+   "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 28410000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://www.nabard.org/careers-notices.aspx: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307",
