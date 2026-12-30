@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T03:40:21.290Z",
+ "at": "2026-12-30T06:32:18.333Z",
  "review": [
   {
    "id": "d7553d6eba73fc5c",
@@ -8036,7 +8036,7 @@
    "addedAt": "2026-12-26",
    "title": "RIMS Ranchi Recruitment 2026 - Walk-in Interview for 113 Ayushman Mitra, Operational Manager and Other Posts",
    "officialUrl": "https://rimsranchi.ac.in/",
-   "lastDate": "2027-01-15",
+   "lastDate": "2027-01-04",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -8388,6 +8388,66 @@
    "applyUrl": "http://onlinevacancy.shipmin.nic.in/"
   },
   {
+   "id": "f880bebb76c0ba29",
+   "org": "UAS Dharwad Senior Research Fellow (Genetics and Plant Breeding)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "UAS Dharwad Senior Research Fellow (Genetics and Plant Breeding) Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.uasd.edu/",
+   "lastDate": "2027-01-29",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Karnataka",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/uas-dharwad-senior-research-fellow-recruitment-2026-3091852",
+   "pdfUrl": "",
+   "siteUrl": "https://www.uasd.edu/",
+   "applyUrl": ""
+  },
+  {
+   "id": "8b5d4b433f5f9026",
+   "org": "UAS Dharwad Assistant Professor of Agril. Extension",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "UAS Dharwad Assistant Professor of Agril. Extension Recruitment 2026 – Walkin",
+   "officialUrl": "https://uasd.edu/",
+   "lastDate": "2027-01-13",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Karnataka",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/uas-dharwad-assistant-professor-of-agril-extension-recruitment-2026-3091091",
+   "pdfUrl": "",
+   "siteUrl": "https://uasd.edu/",
+   "applyUrl": ""
+  },
+  {
    "id": "4e23550a75935fcc",
    "org": "NMPA Pilot",
    "region": "india",
@@ -8587,7 +8647,7 @@
    "addedAt": "2026-12-26",
    "title": "RARS (SZ), Vellayani Project Assistant Recruitment 2026 – Walkin",
    "officialUrl": "https://www.kau.in/sites/default/files/announcements/walk_in_interview_5.pdf",
-   "lastDate": "2027-01-20",
+   "lastDate": "2027-01-04",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -8691,36 +8751,6 @@
    "applyUrl": "https://hckrecruitment.keralacourts.in/"
   },
   {
-   "id": "2eef1dca5dadb0c6",
-   "org": "KAU Assistant Professor (Agricultural Statistics)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "KAU Assistant Professor (Agricultural Statistics) Recruitment 2026 – Walk-in",
-   "officialUrl": "https://kau.in/",
-   "lastDate": "2027-01-08",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Kerala",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/kau-assistant-professor-agricultural-statistics-recruitment-2026-3093480",
-   "pdfUrl": "",
-   "siteUrl": "https://kau.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "12cdc120a8a60fdc",
    "org": "ICAR-CIFT Young Professional I (PME Cell)",
    "region": "india",
@@ -8783,7 +8813,7 @@
    "addedAt": "2026-12-26",
    "title": "SCTIMST Apprentice Trainee in Pathology Recruitment 2026 – Walkin",
    "officialUrl": "https://www.sctimst.ac.in/",
-   "lastDate": "2027-01-15",
+   "lastDate": "2027-01-04",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -8804,34 +8834,33 @@
    "applyUrl": ""
   },
   {
-   "id": "c04efdc4ad6545c9",
-   "org": "FACT Marketing Associate on Fixed Tenure Contract",
+   "id": "b1f3671e485f9f7f",
+   "org": "KFRI Project Fellow",
    "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-26",
-   "title": "FACT Marketing Associate on Fixed Tenure Contract Recruitment 2026 – Apply Online",
-   "officialUrl": "https://www.fact.co.in/",
-   "lastDate": "2027-01-15",
+   "title": "KFRI Project Fellow Recruitment 2026 – Walk-in",
+   "officialUrl": "https://www.kfri.res.in/",
+   "lastDate": "2027-01-02",
    "kind": "job",
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+    "reason": "Official notification PDF not found"
    },
    "state": "Kerala",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com"
    ],
-   "postUrl": "https://www.freejobalert.com/articles/fact-marketing-associate-on-fixed-tenure-contract-recruitment-2026-3092655",
+   "postUrl": "https://www.freejobalert.com/articles/kfri-project-fellow-recruitment-2026-3092759",
    "pdfUrl": "",
-   "siteUrl": "https://www.fact.co.in/",
-   "applyUrl": "https://www.fact.co.in/"
+   "siteUrl": "https://www.kfri.res.in/",
+   "applyUrl": ""
   },
   {
    "id": "22f8ef5b2950fa9d",
@@ -8923,7 +8952,7 @@
    "addedAt": "2026-12-26",
    "title": "Spices Board Publicity Trainees Recruitment 2026 – Walkin",
    "officialUrl": "https://www.indianspices.com/sites/default/files/Notification%20for%20PR%20trainees(3)(1)(1)(1).pdf",
-   "lastDate": "2027-01-15",
+   "lastDate": "2027-01-13",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -8952,7 +8981,7 @@
    "addedAt": "2026-12-26",
    "title": "Kudumbashree Public Relations Intern Recruitment 2026 – Walkin",
    "officialUrl": "https://www.kudumbashree.org/storage//files/roayf_vacancy-notification-pr-intern-tvm-district.pdf",
-   "lastDate": "2027-01-12",
+   "lastDate": "2027-01-25",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -9638,62 +9667,6 @@
    "applyUrl": ""
   },
   {
-   "id": "410eee7265a22091",
-   "org": "TMC ACTREC Lab Technician (Surgical Pathology)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "TMC ACTREC Lab Technician (Surgical Pathology) Recruitment 2026 – Walkin",
-   "officialUrl": "https://actrec.gov.in/sites/default/files/2026-12/Walk%20in%20Lab%20Technician%20Surgical%20Path%2030.12.2026.pdf",
-   "lastDate": "2027-01-04",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Maharashtra",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/tmc-actrec-lab-technician-surgical-pathology-recruitment-2026-3093216",
-   "pdfUrl": "https://actrec.gov.in/sites/default/files/2026-12/Walk%20in%20Lab%20Technician%20Surgical%20Path%2030.12.2026.pdf",
-   "siteUrl": "https://actrec.gov.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "cd9f62f616c609e3",
-   "org": "MAHATRANSCO Executive Engineer",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "MAHATRANSCO Executive Engineer Recruitment 2027 – Apply Online",
-   "officialUrl": "https://www.mahatransco.in/uploads/news/news_1797863258.pdf",
-   "lastDate": "2027-01-15",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Maharashtra",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/mahatransco-executive-engineer-civil-recruitment-2027-3092795",
-   "pdfUrl": "https://www.mahatransco.in/uploads/news/news_1797863258.pdf",
-   "siteUrl": "https://www.mahatransco.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "903d1ff0af1ace43",
    "org": "Zilla Parishad Parbhani Part-time Yoga Instructor",
    "region": "india",
@@ -9729,7 +9702,7 @@
    "addedAt": "2026-12-26",
    "title": "TMC-ACTREC Medical Social Worker Recruitment 2026 – Walkin",
    "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-19",
+   "lastDate": "2027-01-13",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -10089,7 +10062,7 @@
    "addedAt": "2026-12-26",
    "title": "OSSC Nursing Tutor Recruitment 2026 Notification Out for 197 Posts",
    "officialUrl": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
-   "lastDate": "2027-01-20",
+   "lastDate": "2027-01-10",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -10193,35 +10166,6 @@
    "applyUrl": ""
   },
   {
-   "id": "b039af33f5898227",
-   "org": "ICAR-CRRI Young Professional-II (YP-II)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "ICAR-CRRI Young Professional-II (YP-II) Recruitment 2026 – Walk-in",
-   "officialUrl": "https://crri.icar.gov.in/",
-   "lastDate": "2027-01-20",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Odisha",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/icar-crri-young-professional-ii-yp-ii-recruitment-2026-3092375",
-   "pdfUrl": "",
-   "siteUrl": "https://crri.icar.gov.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "8ea1c9e5c0fbb464",
    "org": "ICAR-CTCRI Field/Lab Assistant",
    "region": "india",
@@ -10230,7 +10174,7 @@
    "addedAt": "2026-12-26",
    "title": "ICAR-CTCRI Field/Lab Assistant Recruitment 2026 – Walkin",
    "officialUrl": "https://ctcri.icar.gov.in/",
-   "lastDate": "2027-01-19",
+   "lastDate": "2027-01-16",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -10259,7 +10203,7 @@
    "addedAt": "2026-12-26",
    "title": "ICAR-CTCRI Skill development training Recruitment 2026 – Walkin",
    "officialUrl": "https://ctcri.org/",
-   "lastDate": "2027-01-25",
+   "lastDate": "2027-01-04",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -10421,6 +10365,35 @@
    "postUrl": "https://www.freejobalert.com/articles/aiims-bathinda-recruitment-2026-walkin-for-5-project-technical-staff-project-technical-support-and-more-posts-3092222",
    "pdfUrl": "https://aiimsbathinda.edu.in/images/Reqruitment/20261219112603.pdf",
    "siteUrl": "https://www.aiimsbathinda.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "d064abbebbe30a2f",
+   "org": "HBCH Sangrur Scientific Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "HBCH Sangrur Scientific Assistant Recruitment 2026 – Walkin",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Punjab",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-sangrur-scientific-assistant-nuclear-medicine-recruitment-2026-3091964",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
    "applyUrl": ""
   },
   {
@@ -11326,33 +11299,6 @@
    "applyUrl": ""
   },
   {
-   "id": "56418a2680d60b33",
-   "org": "TESIS Insurance Medical Officer",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "TESIS Insurance Medical Officer Recruitment 2026 – Walkin",
-   "officialUrl": "https://labour.tripura.gov.in/sites/default/files/2026-12/Notice%20for%20walk-in-interview%20for%20IMO%20under%20ESIC.pdf",
-   "lastDate": "2027-01-13",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Tripura",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/tesis-insurance-medical-officer-ur-recruitment-2026-3093253",
-   "pdfUrl": "https://labour.tripura.gov.in/sites/default/files/2026-12/Notice%20for%20walk-in-interview%20for%20IMO%20under%20ESIC.pdf",
-   "siteUrl": "https://labour.tripura.gov.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "2529c8ada3f7a510",
    "org": "CSIR NBRI",
    "region": "india",
@@ -11822,6 +11768,33 @@
    "applyUrl": ""
   },
   {
+   "id": "8cb5b86f068c1eee",
+   "org": "ISI Kolkata Project Linked Person",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "ISI Kolkata Project Linked Person Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261216_183939_0766cf_Advertisement%20SSD.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "West Bengal",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/isi-kolkata-project-linked-person-recruitment-2026-3091257",
+   "pdfUrl": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261216_183939_0766cf_Advertisement%20SSD.pdf",
+   "siteUrl": "https://www.isical.ac.in/jobs",
+   "applyUrl": ""
+  },
+  {
    "id": "42d2117c7222945b",
    "org": "WB Home and Hill Affairs Department Consultant",
    "region": "india",
@@ -11929,33 +11902,6 @@
    "postUrl": "https://www.freejobalert.com/articles/ansi-junior-administrative-officer-recruitment-2026-3090021",
    "pdfUrl": "https://culture.gov.in/files/vacancies_documents/JAO.pdf",
    "siteUrl": "https://www.ansi.gov.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "f2611c500dc81c4d",
-   "org": "IISER Kolkata Field Worker",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "IISER Kolkata Field Worker Recruitment 2026 – Walkin",
-   "officialUrl": "https://www.iiserkol.ac.in/web/assets/advertisements/1796993672_adv_mohitprasad_fw_dec_2026.pdf",
-   "lastDate": "2027-01-13",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "West Bengal",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/iiser-kolkata-field-worker-recruitment-2026-3089910",
-   "pdfUrl": "https://www.iiserkol.ac.in/web/assets/advertisements/1796993672_adv_mohitprasad_fw_dec_2026.pdf",
-   "siteUrl": "https://iiserkol.ac.in/",
    "applyUrl": ""
   },
   {
@@ -13020,7 +12966,8 @@
     "NO_OFFICIAL_PDF"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.assamcareer.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/rrb-group-d-recruitment-2027-3094452",
    "pdfUrl": "",
@@ -14585,35 +14532,6 @@
    "applyUrl": ""
   },
   {
-   "id": "f91a0cced16cb701",
-   "org": "CCI Consultant (Finance & Marketing)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-29",
-   "title": "CCI Consultant (Finance & Marketing) Recruitment 2026 – Walkin",
-   "officialUrl": "https://www.cciltd.in/UserFiles/files/ADVERTISEMENT%20NO_%20TCF-02-CONT-ADVT-18-2026(1).pdf",
-   "lastDate": "2027-01-29",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Telangana",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/cci-consultant-finance-marketing-recruitment-2026-3094876",
-   "pdfUrl": "https://www.cciltd.in/UserFiles/files/ADVERTISEMENT%20NO_%20TCF-02-CONT-ADVT-18-2026(1).pdf",
-   "siteUrl": "https://www.cciltd.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "89a3ef46ac98485b",
    "org": "NIOS",
    "region": "india",
@@ -14860,33 +14778,6 @@
    "applyUrl": ""
   },
   {
-   "id": "263360e2f05ea485",
-   "org": "CSIR-CMERI CoEFM Project Assistant",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-29",
-   "title": "CSIR-CMERI CoEFM Project Assistant – II Recruitment 2026 – Walkin",
-   "officialUrl": "https://cmeri.res.in/sites/default/files/vacancy/Detail%20Advertsiement%20CoEFM_december.pdf",
-   "lastDate": "2027-01-16",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "West Bengal",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/csir-cmeri-coefm-project-assistant-ii-recruitment-2026-3094993",
-   "pdfUrl": "https://cmeri.res.in/sites/default/files/vacancy/Detail%20Advertsiement%20CoEFM_december.pdf",
-   "siteUrl": "https://www.cmeri.res.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "8698325dbf4e352c",
    "org": "Assam State Biodiversity Board",
    "region": "assam",
@@ -14939,11 +14830,226 @@
    "pdfUrl": "https://jutranchi.ac.in/wp-content/uploads/2026/12/Notification_DyCeo.pdf",
    "siteUrl": "https://www.jutranchi.ac.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "d87159823404963b",
+   "org": "UPSC CDS I Final",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-30",
+   "title": "UPSC CDS I Final Result 2026 Out - Download OTA Merit List PDF",
+   "officialUrl": "https://www.upsc.gov.in/uploads/2026/12/CDS_I_2026_OTA_FR_Eng_29122026.pdf",
+   "lastDate": "2027-01-29",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/upsc-cds-i-ota-final-result-2026-3095071",
+   "pdfUrl": "https://www.upsc.gov.in/uploads/2026/12/CDS_I_2026_OTA_FR_Eng_29122026.pdf",
+   "siteUrl": "https://www.upsc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "81c695791588c2b2",
+   "org": "ISRO ISTRAC Various Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-30",
+   "title": "ISRO ISTRAC Various Post Result 2026 Out - Download Technician-B, Technical Assistant, Draughtsman-B & Other Posts PDF",
+   "officialUrl": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Dec/TECHNICIAN_B_Electronics_Mechanic_29122026.pdf",
+   "lastDate": "2027-01-29",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/isro-istrac-various-post-result-2026-3095064",
+   "pdfUrl": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Dec/TECHNICIAN_B_Electronics_Mechanic_29122026.pdf",
+   "siteUrl": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+   "applyUrl": ""
+  },
+  {
+   "id": "faf9b880a6da909e",
+   "org": "Mumbai Port Authority Class I & II Posts",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-30",
+   "title": "Mumbai Port Authority Class I & II Posts Admit Card 2026 Out - Download Call Letter at mumbaiport.gov.in",
+   "officialUrl": "https://mumbaiport.gov.in/",
+   "lastDate": "2027-01-29",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Maharashtra",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mumbai-port-authority-class-i-and-ii-posts-admit-card-2026-3095061",
+   "pdfUrl": "",
+   "siteUrl": "https://mumbaiport.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "db6cf67619db39ff",
+   "org": "KEA FDA SDA Hall Ticket 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-30",
+   "title": "KEA FDA SDA Hall Ticket 2026 Out - Download Kannada Test Ticket at cetonline.karnataka.gov.in",
+   "officialUrl": "https://cetonline.karnataka.gov.in/kea/",
+   "lastDate": "2027-01-29",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Karnataka",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kea-fda-sda-hall-ticket-2026-3095053",
+   "pdfUrl": "",
+   "siteUrl": "https://cetonline.karnataka.gov.in/kea/",
+   "applyUrl": ""
+  },
+  {
+   "id": "3f8a63799fc34a94",
+   "org": "MHRB Assam Food Safety Officer",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-30",
+   "title": "MHRB Assam Food Safety Officer Result 2026 Out - Download Written Test Result & Interview Schedule PDF",
+   "officialUrl": "https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job245-doc-2.pdf",
+   "lastDate": "2027-01-29",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Assam",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mhrb-assam-food-safety-officer-result-2026-3095052",
+   "pdfUrl": "https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job245-doc-2.pdf",
+   "siteUrl": "https://nhm.assam.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "0d0a4cf14933a1af",
+   "org": "Haryana Police Constable PST",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-30",
+   "title": "Haryana Police Constable PST Admit Card 2026 Out - Download Link & Exam date",
+   "officialUrl": "https://www.hssc.gov.in/",
+   "lastDate": "2027-01-29",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/haryana-police-constable-pst-admit-card-2026-3095079",
+   "pdfUrl": "",
+   "siteUrl": "https://www.hssc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "af8b710d9b21f045",
+   "org": "Haryana Police Constable PMT",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-30",
+   "title": "Haryana Police Constable PMT Result 2026 Out - Male Constable (GD) & Male Constable (Government Railway Police) Qualified List PDF",
+   "officialUrl": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c259a107003b/publicNotice",
+   "lastDate": "2027-01-29",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/haryana-police-constable-pmt-result-2026-3095078",
+   "pdfUrl": "",
+   "siteUrl": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c259a107003b/publicNotice",
+   "applyUrl": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c259a107003b/publicNotice"
+  },
+  {
+   "id": "844e042274f6729a",
+   "org": "IIT Delhi Assistant Professor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-30",
+   "title": "IIT Delhi Assistant Professor Recruitment 2027 – Apply Online",
+   "officialUrl": "https://home.iitd.ac.in/jobs-iitd/uploads/MAIN%20SRD%20ADVERTISEMENT_01.01.2027.pdf",
+   "lastDate": "2027-04-30",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Delhi",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iit-delhi-recruitment-2027-assistant-professor-grade-i-ii-3095083",
+   "pdfUrl": "https://home.iitd.ac.in/jobs-iitd/uploads/MAIN%20SRD%20ADVERTISEMENT_01.01.2027.pdf",
+   "siteUrl": "https://www.iitd.ac.in/",
+   "applyUrl": "https://ecampus.iitd.ac.in/IITDFR-0/login"
   }
  ],
  "errors": [
-  "https://www.freejobalert.com/latest-notifications/: The operation was aborted due to timeout",
-  "https://www.rrbcdg.gov.in/: fetch failed / ETIMEDOUT / connect ETIMEDOUT 203.176.113.43:443",
+  "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
   "https://www.nabard.org/careers-notices.aspx: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307",
