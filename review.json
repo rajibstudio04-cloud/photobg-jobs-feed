@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T13:58:43.457Z",
+ "at": "2026-12-31T15:32:23.244Z",
  "review": [
   {
    "id": "d7553d6eba73fc5c",
@@ -2120,7 +2120,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2026/sidbi-assistant-manager-nov-2026/",
    "pdfUrl": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf",
@@ -6547,7 +6548,8 @@
    "status": "live",
    "reasons": [],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.assamcareer.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/gujarat-high-court-recruitment-2026-3091904",
    "pdfUrl": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_145.pdf",
@@ -12640,7 +12642,7 @@
    "addedAt": "2026-12-28",
    "title": "ICAR-CRRI Young Professional-I (YP-I) Recruitment 2026 – Walk-in",
    "officialUrl": "https://icar-crri.icar.gov.in/",
-   "lastDate": "2027-01-29",
+   "lastDate": "2027-01-15",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -13270,7 +13272,7 @@
    "addedAt": "2026-12-28",
    "title": "GSVM Medical College Faculty Recruitment 2027 – Walkin for 132 Professor, Associate & Assistant Professor Posts",
    "officialUrl": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf",
-   "lastDate": "2027-01-04",
+   "lastDate": "2027-03-01",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -14091,7 +14093,7 @@
    "addedAt": "2026-12-29",
    "title": "IIM Indore Library Apprentice Trainee Recruitment 2026 – Walkin",
    "officialUrl": "https://www.iimidr.ac.in/",
-   "lastDate": "2027-01-12",
+   "lastDate": "2027-01-31",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -14164,6 +14166,35 @@
    "pdfUrl": "https://iitr.ac.in/Careers/static/Project_Jobs/WRDM/2026/adv291220261.pdf",
    "siteUrl": "https://iitr.ac.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "677607ce025df291",
+   "org": "Assam Rifles Technical and Tradesman",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "Assam Rifles Technical and Tradesman Recruitment Rally 2026 Form Re-opened – Apply Online For 354 Posts",
+   "officialUrl": "https://www.assamrifles.gov.in/",
+   "lastDate": "2027-01-15",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Assam",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/assam-riffles-technical-and-tradesman-recruitment-rally-notification-2026-3068597",
+   "pdfUrl": "",
+   "siteUrl": "https://www.assamrifles.gov.in/",
+   "applyUrl": "https://www.assamrifles.gov.in/"
   },
   {
    "id": "f89c11b5c685e014",
@@ -14247,36 +14278,6 @@
    "applyUrl": ""
   },
   {
-   "id": "0738ece38b104231",
-   "org": "Kashmir University Associate Professor",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-29",
-   "title": "Kashmir University Associate Professor Recruitment 2026 – Apply Online",
-   "officialUrl": "https://www.kashmiruniversity.net/",
-   "lastDate": "2027-01-24",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Jammu & Kashmir",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/kashmir-university-associate-professor-recruitment-2026-3081306",
-   "pdfUrl": "",
-   "siteUrl": "https://www.kashmiruniversity.net/",
-   "applyUrl": "http://www.kashmiruniversity.ac.in/"
-  },
-  {
    "id": "6f1c4970f1f011d2",
    "org": "BSF",
    "region": "india",
@@ -14341,7 +14342,7 @@
    "addedAt": "2026-12-29",
    "title": "ESIS Hospital Thane Recruitment 2026 – Walkin for 11 Medical Officer, Physician and More Posts",
    "officialUrl": "https://esic.gov.in/attachments/recruitmentfile/Interview_Of_Contractual_Part_Time_Specialist_PTS_Specialist_Medical_Officer_SMO_amp_Medical_Officer_MO_1798535948.pdf",
-   "lastDate": "2027-01-12",
+   "lastDate": "2027-01-11",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -14359,35 +14360,6 @@
    "postUrl": "https://www.freejobalert.com/articles/esis-hospital-thane-recruitment-2026-walkin-for-11-medical-officer-physician-and-more-posts-3094911",
    "pdfUrl": "https://esic.gov.in/attachments/recruitmentfile/Interview_Of_Contractual_Part_Time_Specialist_PTS_Specialist_Medical_Officer_SMO_amp_Medical_Officer_MO_1798535948.pdf",
    "siteUrl": "https://esic.gov.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "cee7240a09d43221",
-   "org": "CCI Consultant (Marketing)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-29",
-   "title": "CCI Consultant (Marketing) Recruitment 2026 – Walk-in",
-   "officialUrl": "https://www.cciltd.in/UserFiles/files/ADVERTISEMENT%20NO_%20TCF-HR-FTC-ADVT-19-2026(2).pdf",
-   "lastDate": "2027-01-16",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Telangana",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/cci-consultant-marketing-recruitment-2026-3094890",
-   "pdfUrl": "https://www.cciltd.in/UserFiles/files/ADVERTISEMENT%20NO_%20TCF-HR-FTC-ADVT-19-2026(2).pdf",
-   "siteUrl": "https://www.cciltd.in/",
    "applyUrl": ""
   },
   {
@@ -15105,35 +15077,6 @@
    "applyUrl": "https://aphc.gov.in/"
   },
   {
-   "id": "ca7e76f26b5ae8f3",
-   "org": "HBCH&RC",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-31",
-   "title": "HBCH&RC Recruitment 2026 – Walkin for 62 Pharmacist, Medical Officer and More Posts",
-   "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-30",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Bihar",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-recruitment-2026-pharmacist-medical-officer-3095402",
-   "pdfUrl": "",
-   "siteUrl": "https://tmc.gov.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "6b51a7be09abf0aa",
    "org": "CGPSC State Service Interview Call Letter 2026 Out",
    "region": "india",
@@ -15306,7 +15249,7 @@
    "addedAt": "2026-12-31",
    "title": "HBCH&RC Muzaffarpur Network Administrator Recruitment 2026 – Walkin",
    "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-25",
+   "lastDate": "2027-03-01",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -15391,7 +15334,7 @@
    "addedAt": "2026-12-31",
    "title": "VMMC & Safdarjung Hospital Project Technical Staff 1 Recruitment 2026 – Walkin",
    "officialUrl": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.12.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20Department%20of%20Obst%20&%20Gynae.pdf",
-   "lastDate": "2027-01-16",
+   "lastDate": "2027-01-18",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -15409,6 +15352,35 @@
    "postUrl": "https://www.freejobalert.com/articles/vmmc-safdarjung-hospital-project-technical-staff-1-recruitment-2026-walkin-3095159",
    "pdfUrl": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.12.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20Department%20of%20Obst%20&%20Gynae.pdf",
    "siteUrl": "https://vmmc-sjh.mohfw.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "690359e42b3f4848",
+   "org": "AIIMS Delhi Project Nurse II",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "AIIMS Delhi Project Nurse II Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.aiims.edu/images/pdf/recruitment/advertisement/obsgyne-20-12-26.pdf",
+   "lastDate": "2027-01-29",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-delhi-project-nurse-ii-recruitment-2026-walkin-3095139",
+   "pdfUrl": "https://www.aiims.edu/images/pdf/recruitment/advertisement/obsgyne-20-12-26.pdf",
+   "siteUrl": "https://www.aiims.edu/",
    "applyUrl": ""
   },
   {
@@ -15476,7 +15448,7 @@
    "addedAt": "2026-12-31",
    "title": "Kudumbashree District Mission Kollam NRLM Office Secretarial Staff Recruitment 2026 – Walkin",
    "officialUrl": "https://www.kudumbashree.org/storage//files/pdjc7_vacancy-notification-nrlm-oss-kudumbashree-kollam-district-mission.pdf",
-   "lastDate": "2027-05-08",
+   "lastDate": "2027-01-10",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -16141,6 +16113,33 @@
    "applyUrl": ""
   },
   {
+   "id": "e27cb3f53234c4ec",
+   "org": "MANUU Driver-cum-Multi Tasking Staff",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "MANUU Driver-cum-Multi Tasking Staff Recruitment 2026 – Walk-in for 2 Posts",
+   "officialUrl": "https://manuu.edu.in/sites/default/files/MoreNotifications/2026-12/Driver_cum_MTS.pdf",
+   "lastDate": "2027-01-16",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Telangana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/manuu-driver-cum-multi-tasking-staff-recruitment-2026-3095548",
+   "pdfUrl": "https://manuu.edu.in/sites/default/files/MoreNotifications/2026-12/Driver_cum_MTS.pdf",
+   "siteUrl": "https://manuu.edu.in/",
+   "applyUrl": "https://manuu.edu.in/"
+  },
+  {
    "id": "fb04b2e30cc0d4d0",
    "org": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine)",
    "region": "india",
@@ -16250,6 +16249,89 @@
    "pdfUrl": "https://ccras.nic.in/wp-content/uploads/2026/12/3112026-Advertisement-CARI-Kolkata.pdf",
    "siteUrl": "https://www.ccras.nic.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "449b14b1d8020d53",
+   "org": "RGNAU",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "RGNAU Recruitment 2026 – Apply Online for 32 UDC, Programmer and More Posts",
+   "officialUrl": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-%20Goup-B&C%20including%20backlog-31.12.2026.pdf",
+   "lastDate": "2027-03-01",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rgnau-recruitment-2026-udc-programmer-3095701",
+   "pdfUrl": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-%20Goup-B&C%20including%20backlog-31.12.2026.pdf",
+   "siteUrl": "https://www.rgnau.ac.in/",
+   "applyUrl": "https://www.rgnau.ac.in/"
+  },
+  {
+   "id": "ac426d643e78c7e6",
+   "org": "CSIR-IIIM",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "CSIR-IIIM Recruitment 2026 – Walkin for 3 Principal Project Associate, Project Associate Posts",
+   "officialUrl": "https://iiim.res.in/wp-content/uploads/2026/12/advt-50-2026.pdf",
+   "lastDate": "2027-03-01",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jammu & Kashmir",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/csir-iiim-recruitment-2026-project-associate-3095709",
+   "pdfUrl": "https://iiim.res.in/wp-content/uploads/2026/12/advt-50-2026.pdf",
+   "siteUrl": "https://www.iiim.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "996ceba309afc069",
+   "org": "HBCH MPMMCC Varanasi Genetic Counsellor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "HBCH MPMMCC Varanasi Genetic Counsellor Recruitment 2026 – Apply Online",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-mpmmcc-varanasi-genetic-counsellor-recruitment-2026-3095703",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": "https://forms.gle/Jio78EwmH5SqLtR28"
   }
  ],
  "errors": [
