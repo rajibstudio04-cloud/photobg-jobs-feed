@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T03:32:21.121Z",
+ "at": "2026-12-31T13:58:43.457Z",
  "review": [
   {
    "id": "d7553d6eba73fc5c",
@@ -2885,7 +2885,8 @@
     "NO_OFFICIAL_PDF"
    ],
    "via": [
-    "www.sarkariresult.com"
+    "www.sarkariresult.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.sarkariresult.com/2026/pgimer-group-b-and-c-dec26/",
    "pdfUrl": "",
@@ -15604,13 +15605,658 @@
    "pdfUrl": "https://cdn.s3waas.gov.in/s345fbc6d3e05ebd93369ce542e8f2322d/uploads/2026/12/17985305452337.pdf",
    "siteUrl": "https://www.civilhospitalnagar.com/",
    "applyUrl": ""
+  },
+  {
+   "id": "d00b8a928235bb38",
+   "org": "Raiganj University Junior Research Fellow",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online",
+   "officialUrl": "https://raiganjuniversity.ac.in/",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "West Bengal",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/raiganj-university-junior-research-fellow-jrf-recruitment-2026-3095424",
+   "pdfUrl": "",
+   "siteUrl": "https://raiganjuniversity.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "8015c33f7d6791ac",
+   "org": "Jadavpur University Project Associate II",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Jadavpur University Project Associate II Recruitment 2026 – Walkin",
+   "officialUrl": "https://jadavpuruniversity.in/storage/2026/12/scan0137.pdf",
+   "lastDate": "2027-01-17",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "West Bengal",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/jadavpur-university-project-associate-ii-recruitment-2026-3095229",
+   "pdfUrl": "https://jadavpuruniversity.in/storage/2026/12/scan0137.pdf",
+   "siteUrl": "https://jadavpuruniversity.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "0211805b5e3eb828",
+   "org": "Dibrugarh University Faculty",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Dibrugarh University Faculty Recruitment 2027 – 7 Posts",
+   "officialUrl": "https://dibru.ac.in/",
+   "lastDate": "2027-01-15",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Assam",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/06/dibrugarh-university-faculty.html",
+   "pdfUrl": "",
+   "siteUrl": "https://dibru.ac.in/",
+   "applyUrl": "https://dibrurec.samarth.edu.in/"
+  },
+  {
+   "id": "6a2d92513b44692e",
+   "org": "IBPS RRB XIV Reserve List 2026 Out",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "IBPS RRB XIV Reserve List 2026 Out - Check Office Assistant Provisional Allotment Result",
+   "officialUrl": "https://www.ibps.in/",
+   "lastDate": "2027-01-30",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ibps-rrb-xiv-reserve-list-2026-3095619",
+   "pdfUrl": "",
+   "siteUrl": "https://www.ibps.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "c2785e83596cb528",
+   "org": "ESIC Varanasi Faculty",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "ESIC Varanasi Faculty Recruitment 2026 – Walkin for 34 Professor, Associate & Assistant Professor Posts",
+   "officialUrl": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Pandeypur_Varanasi_1798628330.pdf",
+   "lastDate": "2027-02-10",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/esic-varanasi-faculty-recruitment-2026-walkin-for-34-professor-associate-assistant-professor-posts-3095494",
+   "pdfUrl": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Pandeypur_Varanasi_1798628330.pdf",
+   "siteUrl": "https://esic.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "88e0db687759f924",
+   "org": "JKSSB",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "JKSSB Recruitment 2026-27 – 132 Vacancies, Apply Online from 22 February",
+   "officialUrl": "https://jkssb.nic.in/Pdf/Advertisement_18OF2026_30122026.pdf",
+   "lastDate": "2027-03-23",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jammu & Kashmir",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-27-apply-online-for-132-driver-junior-assistant-and-more-posts-3095472",
+   "pdfUrl": "https://jkssb.nic.in/Pdf/Advertisement_18OF2026_30122026.pdf",
+   "siteUrl": "https://jkssb.nic.in/",
+   "applyUrl": "https://jkssb.nic.in/"
+  },
+  {
+   "id": "8dcf09d778a0c126",
+   "org": "WBSEDCL Interview",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "WBSEDCL Interview Admit Card 2026 Out - Download Assistant Manager & Junior Engineer E-Admit Card",
+   "officialUrl": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Notice%20-%20Dtd.%2030.12.2026_30_12.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "admit",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/wbsedcl-assistant-manager-interview-admit-card-2026-3095438",
+   "pdfUrl": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Notice%20-%20Dtd.%2030.12.2026_30_12.pdf",
+   "siteUrl": "https://www.wbsedcl.in/",
+   "applyUrl": "https://www.wbsedcl.in/"
+  },
+  {
+   "id": "f93b79d143ace576",
+   "org": "Kerala PSC Various Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Kerala PSC Various Post Result 2026 Out - Download Assistant Salesman & Junior Language Teacher PDF",
+   "officialUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-12/527_2024_asm_Kollam_Rl_0.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kerala-psc-various-post-assistant-salesman-result-2026-3095625",
+   "pdfUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-12/527_2024_asm_Kollam_Rl_0.pdf",
+   "siteUrl": "https://www.keralapsc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "b538e5ff4a6e6407",
+   "org": "RRC WR Sports Quota Eligibility List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "RRC WR Sports Quota Eligibility List 2026 Out - Download Part-III Eligible & Ineligible Candidates PDF",
+   "officialUrl": "https://www.rrc-wr.com/rrwc/Files/60d49941-a78c-4683-897a-477e27708a50.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrc-wr-sports-quota-eligibility-list-2026-3095610",
+   "pdfUrl": "https://www.rrc-wr.com/rrwc/Files/60d49941-a78c-4683-897a-477e27708a50.pdf",
+   "siteUrl": "https://www.rrc-wr.com/",
+   "applyUrl": "https://www.rrc-wr.com/rrwc/Files/60d49941-a78c-4683-897a-477e27708a50.pdf"
+  },
+  {
+   "id": "0ee90bc8ce2faec0",
+   "org": "Visva Bharati Upper Division Clerk",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Visva Bharati Upper Division Clerk Result 2026 Out - Download Written Exam Qualified List PDF",
+   "officialUrl": "https://www.visvabharati.ac.in/home/wp-content/uploads/2026/12/SCAN_20261230_152422449.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/visva-bharati-upper-division-clerk-result-2026-3095452",
+   "pdfUrl": "https://www.visvabharati.ac.in/home/wp-content/uploads/2026/12/SCAN_20261230_152422449.pdf",
+   "siteUrl": "https://www.visvabharati.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5f54512f113dc361",
+   "org": "UPSSSC PET Various Post",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "UPSSSC PET Various Post Result 2026 Out - Check Score Card & JE Mechanical, Electrical Mains Shortlist",
+   "officialUrl": "https://upsssc.gov.in/",
+   "lastDate": "2027-01-30",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/upsssc-pet-various-post-result-2026-3095431",
+   "pdfUrl": "",
+   "siteUrl": "https://upsssc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "84c7f63b65ae850f",
+   "org": "RVNL Chief Project Manager (Civil Engineering)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "RVNL Chief Project Manager (Civil Engineering) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.rvnl.org/",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rvnl-chief-project-manager-civil-recruitment-2026-3095673",
+   "pdfUrl": "",
+   "siteUrl": "https://www.rvnl.org/",
+   "applyUrl": ""
+  },
+  {
+   "id": "9eda7df6321e6d2f",
+   "org": "IIT Gandhinagar Project Associate I (Computer Science and Engineering)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "IIT Gandhinagar Project Associate I (Computer Science and Engineering) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://recruitment.iitgn.ac.in/projectstaff/",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Gujarat",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iit-gandhinagar-project-associate-i-pa-i-recruitment-2026-3095542",
+   "pdfUrl": "",
+   "siteUrl": "https://recruitment.iitgn.ac.in/projectstaff/",
+   "applyUrl": "https://recruitment.iitgn.ac.in/projectstaff/"
+  },
+  {
+   "id": "d4666f2965d643fe",
+   "org": "GPSSB Mukhya Sevika",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "GPSSB Mukhya Sevika Exam Centre List 2026 Out - Download Test Centre PDF",
+   "officialUrl": "https://gpssb.gujarat.gov.in/writereaddata/Portal/EventActivity/94/1577_1_1_GPSSB_Advt_05_2026-27_Mukhya_Sevika_ALL_EXAM_CENTRE_DETAILS.pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Gujarat",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gpssb-mukhya-sevika-exam-centre-list-2026-3095631",
+   "pdfUrl": "https://gpssb.gujarat.gov.in/writereaddata/Portal/EventActivity/94/1577_1_1_GPSSB_Advt_05_2026-27_Mukhya_Sevika_ALL_EXAM_CENTRE_DETAILS.pdf",
+   "siteUrl": "https://gpssb.gujarat.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "fad52f2e7cbc10df",
+   "org": "Ladakh Youth Services and Sports Technical Officials",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Ladakh Youth Services and Sports Technical Officials Recruitment 2026 – Apply Online",
+   "officialUrl": "https://sportsauthorityofindia.nic.in/sai_new/public/assets/uploads/jobs/Notification_for_engagement_of_TO_on_SAI_KIWG2026.pdf",
+   "lastDate": "2027-01-10",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Ladakh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ladakh-youth-services-and-sports-technical-officials-recruitment-2026-3095510",
+   "pdfUrl": "https://sportsauthorityofindia.nic.in/sai_new/public/assets/uploads/jobs/Notification_for_engagement_of_TO_on_SAI_KIWG2026.pdf",
+   "siteUrl": "https://sportsauthorityofindia.nic.in/saijobs/",
+   "applyUrl": "https://sportsauthorityofindia.nic.in/saijobs/"
+  },
+  {
+   "id": "6b5a34fedae37e4e",
+   "org": "NIT Jamshedpur Medical Officer (On Contract)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "NIT Jamshedpur Medical Officer (On Contract) Recruitment 2026 – Walk-in for 2 Posts",
+   "officialUrl": "https://nitjsr.ac.in/backend/uploads/recruitments/ac21e71b-5cce-47e8-9b05-6aa8e320ff47-Walk-In-Interview_for_Medical_Officer__On_Contract_.pdf",
+   "lastDate": "2027-01-09",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jharkhand",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-jamshedpur-medical-officer-on-contract-recruitment-2026-3095590",
+   "pdfUrl": "https://nitjsr.ac.in/backend/uploads/recruitments/ac21e71b-5cce-47e8-9b05-6aa8e320ff47-Walk-In-Interview_for_Medical_Officer__On_Contract_.pdf",
+   "siteUrl": "https://www.nitjsr.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "eaac432db7091882",
+   "org": "MPPSC Taxation Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "MPPSC Taxation Assistant Recruitment 2026 – Apply Online",
+   "officialUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Taxation_Assistant_2027_Dated_30_12_2026.pdf",
+   "lastDate": "2027-04-17",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mppsc-taxation-assistant-recruitment-2026-3095474",
+   "pdfUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Taxation_Assistant_2027_Dated_30_12_2026.pdf",
+   "siteUrl": "https://mppsc.mp.gov.in/",
+   "applyUrl": "https://mppsc.mp.gov.in/"
+  },
+  {
+   "id": "ec92f3b92e2a82da",
+   "org": "CCI Temporary Multi-Tasking Staff",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "CCI Temporary Multi-Tasking Staff Recruitment 2026 – Walk-in",
+   "officialUrl": "https://www.cotcorp.org.in/",
+   "lastDate": "2027-01-08",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Rajasthan",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cci-temporary-multi-tasking-staff-recruitment-2026-3095520",
+   "pdfUrl": "",
+   "siteUrl": "https://www.cotcorp.org.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "60be833de8f93451",
+   "org": "RRC ER Scouts and Guides Quota",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "RRC ER Scouts and Guides Quota Exam Date 2026 Out - Check Group C & Group D Exam Schedule PDF",
+   "officialUrl": "https://rrcer.org/Important%20Notice%20of%20written%20examination%20for%20Scouts%20&%20Guides%20Quota%20Recruitment%20(Open%20Advt.)%20for%202026-27.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rrc-er-scouts-and-guides-quota-group-c-group-d-exam-date-2026-3095441",
+   "pdfUrl": "https://rrcer.org/Important%20Notice%20of%20written%20examination%20for%20Scouts%20&%20Guides%20Quota%20Recruitment%20(Open%20Advt.)%20for%202026-27.pdf",
+   "siteUrl": "https://rrcer.org/",
+   "applyUrl": ""
+  },
+  {
+   "id": "fb04b2e30cc0d4d0",
+   "org": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin",
+   "officialUrl": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/12/Advertisement-1.pdf",
+   "lastDate": "2027-02-01",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-gorakhpur-project-scientist-recruitment-2026-3095675",
+   "pdfUrl": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/12/Advertisement-1.pdf",
+   "siteUrl": "https://aiimsgorakhpur.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2c388b398b0c74ba",
+   "org": "UPMSCL Manager Finance",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "UPMSCL Manager Finance Recruitment 2026 – Apply Offline",
+   "officialUrl": "http://www.upmsc.in/",
+   "lastDate": "2027-02-01",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/upmscl-manager-finance-accounts-recruitment-2026-3095663",
+   "pdfUrl": "",
+   "siteUrl": "http://www.upmsc.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "76b8f3898f558536",
+   "org": "AIIMS Rishikesh",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "AIIMS Rishikesh Recruitment 2026 – Apply Online for 2 Project Research Scientist, Technical Support Posts",
+   "officialUrl": "https://aiimsrishikesh.edu.in/images/upload_documents/Advertisement%20for%20PRS%20and%20SHE%2031122026.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttarakhand",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-rishikesh-recruitment-2026-project-research-scientist-3095649",
+   "pdfUrl": "https://aiimsrishikesh.edu.in/images/upload_documents/Advertisement%20for%20PRS%20and%20SHE%2031122026.pdf",
+   "siteUrl": "https://aiimsrishikesh.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "a482d714cc4babe4",
+   "org": "CARI Kolkata",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "CARI Kolkata Recruitment 2026 – Walkin for 2 Senior Research Fellow, Research Associate Posts",
+   "officialUrl": "https://ccras.nic.in/wp-content/uploads/2026/12/3112026-Advertisement-CARI-Kolkata.pdf",
+   "lastDate": "2027-01-15",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "West Bengal",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cari-kolkata-recruitment-2026-srf-and-research-associate-3095514",
+   "pdfUrl": "https://ccras.nic.in/wp-content/uploads/2026/12/3112026-Advertisement-CARI-Kolkata.pdf",
+   "siteUrl": "https://www.ccras.nic.in/",
+   "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
-  "https://joinindianarmy.nic.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: joinindianarmy.nic.in:443, timeout: 10000ms)",
   "https://www.nabard.org/careers-notices.aspx: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://iocl.com/Latest-Job-Opening: HTTP 307"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307",
+  "https://www.freejobalert.com/articles/district-supply-office-nainital-recruitment-2026-fair-price-shop-3092701: HTTP 404"
  ]
 }
