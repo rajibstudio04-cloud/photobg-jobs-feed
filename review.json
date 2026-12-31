@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T06:32:18.333Z",
+ "at": "2026-12-31T03:32:21.121Z",
  "review": [
   {
    "id": "d7553d6eba73fc5c",
@@ -589,37 +589,6 @@
    "applyUrl": "https://www.joinindiannavy.gov.in/account/register"
   },
   {
-   "id": "f5d11cdcbb2f3bca",
-   "org": "AVFCCL",
-   "region": "assam",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "AVFCCL Recruitment 2026 – 2 Executive Cadre Posts, Online Apply",
-   "officialUrl": "https://dee.assam.gov.in/",
-   "lastDate": "2026-12-30",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Assam",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.assamcareer.com",
-    "www.freejobalert.com",
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.assamcareer.com/2025/10/avfccl-recruitment.html",
-   "pdfUrl": "",
-   "siteUrl": "https://dee.assam.gov.in/",
-   "applyUrl": "https://jobse062026.avfccl.net.in/"
-  },
-  {
    "id": "57274724cde05927",
    "org": "IOCL",
    "region": "assam",
@@ -757,7 +726,8 @@
     "NO_OFFICIAL_PDF"
    ],
    "via": [
-    "www.assamcareer.com"
+    "www.assamcareer.com",
+    "www.freejobalert.com"
    ],
    "postUrl": "https://www.assamcareer.com/2021/02/duiet-recruitment.html",
    "pdfUrl": "",
@@ -849,37 +819,6 @@
    "postUrl": "https://www.assamcareer.com/2021/07/rgipt-sivasagar.html",
    "pdfUrl": "https://rgipt.ac.in/site/writereaddata/siteContent/202612151528337928JRF_MoPSW-Project.pdf",
    "siteUrl": "https://rgipt.ac.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "65569e9f8a59d120",
-   "org": "VisionQ Guwahati",
-   "region": "assam",
-   "sector": "private",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "VisionQ Guwahati Recruitment 2026 – Academy Counsellor Post",
-   "officialUrl": "",
-   "lastDate": "2026-12-30",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official website link not found · Private company / school: owner check"
-   },
-   "state": "Assam",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "NO_OFFICIAL_LINK",
-    "PRIVATE"
-   ],
-   "via": [
-    "www.assamcareer.com"
-   ],
-   "postUrl": "https://www.assamcareer.com/2021/03/visionq-guwahati-recruitment.html",
-   "pdfUrl": "",
-   "siteUrl": "",
    "applyUrl": ""
   },
   {
@@ -5695,33 +5634,6 @@
    "applyUrl": "https://aww.e-bharti.in/"
   },
   {
-   "id": "05a6f430b52b18d5",
-   "org": "DeGS e-District Manager",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "DeGS e-District Manager Recruitment 2026 – Apply Offline",
-   "officialUrl": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17976713676932.pdf",
-   "lastDate": "2026-12-30",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Chhattisgarh",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/degs-e-district-manager-recruitment-2026-3092275",
-   "pdfUrl": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17976713676932.pdf",
-   "siteUrl": "https://jashpur.nic.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "5075f9b306cd69fe",
    "org": "Integrated Child Development Project Mainpat Anganwadi Sahayika",
    "region": "india",
@@ -7698,33 +7610,6 @@
    "pdfUrl": "https://jkssb.nic.in/Pdf/Instructions_Notice_04OF2026_15122026.pdf",
    "siteUrl": "https://jkssb.nic.in/",
    "applyUrl": "https://jkssb.nic.in/Pdf/Instructions_Notice_04OF2026_15122026.pdf"
-  },
-  {
-   "id": "381e3d4919903112",
-   "org": "CSR&TI Project Assistant",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "CSR&TI Project Assistant Recruitment 2026 – Walk-in",
-   "officialUrl": "https://csb.gov.in/sites/default/files/2026-12/ADVERTISEMENT%20OF%20PROJECT%20ASSISTANT_0001.pdf",
-   "lastDate": "2026-12-30",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Jammu & Kashmir",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/csr-ti-project-assistant-recruitment-2026-walk-in-3092522",
-   "pdfUrl": "https://csb.gov.in/sites/default/files/2026-12/ADVERTISEMENT%20OF%20PROJECT%20ASSISTANT_0001.pdf",
-   "siteUrl": "https://csb.gov.in/",
-   "applyUrl": ""
   },
   {
    "id": "bc725520aa04375c",
@@ -10477,33 +10362,6 @@
    "postUrl": "https://www.freejobalert.com/articles/aiims-jodhpur-project-research-scientist-non-medical-recruitment-2026-3094056",
    "pdfUrl": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1798110418_Advertisement%20NRROID.pdf",
    "siteUrl": "https://aiimsjodhpur.edu.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "7318f680cf1247f1",
-   "org": "COA Navgaon Outsource Faculty",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "COA Navgaon Outsource Faculty Recruitment 2026 – Walkin",
-   "officialUrl": "https://www.sknau.ac.in/uploads/tenders/5/1797934217_doc.pdf",
-   "lastDate": "2026-12-30",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Rajasthan",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/coa-navgaon-outsource-faculty-introductory-recruitment-2026-3093131",
-   "pdfUrl": "https://www.sknau.ac.in/uploads/tenders/5/1797934217_doc.pdf",
-   "siteUrl": "https://www.sknau.ac.in/",
    "applyUrl": ""
   },
   {
@@ -15046,13 +14904,713 @@
    "pdfUrl": "https://home.iitd.ac.in/jobs-iitd/uploads/MAIN%20SRD%20ADVERTISEMENT_01.01.2027.pdf",
    "siteUrl": "https://www.iitd.ac.in/",
    "applyUrl": "https://ecampus.iitd.ac.in/IITDFR-0/login"
+  },
+  {
+   "id": "7f20a27fad0e6e45",
+   "org": "St. John’s HS School Barama",
+   "region": "india",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "St. John’s HS School Barama Recruitment – 3 Faculty Posts",
+   "officialUrl": "",
+   "lastDate": "2027-01-06",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official website link not found · Private company / school: owner check"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "NO_OFFICIAL_LINK",
+    "PRIVATE"
+   ],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2023/05/st-johns-hs-school-barama.html",
+   "pdfUrl": "",
+   "siteUrl": "",
+   "applyUrl": ""
+  },
+  {
+   "id": "04e1487dbf01d20f",
+   "org": "Prag News",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Prag News Recruitment 2027 – 3 Ad Sales Executive & Video Editor Posts",
+   "officialUrl": "",
+   "lastDate": "2027-01-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official website link not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "NO_OFFICIAL_LINK"
+   ],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/07/prag-news.html",
+   "pdfUrl": "",
+   "siteUrl": "",
+   "applyUrl": ""
+  },
+  {
+   "id": "fb6dbbdb3a38071b",
+   "org": "MSSV Nagaon",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "MSSV Nagaon Recruitment 2027 – 4 Office Assistant, Electrician & Other Posts",
+   "officialUrl": "https://webadmin.mssv.ac.in/media-library/uploads/W0nzNRKo8V36B1bdbHegTJWMBZoJOi7r8t4uRfJX.pdf",
+   "lastDate": "2027-01-09",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Assam",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/07/mssv-nagaon.html",
+   "pdfUrl": "https://webadmin.mssv.ac.in/media-library/uploads/W0nzNRKo8V36B1bdbHegTJWMBZoJOi7r8t4uRfJX.pdf",
+   "siteUrl": "https://mssv.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "96fbb3d375d3cceb",
+   "org": "Bongaigaon",
+   "region": "assam",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Bongaigaon Recruitment 2027 – 28 Posts under Mission Vatsalya",
+   "officialUrl": "https://bongaigaon.assam.gov.in/sites/default/files/public_utility/x3715/bongaigaon/assets/2026/12/v2-bg6n2w/New%20Doc%2012-29-2026%2016.00-compressed.pdf",
+   "lastDate": "2027-01-18",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Assam",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2021/07/bongaigaon.html",
+   "pdfUrl": "https://bongaigaon.assam.gov.in/sites/default/files/public_utility/x3715/bongaigaon/assets/2026/12/v2-bg6n2w/New%20Doc%2012-29-2026%2016.00-compressed.pdf",
+   "siteUrl": "https://bongaigaon.assam.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "7400a0f90ec3cc3f",
+   "org": "OSSSC Pharmacy Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "OSSSC Pharmacy Officer Recruitment 2026 – Apply Online for 1108 Posts",
+   "officialUrl": "https://www.osssc.gov.in/",
+   "lastDate": "2027-02-22",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Odisha",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/osssc-pharmacy-officer-recruitment-2026-3095364",
+   "pdfUrl": "",
+   "siteUrl": "https://www.osssc.gov.in/",
+   "applyUrl": "https://www.osssc.gov.in/"
+  },
+  {
+   "id": "3e71eb664f259eae",
+   "org": "MPPSC Mining Inspector",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "MPPSC Mining Inspector Recruitment 2026 – Apply Online for 72 Posts",
+   "officialUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Advt__Mining_Inspector__2027_Dated_30_12_2026.pdf",
+   "lastDate": "2027-04-18",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mppsc-mining-inspector-recruitment-2026-3095412",
+   "pdfUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Advt__Mining_Inspector__2027_Dated_30_12_2026.pdf",
+   "siteUrl": "https://www.mppsc.mp.gov.in/",
+   "applyUrl": "https://www.mppsc.mp.gov.in/"
+  },
+  {
+   "id": "bb71d965b7ab2157",
+   "org": "APHC Office Subordinate",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "APHC Office Subordinate Recruitment 2026 – Apply Online for 1063 Posts",
+   "officialUrl": "https://aphc.gov.in/docs/notification_1798638137_0.pdf",
+   "lastDate": "2027-02-08",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aphc-office-subordinate-recruitment-2026-3095382",
+   "pdfUrl": "https://aphc.gov.in/docs/notification_1798638137_0.pdf",
+   "siteUrl": "https://aphc.gov.in/",
+   "applyUrl": "https://aphc.gov.in/"
+  },
+  {
+   "id": "ca7e76f26b5ae8f3",
+   "org": "HBCH&RC",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "HBCH&RC Recruitment 2026 – Walkin for 62 Pharmacist, Medical Officer and More Posts",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-recruitment-2026-pharmacist-medical-officer-3095402",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6b51a7be09abf0aa",
+   "org": "CGPSC State Service Interview Call Letter 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "CGPSC State Service Interview Call Letter 2026 Out - Download SSE 2025 Call Letter and Proformas",
+   "officialUrl": "https://psc.cg.gov.in/Home_Welcome.php",
+   "lastDate": "2027-01-30",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cgpsc-state-service-interview-call-letter-2026-3095212",
+   "pdfUrl": "",
+   "siteUrl": "https://psc.cg.gov.in/Home_Welcome.php",
+   "applyUrl": ""
+  },
+  {
+   "id": "6b471018af63c2ff",
+   "org": "NHM MP Staff Nurse",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "NHM MP Staff Nurse Admit Card 2027 Out - Download Hall Ticket at iforms.mponline.gov.in",
+   "officialUrl": "https://iforms.mponline.gov.in/",
+   "lastDate": "2027-01-30",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nhm-mp-staff-nurse-admit-card-2027-3095145",
+   "pdfUrl": "",
+   "siteUrl": "https://iforms.mponline.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "3f1c81f81e7ff9b7",
+   "org": "VNSGU Non Teaching",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "VNSGU Non Teaching Result 2026 Out - Download Assistant Librarian, Technical Assistant & Other Posts PDF",
+   "officialUrl": "https://vnsgu.ac.in/uploads/assetlinks/b10a8203-7f4d-4b22-9202-77ae1c6918df.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/vnsgu-non-teaching-assistant-librarian-result-2026-3095223",
+   "pdfUrl": "https://vnsgu.ac.in/uploads/assetlinks/b10a8203-7f4d-4b22-9202-77ae1c6918df.pdf",
+   "siteUrl": "https://vnsgu.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "5e322dfdd731b712",
+   "org": "Sukma NHM CHO Final Merit List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Sukma NHM CHO Final Merit List 2026 Out - Download Community Health Officer, Nursing Officer & Other Posts PDF",
+   "officialUrl": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17985448807535.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Andhra Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/sukma-nhm-nursing-officer-final-merit-list-2026-3095221",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17985448807535.pdf",
+   "siteUrl": "https://sukma.gov.in/notice_category/recruitment/",
+   "applyUrl": ""
+  },
+  {
+   "id": "c70ab6b0ee58088c",
+   "org": "Mumbai Police Constable Provisional Selection List 2026 Out",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Mumbai Police Constable Provisional Selection List 2026 Out - Download Bharti 2024-25 PDF",
+   "officialUrl": "https://mumbaipolice.gov.in/files/Recruitment/561.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Maharashtra",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mumbai-police-constable-provisional-selection-list-2026-3095201",
+   "pdfUrl": "https://mumbaipolice.gov.in/files/Recruitment/561.pdf",
+   "siteUrl": "https://mumbaipolice.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6976c97a051b90e1",
+   "org": "CSBC Bihar Police Constable GD",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "CSBC Bihar Police Constable GD Exam City & Admit Card 2026 - Download at csbc.bihar.gov.in",
+   "officialUrl": "http://csbc.bihar.gov.in/",
+   "lastDate": "2027-01-30",
+   "kind": "admit",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/csbc-bihar-police-constable-gd-exam-city-2026-3053568",
+   "pdfUrl": "",
+   "siteUrl": "http://csbc.bihar.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ab263527576ad63d",
+   "org": "HBCH&RC Muzaffarpur Network Administrator",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "HBCH&RC Muzaffarpur Network Administrator Recruitment 2026 – Walkin",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-25",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-network-administrator-recruitment-2026-3095344",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "0725919dba842de0",
+   "org": "CGPSC State Service",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "CGPSC State Service Exam Interview Notice 2026 Out - Download DV & Interview Notification PDF",
+   "officialUrl": "https://psc.cg.gov.in/PDFs/Notifications/STATE_SERVICE_EXAMINATION-2025_DOCUMENT_VERIFICATION_INTERVIEW_NOTIFICATION%20(29-12-2026).pdf",
+   "lastDate": "",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Last date not found"
+   },
+   "state": "Chhattisgarh",
+   "status": "waiting",
+   "reasons": [
+    "NO_LAST_DATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cgpsc-state-service-exam-interview-notice-2026-3095211",
+   "pdfUrl": "https://psc.cg.gov.in/PDFs/Notifications/STATE_SERVICE_EXAMINATION-2025_DOCUMENT_VERIFICATION_INTERVIEW_NOTIFICATION%20(29-12-2026).pdf",
+   "siteUrl": "https://psc.cg.gov.in/Notifications.php",
+   "applyUrl": ""
+  },
+  {
+   "id": "023bf48e99d1f82c",
+   "org": "Chief Medical and Health Officer Korea",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Chief Medical and Health Officer Korea Recruitment 2026 – Walkin for 2 Gynaecologist, Medical Officer Posts",
+   "officialUrl": "https://cdn.s3waas.gov.in/s37750ca3559e5b8e1f44210283368fc16/uploads/2026/12/17986150221846.pdf",
+   "lastDate": "2027-01-31",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/chief-medical-and-health-officer-korea-recruitment-2026-gynaecologist-3095165",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s37750ca3559e5b8e1f44210283368fc16/uploads/2026/12/17986150221846.pdf",
+   "siteUrl": "https://www.korea.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6770097eac5ca6f3",
+   "org": "VMMC & Safdarjung Hospital Project Technical Staff 1",
+   "region": "india",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "VMMC & Safdarjung Hospital Project Technical Staff 1 Recruitment 2026 – Walkin",
+   "officialUrl": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.12.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20Department%20of%20Obst%20&%20Gynae.pdf",
+   "lastDate": "2027-01-16",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Private company / school: owner check"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "PRIVATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/vmmc-safdarjung-hospital-project-technical-staff-1-recruitment-2026-walkin-3095159",
+   "pdfUrl": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.12.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20Department%20of%20Obst%20&%20Gynae.pdf",
+   "siteUrl": "https://vmmc-sjh.mohfw.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2336d0358d1b00a6",
+   "org": "LUVAS Veterinary and Livestock Development Assistant",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "LUVAS Veterinary and Livestock Development Assistant Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://luvas.edu.in/downloads/files/n6b351437cdcba.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Haryana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/luvas-veterinary-and-livestock-development-assistant-recruitment-2026-3095400",
+   "pdfUrl": "https://luvas.edu.in/downloads/files/n6b351437cdcba.pdf",
+   "siteUrl": "https://www.luvas.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "e2f0c4c13d02277e",
+   "org": "HPRCA Assistant Lecturer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "HPRCA Assistant Lecturer Recruitment 2027 – 40 Posts, Apply by 3 Feb",
+   "officialUrl": "https://hprca.hp.gov.in/",
+   "lastDate": "2027-02-03",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Himachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hprca-assistant-lecturer-recruitment-2027-3095236",
+   "pdfUrl": "",
+   "siteUrl": "https://hprca.hp.gov.in/",
+   "applyUrl": "https://hprca.hp.gov.in/advertisements"
+  },
+  {
+   "id": "f54ce2375d3cb3bf",
+   "org": "Kudumbashree District Mission Kollam NRLM Office Secretarial Staff",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Kudumbashree District Mission Kollam NRLM Office Secretarial Staff Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.kudumbashree.org/storage//files/pdjc7_vacancy-notification-nrlm-oss-kudumbashree-kollam-district-mission.pdf",
+   "lastDate": "2027-05-08",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/kudumbashree-district-mission-kollam-nrlm-office-recruitment-2026-3095420",
+   "pdfUrl": "https://www.kudumbashree.org/storage//files/pdjc7_vacancy-notification-nrlm-oss-kudumbashree-kollam-district-mission.pdf",
+   "siteUrl": "https://www.kudumbashree.org/",
+   "applyUrl": ""
+  },
+  {
+   "id": "8aa9dc84e8693f5f",
+   "org": "MPPSC Assistant Director Gramodyog",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "MPPSC Assistant Director Gramodyog Recruitment 2026 – Apply Online",
+   "officialUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Director_Gramodhyog(Handloom)_2027_Dated_30_12_2026_.pdf",
+   "lastDate": "2027-05-08",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mppsc-assistant-director-gramodyog-handloom-recruitment-2026-3095430",
+   "pdfUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Director_Gramodhyog(Handloom)_2027_Dated_30_12_2026_.pdf",
+   "siteUrl": "https://mppsc.mp.gov.in/",
+   "applyUrl": "https://mppsc.mp.gov.in/"
+  },
+  {
+   "id": "603bc29f0f0a73d2",
+   "org": "MPPSC Assistant Registrar",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online",
+   "officialUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Registrar_2027_Dated_30_12_2026.pdf",
+   "lastDate": "2027-05-15",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/mppsc-assistant-registrar-recruitment-2026-3095406",
+   "pdfUrl": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Registrar_2027_Dated_30_12_2026.pdf",
+   "siteUrl": "https://www.mppsc.mp.gov.in/",
+   "applyUrl": "https://mppsc.mp.gov.in/"
+  },
+  {
+   "id": "846bf319afd1cea0",
+   "org": "ACTREC Project Technical Support",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "ACTREC Project Technical Support - I Recruitment 2026 – Walk-in",
+   "officialUrl": "https://actrec.gov.in/sites/default/files/2026-12/Advt%20PTS-I.pdf",
+   "lastDate": "2027-01-21",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Maharashtra",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/actrec-project-technical-support-i-recruitment-2026-3095206",
+   "pdfUrl": "https://actrec.gov.in/sites/default/files/2026-12/Advt%20PTS-I.pdf",
+   "siteUrl": "https://www.actrec.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "bd19843e004563d9",
+   "org": "Civil Hospital Ahilyanagar DSRC Counselor",
+   "region": "india",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Civil Hospital Ahilyanagar DSRC Counselor Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdn.s3waas.gov.in/s345fbc6d3e05ebd93369ce542e8f2322d/uploads/2026/12/17985305452337.pdf",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Private company / school: owner check"
+   },
+   "state": "Maharashtra",
+   "status": "waiting",
+   "reasons": [
+    "PRIVATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/civil-hospital-ahilyanagar-dsrc-counselor-recruitment-2026-apply-offline-3095160",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s345fbc6d3e05ebd93369ce542e8f2322d/uploads/2026/12/17985305452337.pdf",
+   "siteUrl": "https://www.civilhospitalnagar.com/",
+   "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
+  "https://joinindianarmy.nic.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: joinindianarmy.nic.in:443, timeout: 10000ms)",
   "https://www.nabard.org/careers-notices.aspx: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
-  "https://iocl.com/Latest-Job-Opening: HTTP 307",
-  "https://www.freejobalert.com/articles/district-supply-office-nainital-recruitment-2026-fair-price-shop-3092701: HTTP 404"
+  "https://iocl.com/Latest-Job-Opening: HTTP 307"
  ]
 }
