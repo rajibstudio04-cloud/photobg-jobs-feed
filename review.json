@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T03:32:47.262Z",
+ "at": "2027-01-02T06:32:30.799Z",
  "review": [
   {
    "id": "ac6e622f0973bc3e",
@@ -4157,6 +4157,35 @@
    "applyUrl": "https://www.rrc-wr.com/tradeapp/Login/index"
   },
   {
+   "id": "3f8b4e6965f48e6c",
+   "org": "District Programme Officer Saharanpur Anganwadi Sahayika",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "District Programme Officer Saharanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 472 Posts",
+   "officialUrl": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Arunachal Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/district-programme-officer-saharanpur-anganwadi-recruitment-2026-3089178",
+   "pdfUrl": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
+   "siteUrl": "http://upanganwadibharti.in/",
+   "applyUrl": "http://upanganwadibharti.in/"
+  },
+  {
    "id": "a62a3c8cbc4d81b7",
    "org": "Income Tax Department Stenographer",
    "region": "india",
@@ -4764,6 +4793,35 @@
    "applyUrl": ""
   },
   {
+   "id": "680c0b8d3f265aab",
+   "org": "CG Vyapam Group 2 Sub Group 2",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "CG Vyapam Group 2 Sub Group 2 Recruitment 2026 (Short Notice) - Apply Online for 1710 DEO, SI, Assistant and More Posts",
+   "officialUrl": "https://vyapamcg.cgstate.gov.in/",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Chhattisgarh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cg-vyapam-group-2-sub-group-2-recruitment-2026-apply-online-for-1710-deo-si-assistant-and-more-posts-3071510",
+   "pdfUrl": "",
+   "siteUrl": "https://vyapamcg.cgstate.gov.in/",
+   "applyUrl": "https://vyapamcg.cgstate.gov.in/Posts?tag=ONLINEAPPLICATION"
+  },
+  {
    "id": "1a87205f85f99f94",
    "org": "Janpad Panchayat Orchha Gram Rozgar Sahayak",
    "region": "india",
@@ -5160,7 +5218,7 @@
    "addedAt": "2026-12-26",
    "title": "Lok Nayak Hospital Senior Resident Recruitment 2026 – Walk-in for 60 Posts",
    "officialUrl": "https://lnjp.delhi.gov.in/sites/default/files/lnjp/universal/advertisement_sr_on_ad-hoc_basis.pdf",
-   "lastDate": "2027-01-09",
+   "lastDate": "2027-01-20",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -5220,7 +5278,7 @@
    "addedAt": "2026-12-26",
    "title": "DSCI Housekeeping Staff/Safai Karamchari Recruitment 2026 – Walkin",
    "officialUrl": "https://www.icsil.in/",
-   "lastDate": "2027-01-30",
+   "lastDate": "2027-01-20",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -5527,7 +5585,7 @@
    "addedAt": "2026-12-26",
    "title": "AIIMS Project Research Scientist III (Obstetrics and Gynaecology) Recruitment 2026 – Apply Online",
    "officialUrl": "https://aiims.edu/",
-   "lastDate": "2027-01-14",
+   "lastDate": "2027-02-01",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -5877,36 +5935,6 @@
    "applyUrl": ""
   },
   {
-   "id": "0daae3f4832dac20",
-   "org": "NAU Teaching Assistant (Agricultural Engineering)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "NAU Teaching Assistant (Agricultural Engineering) Recruitment 2026 – Walkin",
-   "officialUrl": "https://www.nau.in/",
-   "lastDate": "2027-02-01",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Gujarat",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/nau-teaching-assistant-fixed-pay-recruitment-2026-3094009",
-   "pdfUrl": "",
-   "siteUrl": "https://www.nau.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "5fc8314310f104ff",
    "org": "JAU",
    "region": "india",
@@ -5915,7 +5943,7 @@
    "addedAt": "2026-12-26",
    "title": "JAU Recruitment 2026 – Walkin for 2 Senior Research Fellow and SRF Posts",
    "officialUrl": "https://www.jau.in/storage/document/dynamic_document//srf_pearl_millet_jamnagar_26_20261222_2166.pdf",
-   "lastDate": "2027-01-11",
+   "lastDate": "2027-01-13",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -5963,15 +5991,15 @@
    "applyUrl": ""
   },
   {
-   "id": "2065c85fde1d54e0",
-   "org": "Gujarat Vidyapith Junior Research Fellow",
+   "id": "8f5824bb8f29deb0",
+   "org": "AAU",
    "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-26",
-   "title": "Gujarat Vidyapith Junior Research Fellow Recruitment 2026 – Walkin",
-   "officialUrl": "https://gujaratvidyapith.org/",
-   "lastDate": "2027-01-25",
+   "title": "AAU Recruitment 2026 – Walkin for 5 Junior Research Fellow, Field Assistant and More Posts",
+   "officialUrl": "https://www.aau.in/",
+   "lastDate": "2027-01-11",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -5987,9 +6015,9 @@
    "via": [
     "www.freejobalert.com"
    ],
-   "postUrl": "https://www.freejobalert.com/articles/gujarat-vidyapith-junior-research-fellow-jrf-recruitment-2026-3092099",
+   "postUrl": "https://www.freejobalert.com/articles/aau-recruitment-2026-junior-research-fellow-field-assistant-3092180",
    "pdfUrl": "",
-   "siteUrl": "https://gujaratvidyapith.org/",
+   "siteUrl": "https://www.aau.in/",
    "applyUrl": ""
   },
   {
@@ -6603,35 +6631,6 @@
    "applyUrl": "https://www.rites.com/"
   },
   {
-   "id": "d05f316baf6dc46e",
-   "org": "AEPC Manager",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "AEPC Manager Recruitment 2026 – Apply Offline",
-   "officialUrl": "https://aepcindia.com/api/media/file/Kolkata%20Vacancy.pdf",
-   "lastDate": "2027-01-30",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Haryana",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/aepc-manager-recruitment-2026-3086152",
-   "pdfUrl": "https://aepcindia.com/api/media/file/Kolkata%20Vacancy.pdf",
-   "siteUrl": "https://aepcindia.com/",
-   "applyUrl": ""
-  },
-  {
    "id": "e75f078e0f9de1ca",
    "org": "Old Civil Hospital Ambala",
    "region": "india",
@@ -7105,7 +7104,7 @@
    "addedAt": "2026-12-26",
    "title": "RIMS Ranchi Recruitment 2026 - Walk-in Interview for 113 Ayushman Mitra, Operational Manager and Other Posts",
    "officialUrl": "https://rimsranchi.ac.in/",
-   "lastDate": "2027-01-06",
+   "lastDate": "2027-01-11",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -7374,33 +7373,6 @@
    "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec01a74c3bae3e13616104c1b25f9da1/uploads/2026/12/2026122299.pdf",
    "siteUrl": "https://belagavi.dcourts.gov.in/",
    "applyUrl": "https://belagavi.dcourts.gov.in/online-requirtment/"
-  },
-  {
-   "id": "16ca1c8b624dc499",
-   "org": "Mandya District Court",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "Mandya District Court Recruitment 2026 – Apply Online for 102 Peon, Typist-Copyist and More Posts",
-   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec02731309c4bb223491a9f67eac5214/uploads/2026/12/2026121771.pdf",
-   "lastDate": "2027-01-20",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Karnataka",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/mandya-district-court-recruitment-2026-peon-typist-copyist-3091521",
-   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec02731309c4bb223491a9f67eac5214/uploads/2026/12/2026121771.pdf",
-   "siteUrl": "https://mandya.dcourts.gov.in/online-recruitment/",
-   "applyUrl": "https://mandya.dcourts.gov.in/online-recruitment/"
   },
   {
    "id": "6026c8c22b099378",
@@ -9012,6 +8984,33 @@
    "applyUrl": ""
   },
   {
+   "id": "1ef1317562cc9d4c",
+   "org": "Directorate of Prisons & Correctional Services, Mizoram Despatch Rider",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-26",
+   "title": "Directorate of Prisons & Correctional Services, Mizoram Despatch Rider Recruitment 2027 – Apply Offline",
+   "officialUrl": "https://prisons.mizoram.gov.in/uploads/attachments/2026/12/612a7627e86a533d12e5d4ca56e3b9f2/advertisement-1-2026-27-despatch-rider.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Mizoram",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/directorate-of-prisons-correctional-services-mizoram-recruitment-2027-3086257",
+   "pdfUrl": "https://prisons.mizoram.gov.in/uploads/attachments/2026/12/612a7627e86a533d12e5d4ca56e3b9f2/advertisement-1-2026-27-despatch-rider.pdf",
+   "siteUrl": "http://www.prisons.mizoram.gov.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "a6027c968b38e81f",
    "org": "Vigilance Department Mizoram Director",
    "region": "india",
@@ -10499,33 +10498,6 @@
    "applyUrl": ""
   },
   {
-   "id": "5fad1e070cb918e5",
-   "org": "Purba Bardhaman District Court",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "Purba Bardhaman District Court Recruitment 2026 – Walkin for 4 Peon, Steno Typist and More Posts",
-   "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec050b105cf1504c4e241fcc6d519ea9/uploads/2026/12/2026121699.pdf",
-   "lastDate": "2027-01-13",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "West Bengal",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/purba-bardhaman-district-court-recruitment-2026-peon-steno-typist-3091237",
-   "pdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec050b105cf1504c4e241fcc6d519ea9/uploads/2026/12/2026121699.pdf",
-   "siteUrl": "https://purbabardhaman.dcourts.gov.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "42d2117c7222945b",
    "org": "WB Home and Hill Affairs Department Consultant",
    "region": "india",
@@ -10752,30 +10724,31 @@
    "applyUrl": ""
   },
   {
-   "id": "1fa9717240a5e760",
-   "org": "HBCH Visakhapatnam Assistant Cook",
+   "id": "940f6f07e7acc0f0",
+   "org": "Homi Bhabha Cancer Hospital Visakhapatnam",
    "region": "india",
-   "sector": "govt",
+   "sector": "private",
    "qualification": "",
    "addedAt": "2026-12-27",
-   "title": "HBCH Visakhapatnam Assistant Cook Recruitment 2026 – Walkin",
+   "title": "Homi Bhabha Cancer Hospital Visakhapatnam Recruitment 2026 – Walkin for 5 Fire Man, Fire Supervisor Posts",
    "officialUrl": "https://tmc.gov.in/",
    "lastDate": "2027-01-11",
    "kind": "job",
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found"
+    "reason": "Official notification PDF not found · Private company / school: owner check"
    },
    "state": "Andhra Pradesh",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF"
+    "NO_OFFICIAL_PDF",
+    "PRIVATE"
    ],
    "via": [
     "www.freejobalert.com"
    ],
-   "postUrl": "https://www.freejobalert.com/articles/hbch-visakhapatnam-assistant-cook-recruitment-2026-3094178",
+   "postUrl": "https://www.freejobalert.com/articles/homi-bhabha-cancer-hospital-visakhapatnam-recruitment-2026-fire-man-3094112",
    "pdfUrl": "",
    "siteUrl": "https://tmc.gov.in/",
    "applyUrl": ""
@@ -11163,6 +11136,35 @@
    "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Notice-1_BPSC-20261225-2rcpk6.pdf",
    "siteUrl": "https://www.bpsc.bihar.gov.in/",
    "applyUrl": "https://www.bpsc.bihar.gov.in/"
+  },
+  {
+   "id": "93a074fd7e73476a",
+   "org": "IGIMS Patna Senior Resident",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "IGIMS Patna Senior Resident Recruitment 2026 – Walkin",
+   "officialUrl": "https://www.igims.org/resources/uploads/TenderManagement/179800473967.pdf",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/igims-patna-senior-resident-recruitment-2026-3093392",
+   "pdfUrl": "https://www.igims.org/resources/uploads/TenderManagement/179800473967.pdf",
+   "siteUrl": "https://www.igims.org/",
+   "applyUrl": ""
   },
   {
    "id": "cd9d7404191d479b",
@@ -13228,35 +13230,6 @@
    "applyUrl": ""
   },
   {
-   "id": "cee7240a09d43221",
-   "org": "CCI Consultant (Marketing)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-29",
-   "title": "CCI Consultant (Marketing) Recruitment 2026 – Walk-in",
-   "officialUrl": "https://www.cciltd.in/UserFiles/files/ADVERTISEMENT%20NO_%20TCF-HR-FTC-ADVT-19-2026(2).pdf",
-   "lastDate": "2027-01-20",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Telangana",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/cci-consultant-marketing-recruitment-2026-3094890",
-   "pdfUrl": "https://www.cciltd.in/UserFiles/files/ADVERTISEMENT%20NO_%20TCF-HR-FTC-ADVT-19-2026(2).pdf",
-   "siteUrl": "https://www.cciltd.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "89a3ef46ac98485b",
    "org": "NIOS",
    "region": "india",
@@ -13609,33 +13582,6 @@
    "pdfUrl": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Dec/TECHNICIAN_B_Electronics_Mechanic_29122026.pdf",
    "siteUrl": "https://www.isro.gov.in/ISTRACRecruitment4.html",
    "applyUrl": ""
-  },
-  {
-   "id": "78b09b6282848d3a",
-   "org": "JIPMER Assistant Professor",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-30",
-   "title": "JIPMER Assistant Professor Recruitment 2027 – Apply Online for 40 Posts",
-   "officialUrl": "https://jipmer.edu.in/sites/default/files/2026-12/Detailed_advertisement%2030122026.pdf",
-   "lastDate": "2027-01-30",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Andhra Pradesh",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/jipmer-assistant-professor-recruitment-2027-3095073",
-   "pdfUrl": "https://jipmer.edu.in/sites/default/files/2026-12/Detailed_advertisement%2030122026.pdf",
-   "siteUrl": "https://www.jipmer.edu.in/",
-   "applyUrl": "https://recruitment.jipmer.edu.in/regularfaculty"
   },
   {
    "id": "faf9b880a6da909e",
@@ -14471,6 +14417,35 @@
    "applyUrl": ""
   },
   {
+   "id": "d00b8a928235bb38",
+   "org": "Raiganj University Junior Research Fellow",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online",
+   "officialUrl": "https://raiganjuniversity.ac.in/",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "West Bengal",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/raiganj-university-junior-research-fellow-jrf-recruitment-2026-3095424",
+   "pdfUrl": "",
+   "siteUrl": "https://raiganjuniversity.ac.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "0211805b5e3eb828",
    "org": "Dibrugarh University Faculty",
    "region": "assam",
@@ -14722,6 +14697,65 @@
    "applyUrl": ""
   },
   {
+   "id": "84c7f63b65ae850f",
+   "org": "RVNL Chief Project Manager (Civil Engineering)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "RVNL Chief Project Manager (Civil Engineering) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.rvnl.org/",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rvnl-chief-project-manager-civil-recruitment-2026-3095673",
+   "pdfUrl": "",
+   "siteUrl": "https://www.rvnl.org/",
+   "applyUrl": ""
+  },
+  {
+   "id": "9eda7df6321e6d2f",
+   "org": "IIT Gandhinagar Project Associate I (Computer Science and Engineering)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "IIT Gandhinagar Project Associate I (Computer Science and Engineering) Recruitment 2026 – Apply Online",
+   "officialUrl": "https://recruitment.iitgn.ac.in/projectstaff/",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Gujarat",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iit-gandhinagar-project-associate-i-pa-i-recruitment-2026-3095542",
+   "pdfUrl": "",
+   "siteUrl": "https://recruitment.iitgn.ac.in/projectstaff/",
+   "applyUrl": "https://recruitment.iitgn.ac.in/projectstaff/"
+  },
+  {
    "id": "d4666f2965d643fe",
    "org": "GPSSB Mukhya Sevika",
    "region": "india",
@@ -14776,6 +14810,33 @@
    "pdfUrl": "https://sportsauthorityofindia.nic.in/sai_new/public/assets/uploads/jobs/Notification_for_engagement_of_TO_on_SAI_KIWG2026.pdf",
    "siteUrl": "https://sportsauthorityofindia.nic.in/saijobs/",
    "applyUrl": "https://sportsauthorityofindia.nic.in/saijobs/"
+  },
+  {
+   "id": "6b5a34fedae37e4e",
+   "org": "NIT Jamshedpur Medical Officer (On Contract)",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "NIT Jamshedpur Medical Officer (On Contract) Recruitment 2026 – Walk-in for 2 Posts",
+   "officialUrl": "https://nitjsr.ac.in/backend/uploads/recruitments/ac21e71b-5cce-47e8-9b05-6aa8e320ff47-Walk-In-Interview_for_Medical_Officer__On_Contract_.pdf",
+   "lastDate": "2027-01-09",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jharkhand",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-jamshedpur-medical-officer-on-contract-recruitment-2026-3095590",
+   "pdfUrl": "https://nitjsr.ac.in/backend/uploads/recruitments/ac21e71b-5cce-47e8-9b05-6aa8e320ff47-Walk-In-Interview_for_Medical_Officer__On_Contract_.pdf",
+   "siteUrl": "https://www.nitjsr.ac.in/",
+   "applyUrl": ""
   },
   {
    "id": "eaac432db7091882",
@@ -14914,33 +14975,6 @@
    "pdfUrl": "https://manuu.edu.in/sites/default/files/MoreNotifications/2026-12/Driver_cum_MTS.pdf",
    "siteUrl": "https://manuu.edu.in/",
    "applyUrl": "https://manuu.edu.in/"
-  },
-  {
-   "id": "fb04b2e30cc0d4d0",
-   "org": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-31",
-   "title": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin",
-   "officialUrl": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/12/Advertisement-1.pdf",
-   "lastDate": "2027-02-01",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Uttar Pradesh",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/aiims-gorakhpur-project-scientist-recruitment-2026-3095675",
-   "pdfUrl": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/12/Advertisement-1.pdf",
-   "siteUrl": "https://aiimsgorakhpur.edu.in/",
-   "applyUrl": ""
   },
   {
    "id": "2c388b398b0c74ba",
@@ -15188,7 +15222,8 @@
     "NO_OFFICIAL_PDF"
    ],
    "via": [
-    "www.freejobalert.com"
+    "www.freejobalert.com",
+    "www.sarkariresult.com"
    ],
    "postUrl": "https://www.freejobalert.com/articles/hssc-group-c-posts-cet-phase-ii-recruitment-2027-3095731",
    "pdfUrl": "",
@@ -15477,6 +15512,33 @@
    "applyUrl": ""
   },
   {
+   "id": "6d098736cd22d750",
+   "org": "District Minor Forest Produce Cooperative Union, West Bhanupratappur",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-01",
+   "title": "District Minor Forest Produce Cooperative Union, West Bhanupratappur Recruitment 2026 – Apply Offline for 9 Manager Posts",
+   "officialUrl": "https://cdn.s3waas.gov.in/s35c04925674920eb58467fb52ce4ef728/uploads/2027/01/17987862703872.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Chhattisgarh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/district-minor-forest-produce-cooperative-union-west-recruitment-2026-3095803",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s35c04925674920eb58467fb52ce4ef728/uploads/2027/01/17987862703872.pdf",
+   "siteUrl": "https://kanker.gov.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "3c115ac81be8f7e0",
    "org": "AIIMS Raipur Field Worker",
    "region": "india",
@@ -15641,33 +15703,6 @@
    "applyUrl": ""
   },
   {
-   "id": "22ba4584c8cb92c8",
-   "org": "IIT Roorkee Project Fellow (Hydro & Renewable Energy)",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2027-01-01",
-   "title": "IIT Roorkee Project Fellow (Hydro & Renewable Energy) Recruitment 2026 – Apply Online",
-   "officialUrl": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2027/adv010120271.pdf",
-   "lastDate": "2027-02-01",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Uttarakhand",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/iit-roorkee-project-fellow-hydro-renewable-energy-recruitment-2026-3095809",
-   "pdfUrl": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2027/adv010120271.pdf",
-   "siteUrl": "https://www.iitr.ac.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "e0d0ab9855523c4a",
    "org": "IISER Kolkata Project Assistant",
    "region": "india",
@@ -15776,6 +15811,33 @@
    "applyUrl": "https://forms.gle/4HhM1GvidbDYw4Q76"
   },
   {
+   "id": "a82fecbb1b06f9b9",
+   "org": "HPPWD",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-01",
+   "title": "HPPWD Recruitment 2027 – Apply Offline for 3 Multi Task Worker and MTW Posts",
+   "officialUrl": "https://hppwd.hp.gov.in/sites/default/files/Recruitment%20HPPWD/2026/Advt._compressed.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Himachal Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hppwd-recruitment-2027-multi-task-worker-and-mtw-3095851",
+   "pdfUrl": "https://hppwd.hp.gov.in/sites/default/files/Recruitment%20HPPWD/2026/Advt._compressed.pdf",
+   "siteUrl": "https://hppwd.hp.gov.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "456c77d46c0771d5",
    "org": "AIIMS Bhopal Office Helper",
    "region": "india",
@@ -15800,6 +15862,33 @@
    "postUrl": "https://www.freejobalert.com/articles/aiims-bhopal-office-helper-recruitment-2027-3095847",
    "pdfUrl": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/Advertisement%20for%20Recruitment_01012027.pdf",
    "siteUrl": "https://www.aiimsbhopal.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "010b5498ebbfc9df",
+   "org": "IISER Bhopal Junior Research Fellow",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-01",
+   "title": "IISER Bhopal Junior Research Fellow Recruitment 2027 – Apply Online",
+   "officialUrl": "https://www.iiserb.ac.in/assets_external/vacancy/r&d/ed6c03bd2be30d43c4981ddbadee2190.pdf",
+   "lastDate": "2027-01-25",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Madhya Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iiser-bhopal-junior-research-fellow-jrf-recruitment-2027-3095835",
+   "pdfUrl": "https://www.iiserb.ac.in/assets_external/vacancy/r&d/ed6c03bd2be30d43c4981ddbadee2190.pdf",
+   "siteUrl": "",
    "applyUrl": ""
   },
   {
@@ -16194,6 +16283,63 @@
    "applyUrl": ""
   },
   {
+   "id": "0ca2bcd75520bfc6",
+   "org": "Allahabad Museum Finance cum Accounts Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "Allahabad Museum Finance cum Accounts Officer Recruitment 2027 – Apply Offline",
+   "officialUrl": "https://www.theallahabadmuseum.com/",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/allahabad-museum-finance-cum-accounts-officer-recruitment-2027-3095943",
+   "pdfUrl": "",
+   "siteUrl": "https://www.theallahabadmuseum.com/",
+   "applyUrl": ""
+  },
+  {
+   "id": "863fb00bf9fde947",
+   "org": "District Homoeopathic Medical Officer, Sultanpur Yoga Instructor",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "District Homoeopathic Medical Officer, Sultanpur Yoga Instructor Recruitment 2026 – Apply Offline",
+   "officialUrl": "https://cdn.s3waas.gov.in/s38f53295a73878494e9bc8dd6c3c7104f/uploads/2027/01/17987882446995.pdf",
+   "lastDate": "2027-01-30",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/district-homoeopathic-medical-officer-sultanpur-recruitment-2026-yoga-3095927",
+   "pdfUrl": "https://cdn.s3waas.gov.in/s38f53295a73878494e9bc8dd6c3c7104f/uploads/2027/01/17987882446995.pdf",
+   "siteUrl": "https://sultanpur.nic.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "c9b6c69277ef8e5b",
    "org": "IISER Kolkata Consultant, Audit",
    "region": "india",
@@ -16219,11 +16365,120 @@
    "pdfUrl": "https://apply.iiserkol.ac.in/jobs/docs/01_2027/adv_NT-Temp_2027_01_01.01.2027.pdf",
    "siteUrl": "https://iiserkol.ac.in/",
    "applyUrl": ""
+  },
+  {
+   "id": "96400ccec93c4196",
+   "org": "GBOCWWB Light Vehicle Driver",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "GBOCWWB Light Vehicle Driver Result 2027 Out - Download Goa Marklist PDF",
+   "officialUrl": "https://www.goa.gov.in/wp-content/uploads/2027/01/LIGHT-VEHICLE-DRIVER.pdf",
+   "lastDate": "2027-02-01",
+   "kind": "result",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Goa",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/gbocwwb-light-vehicle-driver-result-2027-3095999",
+   "pdfUrl": "https://www.goa.gov.in/wp-content/uploads/2027/01/LIGHT-VEHICLE-DRIVER.pdf",
+   "siteUrl": "https://www.goa.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ba7063647d185761",
+   "org": "SWR",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "SWR Recruitment 2027 – Apply Online for 2 Instrument-Harmonium Player, Light Vocal Musician Posts",
+   "officialUrl": "https://www.rrchubli.in/pdf/Cultural%20Quota(OA)%20Notification%202026-27%20DRAFT.pdf",
+   "lastDate": "2027-01-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Karnataka",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/swr-recruitment-2027-instrument-harmonium-player-and-light-vocal-3095987",
+   "pdfUrl": "https://www.rrchubli.in/pdf/Cultural%20Quota(OA)%20Notification%202026-27%20DRAFT.pdf",
+   "siteUrl": "https://www.rrchubli.in/",
+   "applyUrl": "https://www.rrchubli.in/"
+  },
+  {
+   "id": "c5dbb3b7022ad99a",
+   "org": "ACTREC Senior Resident",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "ACTREC Senior Resident Recruitment 2027 – Walkin",
+   "officialUrl": "https://actrec.gov.in/sites/default/files/2027-01/Final%20%20Advt%20for%20Senior%20Resident%20in%20Anaesthesia%2011.01.2027.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Maharashtra",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/actrec-senior-resident-recruitment-2027-3095982",
+   "pdfUrl": "https://actrec.gov.in/sites/default/files/2027-01/Final%20%20Advt%20for%20Senior%20Resident%20in%20Anaesthesia%2011.01.2027.pdf",
+   "siteUrl": "https://actrec.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ac9461291fcbdb89",
+   "org": "SSB Odisha",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "SSB Odisha Exam Date 2027 Out - Download Junior Assistant, Junior Clerk, Librarian & Other Posts PDF",
+   "officialUrl": "https://ssbodisha.ac.in/wp-content/uploads/2027/01/CBT-examination-notice.pdf",
+   "lastDate": "2027-02-01",
+   "kind": "admit",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Odisha",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/ssb-odisha-junior-assistant-junior-clerk-exam-date-2027-3095978",
+   "pdfUrl": "https://ssbodisha.ac.in/wp-content/uploads/2027/01/CBT-examination-notice.pdf",
+   "siteUrl": "https://ssbodisha.ac.in/",
+   "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / A0280000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://www.nabard.org/careers-notices.aspx: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307",
