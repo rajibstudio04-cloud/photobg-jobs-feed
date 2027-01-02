@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T02:42:49.740Z",
+ "at": "2027-01-02T03:32:47.262Z",
  "review": [
   {
    "id": "ac6e622f0973bc3e",
@@ -10752,31 +10752,30 @@
    "applyUrl": ""
   },
   {
-   "id": "940f6f07e7acc0f0",
-   "org": "Homi Bhabha Cancer Hospital Visakhapatnam",
+   "id": "1fa9717240a5e760",
+   "org": "HBCH Visakhapatnam Assistant Cook",
    "region": "india",
-   "sector": "private",
+   "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-27",
-   "title": "Homi Bhabha Cancer Hospital Visakhapatnam Recruitment 2026 – Walkin for 5 Fire Man, Fire Supervisor Posts",
+   "title": "HBCH Visakhapatnam Assistant Cook Recruitment 2026 – Walkin",
    "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-28",
+   "lastDate": "2027-01-11",
    "kind": "job",
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Official notification PDF not found · Private company / school: owner check"
+    "reason": "Official notification PDF not found"
    },
    "state": "Andhra Pradesh",
    "status": "waiting",
    "reasons": [
-    "NO_OFFICIAL_PDF",
-    "PRIVATE"
+    "NO_OFFICIAL_PDF"
    ],
    "via": [
     "www.freejobalert.com"
    ],
-   "postUrl": "https://www.freejobalert.com/articles/homi-bhabha-cancer-hospital-visakhapatnam-recruitment-2026-fire-man-3094112",
+   "postUrl": "https://www.freejobalert.com/articles/hbch-visakhapatnam-assistant-cook-recruitment-2026-3094178",
    "pdfUrl": "",
    "siteUrl": "https://tmc.gov.in/",
    "applyUrl": ""
@@ -10890,6 +10889,35 @@
    "applyUrl": ""
   },
   {
+   "id": "50712f659fd18dd3",
+   "org": "TMC HBCHRC Visakhapatnam Senior Resident",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "TMC HBCHRC Visakhapatnam Senior Resident Recruitment 2026 – Walkin",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-01-21",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/tmc-hbchrc-visakhapatnam-senior-resident-recruitment-2026-3092922",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "b3e813149f847aa2",
    "org": "ANGRAU Teaching Associate (Plant Pathology)",
    "region": "india",
@@ -10941,6 +10969,35 @@
    "postUrl": "https://www.freejobalert.com/articles/andhra-university-dpiit-ipr-chair-professor-recruitment-2026-3092260",
    "pdfUrl": "https://www.andhrauniversity.edu.in/file-desk/updates/19-12-2026/6b2638dc97d1d.pdf",
    "siteUrl": "https://www.andhrauniversity.edu.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "73dad198d2ab606f",
+   "org": "ICAR-CRRI-RCRRS Young Professional I",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-27",
+   "title": "ICAR-CRRI-RCRRS Young Professional I Recruitment 2026 – Walkin",
+   "officialUrl": "https://icar-crri.in/wp-content/uploads/2026/12/EAP-490.pdf",
+   "lastDate": "2027-01-14",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Andhra Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-crri-rcrrs-young-professional-i-yp-i-recruitment-2026-3091527",
+   "pdfUrl": "https://icar-crri.in/wp-content/uploads/2026/12/EAP-490.pdf",
+   "siteUrl": "https://icar-crri.in/",
    "applyUrl": ""
   },
   {
@@ -11106,35 +11163,6 @@
    "pdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Notice-1_BPSC-20261225-2rcpk6.pdf",
    "siteUrl": "https://www.bpsc.bihar.gov.in/",
    "applyUrl": "https://www.bpsc.bihar.gov.in/"
-  },
-  {
-   "id": "93a074fd7e73476a",
-   "org": "IGIMS Patna Senior Resident",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "IGIMS Patna Senior Resident Recruitment 2026 – Walkin",
-   "officialUrl": "https://www.igims.org/resources/uploads/TenderManagement/179800473967.pdf",
-   "lastDate": "2027-01-16",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Bihar",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/igims-patna-senior-resident-recruitment-2026-3093392",
-   "pdfUrl": "https://www.igims.org/resources/uploads/TenderManagement/179800473967.pdf",
-   "siteUrl": "https://www.igims.org/",
-   "applyUrl": ""
   },
   {
    "id": "cd9d7404191d479b",
@@ -11415,6 +11443,35 @@
    "applyUrl": "https://www.highcourtchd.gov.in/"
   },
   {
+   "id": "d30dddcd33227089",
+   "org": "AIIMS New Delhi Project Technical Support",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-28",
+   "title": "AIIMS New Delhi Project Technical Support Recruitment 2026 – Apply Online",
+   "officialUrl": "https://www.aiims.edu/images/pdf/recruitment/advertisement/plasticsurg-18-12-26.pdf",
+   "lastDate": "2027-02-15",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Delhi",
+   "status": "waiting",
+   "reasons": [
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/aiims-new-delhi-recruitment-2026-project-technical-support-3093050",
+   "pdfUrl": "https://www.aiims.edu/images/pdf/recruitment/advertisement/plasticsurg-18-12-26.pdf",
+   "siteUrl": "https://www.aiims.edu/",
+   "applyUrl": ""
+  },
+  {
    "id": "7ee1a620261a4002",
    "org": "Kerala PSC Security Guard Short List 2026 Out",
    "region": "india",
@@ -11452,7 +11509,7 @@
    "addedAt": "2026-12-28",
    "title": "ICAR-CRRI Young Professional-I (YP-I) Recruitment 2026 – Walk-in",
    "officialUrl": "https://icar-crri.icar.gov.in/",
-   "lastDate": "2027-02-10",
+   "lastDate": "2027-01-15",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -12047,64 +12104,6 @@
    "applyUrl": ""
   },
   {
-   "id": "172d8bbd37eb11b1",
-   "org": "OPTCL",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-28",
-   "title": "OPTCL Recruitment 2027 – Apply Online for 229 MT, JMT, JMOT and More Posts",
-   "officialUrl": "https://www.optcl.co.in/Writereaddata/Career/Short%20Advertisement.pdf",
-   "lastDate": "2027-02-10",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Andhra Pradesh",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/optcl-recruitment-2027-apply-online-for-229-mt-jmt-jmot-and-more-posts-3094584",
-   "pdfUrl": "https://www.optcl.co.in/Writereaddata/Career/Short%20Advertisement.pdf",
-   "siteUrl": "https://www.optcl.co.in/",
-   "applyUrl": "https://www.optcl.co.in/"
-  },
-  {
-   "id": "2a9d0a42c1300d3d",
-   "org": "GSVM Medical College Faculty",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-28",
-   "title": "GSVM Medical College Faculty Recruitment 2027 – Walkin for 132 Professor, Associate & Assistant Professor Posts",
-   "officialUrl": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf",
-   "lastDate": "2027-03-01",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Andhra Pradesh",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/gsvm-medical-college-faculty-recruitment-2027-3094514",
-   "pdfUrl": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf",
-   "siteUrl": "https://gsvmmedicalcollege.com/",
-   "applyUrl": ""
-  },
-  {
    "id": "1e8e12f3a3781384",
    "org": "Mayiladuthurai Staff Nurse Merit List 2026 Out",
    "region": "india",
@@ -12183,33 +12182,6 @@
    "postUrl": "https://www.freejobalert.com/articles/kea-kreis-teacher-provisional-result-2026-3094569",
    "pdfUrl": "https://cetonline.karnataka.gov.in/keawebentry456/kreiskk2026/KK_1PROVISIONAl24122026kannada.pdf",
    "siteUrl": "https://cetonline.karnataka.gov.in/kea/",
-   "applyUrl": ""
-  },
-  {
-   "id": "ce7568443b1cdc96",
-   "org": "NIAMT Assistant Professor on contract",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-28",
-   "title": "NIAMT Assistant Professor on contract Recruitment 2026 – Walkin",
-   "officialUrl": "https://niamt.ac.in/WriteReadData/Advt-AP-MME-28122026.pdf",
-   "lastDate": "2027-01-11",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Jharkhand",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/niamt-assistant-professor-on-contract-recruitment-2026-3094578",
-   "pdfUrl": "https://niamt.ac.in/WriteReadData/Advt-AP-MME-28122026.pdf",
-   "siteUrl": "https://niamt.ac.in/",
    "applyUrl": ""
   },
   {
@@ -12762,6 +12734,35 @@
    "applyUrl": "https://forms.gle/vTBSfDbSoYD7KQTu5"
   },
   {
+   "id": "1011b8592adf4871",
+   "org": "Central Bank of India-SUAPS",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "Central Bank of India-SUAPS Recruitment 2026 – Apply Offline for 9 Office Assistant, Watchman/Gardener and More Posts",
+   "officialUrl": "https://centralbank.bank.in/",
+   "lastDate": "2027-02-15",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Uttar Pradesh",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/cbi-suaps-recruitment-2026-apply-offline-for-9-office-assistant-watchman-gardener-and-more-posts-3094742",
+   "pdfUrl": "",
+   "siteUrl": "https://centralbank.bank.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "6343f3775d0694de",
    "org": "Bagalkote District Court Peon Provisional Selection List 2026 Out",
    "region": "india",
@@ -12959,7 +12960,7 @@
    "addedAt": "2026-12-29",
    "title": "IIM Indore Library Apprentice Trainee Recruitment 2026 – Walkin",
    "officialUrl": "https://www.iimidr.ac.in/",
-   "lastDate": "2027-01-14",
+   "lastDate": "2027-01-20",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -13059,35 +13060,6 @@
    "pdfUrl": "https://iitr.ac.in/Careers/static/Project_Jobs/WRDM/2026/adv291220261.pdf",
    "siteUrl": "https://iitr.ac.in/",
    "applyUrl": ""
-  },
-  {
-   "id": "677607ce025df291",
-   "org": "Assam Rifles Technical and Tradesman",
-   "region": "assam",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-29",
-   "title": "Assam Rifles Technical and Tradesman Recruitment Rally 2026 Form Re-opened – Apply Online For 354 Posts",
-   "officialUrl": "https://www.assamrifles.gov.in/",
-   "lastDate": "2027-01-15",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Assam",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/assam-riffles-technical-and-tradesman-recruitment-rally-notification-2026-3068597",
-   "pdfUrl": "",
-   "siteUrl": "https://www.assamrifles.gov.in/",
-   "applyUrl": "https://www.assamrifles.gov.in/"
   },
   {
    "id": "f89c11b5c685e014",
@@ -13227,15 +13199,44 @@
    "applyUrl": ""
   },
   {
-   "id": "8b4c9f3224edba5e",
-   "org": "CCI",
+   "id": "5ef719035d42853b",
+   "org": "ESIS Hospital Thane",
+   "region": "india",
+   "sector": "private",
+   "qualification": "",
+   "addedAt": "2026-12-29",
+   "title": "ESIS Hospital Thane Recruitment 2026 – Walkin for 11 Medical Officer, Physician and More Posts",
+   "officialUrl": "https://esic.gov.in/attachments/recruitmentfile/Interview_Of_Contractual_Part_Time_Specialist_PTS_Specialist_Medical_Officer_SMO_amp_Medical_Officer_MO_1798535948.pdf",
+   "lastDate": "2027-01-12",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Private company / school: owner check"
+   },
+   "state": "Maharashtra",
+   "status": "waiting",
+   "reasons": [
+    "PRIVATE"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/esis-hospital-thane-recruitment-2026-walkin-for-11-medical-officer-physician-and-more-posts-3094911",
+   "pdfUrl": "https://esic.gov.in/attachments/recruitmentfile/Interview_Of_Contractual_Part_Time_Specialist_PTS_Specialist_Medical_Officer_SMO_amp_Medical_Officer_MO_1798535948.pdf",
+   "siteUrl": "https://esic.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "cee7240a09d43221",
+   "org": "CCI Consultant (Marketing)",
    "region": "india",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2026-12-29",
-   "title": "CCI Recruitment 2026 – Walkin for 3 Mill Operator, Kiln Operator Posts",
-   "officialUrl": "https://www.cciltd.in/UserFiles/files/ADVERTISEMENT%20NO_%20TCF-02-CONT-ADVT-16-2026(1).pdf",
-   "lastDate": "2027-02-01",
+   "title": "CCI Consultant (Marketing) Recruitment 2026 – Walk-in",
+   "officialUrl": "https://www.cciltd.in/UserFiles/files/ADVERTISEMENT%20NO_%20TCF-HR-FTC-ADVT-19-2026(2).pdf",
+   "lastDate": "2027-01-20",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -13250,8 +13251,8 @@
    "via": [
     "www.freejobalert.com"
    ],
-   "postUrl": "https://www.freejobalert.com/articles/cci-recruitment-2026-kiln-operator-mill-operator-3094878",
-   "pdfUrl": "https://www.cciltd.in/UserFiles/files/ADVERTISEMENT%20NO_%20TCF-02-CONT-ADVT-16-2026(1).pdf",
+   "postUrl": "https://www.freejobalert.com/articles/cci-consultant-marketing-recruitment-2026-3094890",
+   "pdfUrl": "https://www.cciltd.in/UserFiles/files/ADVERTISEMENT%20NO_%20TCF-HR-FTC-ADVT-19-2026(2).pdf",
    "siteUrl": "https://www.cciltd.in/",
    "applyUrl": ""
   },
@@ -14839,7 +14840,7 @@
    "addedAt": "2026-12-31",
    "title": "CCI Temporary Multi-Tasking Staff Recruitment 2026 – Walk-in",
    "officialUrl": "https://www.cotcorp.org.in/",
-   "lastDate": "2027-01-12",
+   "lastDate": "2027-01-11",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -15530,35 +15531,6 @@
    "applyUrl": ""
   },
   {
-   "id": "90185ecd38f79cc4",
-   "org": "AIIMS New Delhi Veterinary Officer",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2027-01-01",
-   "title": "AIIMS New Delhi Veterinary Officer Recruitment 2027 – Apply Online",
-   "officialUrl": "https://www.aiims.edu/images/pdf/recruitment/advertisement/rectt-1-1-27.pdf",
-   "lastDate": "2027-02-15",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Delhi",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/aiims-new-delhi-veterinary-officer-contract-basis-recruitment-2027-3095807",
-   "pdfUrl": "https://www.aiims.edu/images/pdf/recruitment/advertisement/rectt-1-1-27.pdf",
-   "siteUrl": "https://www.aiims.edu/",
-   "applyUrl": ""
-  },
-  {
    "id": "5eb20c65679713a3",
    "org": "CSIR-NIDSA",
    "region": "india",
@@ -15747,36 +15719,6 @@
    "postUrl": "https://www.freejobalert.com/articles/department-of-ayush-goa-recruitment-2027-accountant-3095865",
    "pdfUrl": "https://dhs.goa.gov.in/cms-gov-be/storage/app/public/uploads/newsNotices/SXxNGheZe0bf8P6gH9A8ilOMfJW8TGyUw51QnYy3.pdf",
    "siteUrl": "https://ayush.goa.gov.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "906d37bea170ea95",
-   "org": "CGEWHO",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2027-01-01",
-   "title": "CGEWHO Recruitment 2027 – Apply Offline for 3 Senior Office Assistant, Office Assistant Posts",
-   "officialUrl": "http://www.cgewho.in/",
-   "lastDate": "2027-02-15",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Delhi",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/cgewho-recruitment-2027-office-assistant-senior-office-assistant-3095885",
-   "pdfUrl": "",
-   "siteUrl": "http://www.cgewho.in/",
    "applyUrl": ""
   },
   {
@@ -16281,7 +16223,7 @@
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / D4260000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / A0280000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://www.nabard.org/careers-notices.aspx: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307",
