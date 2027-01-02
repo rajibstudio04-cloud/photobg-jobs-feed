@@ -1,17 +1,17 @@
 {
- "at": "2027-01-01T12:33:14.844Z",
+ "at": "2027-01-02T02:42:49.740Z",
  "review": [
   {
-   "id": "b7a74fb9cbb22e45",
+   "id": "ac6e622f0973bc3e",
    "org": "Indian Army",
    "region": "india",
    "sector": "govt",
    "qualification": "",
-   "addedAt": "2027-01-01",
-   "title": "TES-56 (Jan 2027) Course: Merit list for TES-56 course has been published. TES-56 (जनवरी 2027) कोर्स: TES-56 कोर्स के लिए मेरिट लिस्ट जारी कर दी गई ह...",
+   "addedAt": "2027-01-02",
+   "title": "Download CEE Admit Card",
    "officialUrl": "https://joinindianarmy.nic.in/",
-   "kind": "result",
-   "lastDate": "2027-01-31",
+   "kind": "admit",
+   "lastDate": "2027-02-01",
    "trust": {
     "score": 80,
     "level": "high",
@@ -817,34 +817,6 @@
    "applyUrl": "https://upsconline.nic.in/"
   },
   {
-   "id": "b5c58329d1d81336",
-   "org": "UPSC Assistant Legislative Counsel",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "UPSC Assistant Legislative Counsel Recruitment 2026 – Apply Online",
-   "officialUrl": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
-   "lastDate": "2027-01-01",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com",
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/upsc-assistant-legislative-counsel-grade-iv-of-indian-recruitment-2026-3089870",
-   "pdfUrl": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
-   "siteUrl": "https://upsconline.nic.in/",
-   "applyUrl": "https://upsconline.nic.in/"
-  },
-  {
    "id": "087bc34029a473af",
    "org": "UPSC NDA & NA I 2027 Last Date Extended",
    "region": "india",
@@ -1529,33 +1501,6 @@
    "pdfUrl": "",
    "siteUrl": "https://sainikschooltilaiya.org/",
    "applyUrl": ""
-  },
-  {
-   "id": "f8e34362981aec19",
-   "org": "DRDO Armament Research and Development Establishment",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-19",
-   "title": "DRDO Armament Research and Development Establishment Apprentice Recruitments 2026 Online Form for 105 Post",
-   "officialUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
-   "lastDate": "2027-01-01",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.sarkariresult.com"
-   ],
-   "postUrl": "https://www.sarkariresult.com/2026/drdo-arde-apprentice-dec2026/",
-   "pdfUrl": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
-   "siteUrl": "https://www.drdo.gov.in/",
-   "applyUrl": "https://nats.education.gov.in/"
   },
   {
    "id": "c401b501c9b4d7da",
@@ -3251,35 +3196,6 @@
    "pdfUrl": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
    "siteUrl": "https://upsconline.nic.in/",
    "applyUrl": "https://upsconline.nic.in/"
-  },
-  {
-   "id": "296dc2f2f5c3a5fc",
-   "org": "OSSC CGL",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-24",
-   "title": "OSSC CGL Recruitment 2026 - 1,133 Group B and C Posts Notification Out",
-   "officialUrl": "https://www.ossc.gov.in/",
-   "lastDate": "2027-01-01",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Odisha",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/ossc-cgl-recruitment-2026-3093874",
-   "pdfUrl": "",
-   "siteUrl": "https://www.ossc.gov.in/",
-   "applyUrl": "https://www.ossc.gov.in/"
   },
   {
    "id": "e42d57217cc17b45",
@@ -5714,60 +5630,6 @@
    "applyUrl": ""
   },
   {
-   "id": "37b51061d554a46f",
-   "org": "JNU Senior Research Fellow",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "JNU Senior Research Fellow Recruitment 2026 - Apply for 1 SRF Post",
-   "officialUrl": "https://jnu.ac.in/sites/default/files/career/ApplicationForm-SRF-AKSarkar-Dec%2026.pdf",
-   "lastDate": "2027-01-01",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Delhi",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/jnu-senior-research-fellow-recruitment-2026-3093407",
-   "pdfUrl": "https://jnu.ac.in/sites/default/files/career/ApplicationForm-SRF-AKSarkar-Dec%2026.pdf",
-   "siteUrl": "https://www.jnu.ac.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "102f7f8ff964f6e3",
-   "org": "Cabinet Secretariat Consultant",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "Cabinet Secretariat Consultant Recruitment 2026 – Apply Offline",
-   "officialUrl": "https://cabsec.gov.in/uploads/vacancies/5ff30a2e-4323-480f-af6b-271c45e06c09.pdf",
-   "lastDate": "2027-01-01",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Delhi",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/cabinet-secretariat-consultant-recruitment-2026-3093239",
-   "pdfUrl": "https://cabsec.gov.in/uploads/vacancies/5ff30a2e-4323-480f-af6b-271c45e06c09.pdf",
-   "siteUrl": "https://cabsec.gov.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "27c241ef45d1120d",
    "org": "Deshbandhu College Junior Research Fellow/Project Associate I",
    "region": "india",
@@ -6708,33 +6570,6 @@
    "postUrl": "https://www.freejobalert.com/articles/thsti-recruitment-2026-project-assistant-data-manager-3090840",
    "pdfUrl": "https://thsti.res.in/public/upload/news/1797340248img.pdf",
    "siteUrl": "https://thsti.res.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "13bda7f45f775dfb",
-   "org": "AJNIFM Ayurvedic Doctor",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-26",
-   "title": "AJNIFM Ayurvedic Doctor Recruitment 2027 – Apply Offline",
-   "officialUrl": "https://ajnifm.ac.in/sites/default/files/brochure/NoticeVacancyAyurDoc.pdf",
-   "lastDate": "2027-01-01",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Haryana",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/ajnifm-ayurvedic-doctor-recruitment-2027-3087426",
-   "pdfUrl": "https://ajnifm.ac.in/sites/default/files/brochure/NoticeVacancyAyurDoc.pdf",
-   "siteUrl": "https://www.ajnifm.ac.in/",
    "applyUrl": ""
   },
   {
@@ -11356,35 +11191,6 @@
    "applyUrl": ""
   },
   {
-   "id": "17c720225801d4b5",
-   "org": "HBCH&RC Muzaffarpur Quality Manager",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-27",
-   "title": "HBCH&RC Muzaffarpur Quality Manager Recruitment 2026 – Walkin",
-   "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-01",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Bihar",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-quality-manager-recruitment-2026-3091625",
-   "pdfUrl": "",
-   "siteUrl": "https://tmc.gov.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "e3e015309a5c38d6",
    "org": "Kerala PSC Various Post Short List 2026 Out",
    "region": "india",
@@ -14199,7 +14005,7 @@
    "addedAt": "2026-12-31",
    "title": "HBCH&RC Recruitment 2026 – Walkin for 62 Pharmacist, Medical Officer and More Posts",
    "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-16",
+   "lastDate": "2027-01-21",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -14355,35 +14161,6 @@
    "applyUrl": ""
   },
   {
-   "id": "896c528bde2e47d5",
-   "org": "HBCH&RC Muzaffarpur",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-31",
-   "title": "HBCH&RC Muzaffarpur Recruitment 2026 – Walkin for 52 DEO, MTS and More Posts",
-   "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-03-01",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found"
-   },
-   "state": "Bihar",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-recruitment-2026-deo-mts-patient-assistant-3095332",
-   "pdfUrl": "",
-   "siteUrl": "https://tmc.gov.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "6976c97a051b90e1",
    "org": "CSBC Bihar Police Constable GD",
    "region": "india",
@@ -14410,6 +14187,35 @@
    "postUrl": "https://www.freejobalert.com/articles/csbc-bihar-police-constable-gd-exam-city-2026-3053568",
    "pdfUrl": "",
    "siteUrl": "http://csbc.bihar.gov.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "ab263527576ad63d",
+   "org": "HBCH&RC Muzaffarpur Network Administrator",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "HBCH&RC Muzaffarpur Network Administrator Recruitment 2026 – Walkin",
+   "officialUrl": "https://tmc.gov.in/",
+   "lastDate": "2027-02-17",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Bihar",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-network-administrator-recruitment-2026-3095344",
+   "pdfUrl": "",
+   "siteUrl": "https://tmc.gov.in/",
    "applyUrl": ""
   },
   {
@@ -14466,35 +14272,6 @@
    "postUrl": "https://www.freejobalert.com/articles/chief-medical-and-health-officer-korea-recruitment-2026-gynaecologist-3095165",
    "pdfUrl": "https://cdn.s3waas.gov.in/s37750ca3559e5b8e1f44210283368fc16/uploads/2026/12/17986150221846.pdf",
    "siteUrl": "https://www.korea.gov.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "6770097eac5ca6f3",
-   "org": "VMMC & Safdarjung Hospital Project Technical Staff 1",
-   "region": "india",
-   "sector": "private",
-   "qualification": "",
-   "addedAt": "2026-12-31",
-   "title": "VMMC & Safdarjung Hospital Project Technical Staff 1 Recruitment 2026 – Walkin",
-   "officialUrl": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.12.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20Department%20of%20Obst%20&%20Gynae.pdf",
-   "lastDate": "2027-01-18",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Private company / school: owner check"
-   },
-   "state": "Delhi",
-   "status": "waiting",
-   "reasons": [
-    "PRIVATE"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/vmmc-safdarjung-hospital-project-technical-staff-1-recruitment-2026-walkin-3095159",
-   "pdfUrl": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2029.12.2026%20-%20Advertisement%20for%20the%20post%20of%20Project%20Technical%20Staff-1%20on%20Contract%20basis%20in%20Department%20of%20Obst%20&%20Gynae.pdf",
-   "siteUrl": "https://vmmc-sjh.mohfw.gov.in/",
    "applyUrl": ""
   },
   {
@@ -14562,7 +14339,7 @@
    "addedAt": "2026-12-31",
    "title": "Kudumbashree District Mission Kollam NRLM Office Secretarial Staff Recruitment 2026 – Walkin",
    "officialUrl": "https://www.kudumbashree.org/storage//files/pdjc7_vacancy-notification-nrlm-oss-kudumbashree-kollam-district-mission.pdf",
-   "lastDate": "2027-01-31",
+   "lastDate": "2027-01-16",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -14690,62 +14467,6 @@
    "postUrl": "https://www.freejobalert.com/articles/civil-hospital-ahilyanagar-dsrc-counselor-recruitment-2026-apply-offline-3095160",
    "pdfUrl": "https://cdn.s3waas.gov.in/s345fbc6d3e05ebd93369ce542e8f2322d/uploads/2026/12/17985305452337.pdf",
    "siteUrl": "https://www.civilhospitalnagar.com/",
-   "applyUrl": ""
-  },
-  {
-   "id": "9e49dfc48acce8d1",
-   "org": "VJTI Ad-hoc Faculty",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-31",
-   "title": "VJTI Ad-hoc Faculty Recruitment 2026 – Walkin",
-   "officialUrl": "https://vjti.ac.in/wp-content/uploads/2026/12/Walk-In-Interview-Adhoc__Advt.pdf",
-   "lastDate": "2027-01-21",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Maharashtra",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/vjti-ad-hoc-faculty-recruitment-2026-walkin-3095117",
-   "pdfUrl": "https://vjti.ac.in/wp-content/uploads/2026/12/Walk-In-Interview-Adhoc__Advt.pdf",
-   "siteUrl": "http://www.vjti.ac.in/",
-   "applyUrl": ""
-  },
-  {
-   "id": "8015c33f7d6791ac",
-   "org": "Jadavpur University Project Associate II",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2026-12-31",
-   "title": "Jadavpur University Project Associate II Recruitment 2026 – Walkin",
-   "officialUrl": "https://jadavpuruniversity.in/storage/2026/12/scan0137.pdf",
-   "lastDate": "2027-01-28",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "West Bengal",
-   "status": "waiting",
-   "reasons": [
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/jadavpur-university-project-associate-ii-recruitment-2026-3095229",
-   "pdfUrl": "https://jadavpuruniversity.in/storage/2026/12/scan0137.pdf",
-   "siteUrl": "https://jadavpuruniversity.in/",
    "applyUrl": ""
   },
   {
@@ -15305,6 +15026,60 @@
    "applyUrl": ""
   },
   {
+   "id": "449b14b1d8020d53",
+   "org": "RGNAU",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "RGNAU Recruitment 2026 – Apply Online for 32 UDC, Programmer and More Posts",
+   "officialUrl": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-%20Goup-B&C%20including%20backlog-31.12.2026.pdf",
+   "lastDate": "2027-03-01",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rgnau-recruitment-2026-udc-programmer-3095701",
+   "pdfUrl": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-%20Goup-B&C%20including%20backlog-31.12.2026.pdf",
+   "siteUrl": "https://www.rgnau.ac.in/",
+   "applyUrl": "https://www.rgnau.ac.in/"
+  },
+  {
+   "id": "ac426d643e78c7e6",
+   "org": "CSIR-IIIM",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2026-12-31",
+   "title": "CSIR-IIIM Recruitment 2026 – Walkin for 3 Principal Project Associate, Project Associate Posts",
+   "officialUrl": "https://iiim.res.in/wp-content/uploads/2026/12/advt-50-2026.pdf",
+   "lastDate": "2027-03-01",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Jammu & Kashmir",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/csir-iiim-recruitment-2026-project-associate-3095709",
+   "pdfUrl": "https://iiim.res.in/wp-content/uploads/2026/12/advt-50-2026.pdf",
+   "siteUrl": "https://www.iiim.res.in/",
+   "applyUrl": ""
+  },
+  {
    "id": "996ceba309afc069",
    "org": "HBCH MPMMCC Varanasi Genetic Counsellor",
    "region": "india",
@@ -15590,24 +15365,23 @@
   },
   {
    "id": "83aea36e81f42204",
-   "org": "CMAAA 3.0",
+   "org": "CMAAA 3.0 Form 2027",
    "region": "assam",
    "sector": "govt",
    "qualification": "",
    "addedAt": "2027-01-01",
-   "title": "CMAAA 3.0 – Eligibility Criteria, Benefits & Important Dates",
+   "title": "CMAAA 3.0 Form 2027 – Eligibility Criteria, Benefits & Important Dates",
    "officialUrl": "https://cmaaa.assam.gov.in/",
-   "lastDate": "",
+   "lastDate": "2027-02-28",
    "kind": "job",
    "trust": {
     "score": 50,
     "level": "check",
-    "reason": "Last date not found · Official notification PDF not found"
+    "reason": "Official notification PDF not found"
    },
    "state": "Assam",
-   "status": "waiting",
+   "status": "live",
    "reasons": [
-    "NO_LAST_DATE",
     "NO_OFFICIAL_PDF"
    ],
    "via": [
@@ -15616,7 +15390,7 @@
    "postUrl": "https://www.assamcareer.com/2023/09/cmaaa.html",
    "pdfUrl": "",
    "siteUrl": "https://cmaaa.assam.gov.in/",
-   "applyUrl": "https://cmaaa.assam.gov.in/"
+   "applyUrl": "https://cmaaa.assam.gov.in/iservices/register"
   },
   {
    "id": "f2c09ecc5bb73647",
@@ -15847,7 +15621,7 @@
    "addedAt": "2027-01-01",
    "title": "TMC Adhoc Consultant Recruitment 2027 – Walkin",
    "officialUrl": "https://tmc.gov.in/",
-   "lastDate": "2027-01-07",
+   "lastDate": "2027-01-15",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -16006,33 +15780,6 @@
    "applyUrl": ""
   },
   {
-   "id": "28bbde099376def2",
-   "org": "DFCCIL Retired Railway Employee",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2027-01-01",
-   "title": "DFCCIL Retired Railway Employee Recruitment 2027 – Walkin",
-   "officialUrl": "https://dfccil.com/upload/Advt-No-02_2027_merged_UZZD.pdf",
-   "lastDate": "2027-01-15",
-   "kind": "job",
-   "trust": {
-    "score": 80,
-    "level": "high",
-    "reason": "Official website"
-   },
-   "state": "Delhi",
-   "status": "live",
-   "reasons": [],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/dfccil-recruitment-2027-retired-railway-employee-mechanical-department-3095881",
-   "pdfUrl": "https://dfccil.com/upload/Advt-No-02_2027_merged_UZZD.pdf",
-   "siteUrl": "https://dfccil.com/",
-   "applyUrl": ""
-  },
-  {
    "id": "3a5ac7a8202bb7ed",
    "org": "Kerala House Photographer",
    "region": "india",
@@ -16087,36 +15834,6 @@
    "applyUrl": "https://forms.gle/4HhM1GvidbDYw4Q76"
   },
   {
-   "id": "f8eea0adbc4017a4",
-   "org": "KAU Part Time Students Counselor",
-   "region": "india",
-   "sector": "govt",
-   "qualification": "",
-   "addedAt": "2027-01-01",
-   "title": "KAU Part Time Students Counselor Recruitment 2027 – Walkin",
-   "officialUrl": "https://kau.in/",
-   "lastDate": "2027-01-15",
-   "kind": "job",
-   "trust": {
-    "score": 50,
-    "level": "check",
-    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
-   },
-   "state": "Kerala",
-   "status": "waiting",
-   "reasons": [
-    "NO_OFFICIAL_PDF",
-    "SITE_NOT_IN_APP"
-   ],
-   "via": [
-    "www.freejobalert.com"
-   ],
-   "postUrl": "https://www.freejobalert.com/articles/kau-part-time-students-counselor-recruitment-2027-3095825",
-   "pdfUrl": "",
-   "siteUrl": "https://kau.in/",
-   "applyUrl": ""
-  },
-  {
    "id": "456c77d46c0771d5",
    "org": "AIIMS Bhopal Office Helper",
    "region": "india",
@@ -16152,7 +15869,7 @@
    "addedAt": "2027-01-01",
    "title": "BHEL PTMC Specialist Recruitment 2027 – Walkin",
    "officialUrl": "",
-   "lastDate": "2027-01-11",
+   "lastDate": "2027-01-21",
    "kind": "job",
    "trust": {
     "score": 50,
@@ -16171,6 +15888,62 @@
    "postUrl": "https://www.freejobalert.com/articles/bhel-recruitment-2027-ptmc-specialist-3095837",
    "pdfUrl": "",
    "siteUrl": "",
+   "applyUrl": ""
+  },
+  {
+   "id": "34bc0603ccdd26bb",
+   "org": "BHEL",
+   "region": "india",
+   "sector": "psu",
+   "qualification": "",
+   "addedAt": "2027-01-01",
+   "title": "BHEL Recruitment 2027 – Walkin for 3 Medical Practitioner, General Surgeon and More Posts",
+   "officialUrl": "https://www.bhel.com/",
+   "lastDate": "2027-01-09",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "Tamil Nadu",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/bhel-recruitment-2027-medical-practitioner-general-surgeon-3095839",
+   "pdfUrl": "",
+   "siteUrl": "https://www.bhel.com/",
+   "applyUrl": ""
+  },
+  {
+   "id": "0c54d5516e7ebabb",
+   "org": "ICAR-NMRI Project Technical Support III",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-01",
+   "title": "ICAR-NMRI Project Technical Support III Recruitment 2027 – Walkin",
+   "officialUrl": "https://nmri.res.in/uploads/1798802453.pdf",
+   "lastDate": "2027-01-11",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Telangana",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/icar-nmri-project-technical-support-iii-recruitment-2027-3095873",
+   "pdfUrl": "https://nmri.res.in/uploads/1798802453.pdf",
+   "siteUrl": "https://nmri.res.in/",
    "applyUrl": ""
   },
   {
@@ -16226,11 +15999,289 @@
    "pdfUrl": "https://mggaugkp.ac.in/AYUSH_ADMIN/Notice/notice_01012027.pdf",
    "siteUrl": "https://mggaugkp.ac.in/",
    "applyUrl": "https://mggaugkp.ac.in/"
+  },
+  {
+   "id": "9055568349cd04da",
+   "org": "Indian Air Force Agniveer Vayu",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "Indian Air Force Agniveer Vayu Recruitment 2027 – Eligibility Criteria & Application Form",
+   "officialUrl": "https://indianairforce.nic.in/",
+   "lastDate": "2027-02-01",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found"
+   },
+   "state": "",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF"
+   ],
+   "via": [
+    "www.assamcareer.com"
+   ],
+   "postUrl": "https://www.assamcareer.com/2022/03/indian-air-force-agniveer-vayu.html",
+   "pdfUrl": "",
+   "siteUrl": "https://indianairforce.nic.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "06d7a467da32b736",
+   "org": "RBI",
+   "region": "india",
+   "sector": "bank",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "RBI Recruitment 2027 – Apply Online for 4 Chief Technology Officer, Chief Artificial Intelligence Officer and More Posts",
+   "officialUrl": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/CISO01012027_ENF88694A7BF184575892F06B01C8165C1.PDF",
+   "lastDate": "2027-02-06",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Maharashtra",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/rbi-recruitment-2027-chief-technology-officer-3095917",
+   "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/CISO01012027_ENF88694A7BF184575892F06B01C8165C1.PDF",
+   "siteUrl": "https://www.rbi.org.in/",
+   "applyUrl": "https://www.rbi.org.in/"
+  },
+  {
+   "id": "b10d8eb2d7af4e15",
+   "org": "NIT Goa Administrative Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "NIT Goa Administrative Officer Recruitment 2027 – Walkin",
+   "officialUrl": "https://nitgoa.ac.in/uploads/Advt-AOP-TPO-1jan2027.pdf",
+   "lastDate": "2027-02-17",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Goa",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-goa-administrative-officer-training-placement-recruitment-2027-3095973",
+   "pdfUrl": "https://nitgoa.ac.in/uploads/Advt-AOP-TPO-1jan2027.pdf",
+   "siteUrl": "https://nitgoa.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "2e5b3bb79b2a6eaa",
+   "org": "SI-MET Confidential Assistant to Principal",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "SI-MET Confidential Assistant to Principal Recruitment 2027 – Apply Offline",
+   "officialUrl": "https://www.simet.in/",
+   "lastDate": "2027-01-16",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Kerala",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/si-met-confidential-assistant-ca-to-principal-recruitment-2027-3095947",
+   "pdfUrl": "",
+   "siteUrl": "https://www.simet.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "7081f2946c6f5f75",
+   "org": "NIT Calicut Registrar",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "NIT Calicut Registrar Recruitment 2027 – Apply Online",
+   "officialUrl": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__6914cb40-6e53-4ce0-8ab1-967e5b87522e_.pdf",
+   "lastDate": "2027-02-28",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Kerala",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-calicut-registrar-recruitment-2027-3095909",
+   "pdfUrl": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__6914cb40-6e53-4ce0-8ab1-967e5b87522e_.pdf",
+   "siteUrl": "https://nitc.ac.in/",
+   "applyUrl": "https://staff-recruit.nitc.ac.in/"
+  },
+  {
+   "id": "87d1528aec2a1cbc",
+   "org": "MAHA-Metro Chief Vigilance Officer",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "MAHA-Metro Chief Vigilance Officer Recruitment 2027 – Apply Offline",
+   "officialUrl": "https://mahametro.org/",
+   "lastDate": "2027-01-31",
+   "kind": "job",
+   "trust": {
+    "score": 50,
+    "level": "check",
+    "reason": "Official notification PDF not found · Official site not yet in PhotoBG safe list (shows after the next PhotoBG update)"
+   },
+   "state": "Maharashtra",
+   "status": "waiting",
+   "reasons": [
+    "NO_OFFICIAL_PDF",
+    "SITE_NOT_IN_APP"
+   ],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/maha-metro-chief-vigilance-officer-cvo-recruitment-2027-3095931",
+   "pdfUrl": "",
+   "siteUrl": "https://mahametro.org/",
+   "applyUrl": ""
+  },
+  {
+   "id": "6b61d3977615cdc4",
+   "org": "NIT Rourkela Junior Research Fellow",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "NIT Rourkela Junior Research Fellow Recruitment 2027 – Apply Online",
+   "officialUrl": "https://nitrkl.ac.in/docs/Career/ProjectFelow/2027/01012027175247584.pdf",
+   "lastDate": "2030-10-13",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Odisha",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/nit-rourkela-junior-research-fellow-jrf-recruitment-2027-3095907",
+   "pdfUrl": "https://nitrkl.ac.in/docs/Career/ProjectFelow/2027/01012027175247584.pdf",
+   "siteUrl": "https://nitrkl.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "f5982d587daee2ec",
+   "org": "CSIR-CECRI",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "CSIR-CECRI Recruitment 2027 – Walkin for 6 Project Associate, Project Assistant and More Posts",
+   "officialUrl": "https://cecri.res.in/portals/0/careers/PS-01-2027_AdvtCopy.pdf",
+   "lastDate": "2027-01-29",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Tamil Nadu",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/csir-cecri-recruitment-2027-project-associate-project-assistant-3095921",
+   "pdfUrl": "https://cecri.res.in/portals/0/careers/PS-01-2027_AdvtCopy.pdf",
+   "siteUrl": "https://www.cecri.res.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "24cbf63a3d0aa296",
+   "org": "VBSPU",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "VBSPU Recruitment 2027 – Walkin for 7 Guest Lecturer Posts",
+   "officialUrl": "https://vbspu.ac.in/site/writereaddata/UploadNews/pdf/C_202701012202588820.pdf",
+   "lastDate": "2027-01-05",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "Uttar Pradesh",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/vbspu-recruitment-2027-guest-lecturer-3095975",
+   "pdfUrl": "https://vbspu.ac.in/site/writereaddata/UploadNews/pdf/C_202701012202588820.pdf",
+   "siteUrl": "https://www.vbspu.ac.in/",
+   "applyUrl": ""
+  },
+  {
+   "id": "c9b6c69277ef8e5b",
+   "org": "IISER Kolkata Consultant, Audit",
+   "region": "india",
+   "sector": "govt",
+   "qualification": "",
+   "addedAt": "2027-01-02",
+   "title": "IISER Kolkata Consultant, Audit Recruitment 2027 – Walkin",
+   "officialUrl": "https://apply.iiserkol.ac.in/jobs/docs/01_2027/adv_NT-Temp_2027_01_01.01.2027.pdf",
+   "lastDate": "2027-01-20",
+   "kind": "job",
+   "trust": {
+    "score": 80,
+    "level": "high",
+    "reason": "Official website"
+   },
+   "state": "West Bengal",
+   "status": "live",
+   "reasons": [],
+   "via": [
+    "www.freejobalert.com"
+   ],
+   "postUrl": "https://www.freejobalert.com/articles/iiser-kolkata-consultant-audit-recruitment-2027-3095957",
+   "pdfUrl": "https://apply.iiserkol.ac.in/jobs/docs/01_2027/adv_NT-Temp_2027_01_01.01.2027.pdf",
+   "siteUrl": "https://iiserkol.ac.in/",
+   "applyUrl": ""
   }
  ],
  "errors": [
   "https://www.rrbcdg.gov.in/: fetch failed / UND_ERR_CONNECT_TIMEOUT / Connect Timeout Error (attempted address: www.rrbcdg.gov.in:443, timeout: 10000ms)",
-  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / 8C100000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
+  "https://www.ibps.in/: fetch failed / ERR_SSL_UNEXPECTED_MESSAGE / D4260000:error:0A0000F4:SSL routines:ssl3_read_bytes:unexpected message:openssl\\ssl\\record\\rec_layer_s3.c:855:\n",
   "https://www.nabard.org/careers-notices.aspx: HTTP 503",
   "https://agvbank.co.in/agvb_others/recruitment.html: fetch failed / ENOTFOUND / getaddrinfo ENOTFOUND agvbank.co.in",
   "https://iocl.com/Latest-Job-Opening: HTTP 307",

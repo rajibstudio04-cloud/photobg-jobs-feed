@@ -1,58 +1,207 @@
 
 
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
-<head id="Head1"><title>
-	Join Indian Army | Government of India
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>
+	Join Indian Army
 </title>
-    <script language="javascript" type="text/javascript">
-        //        $(document).ready(function () { $("input").attr("autocomplete", "off"); }); 
+
+    <style type="text/css">
+
+       *,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgba(0,0,0,0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    width: 100%;
+}
+
+.wrapper {
+    width: 400px;
+    margin: auto;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(0,0,0,.30);
+}
+
+.header {
+    background: linear-gradient(135deg,#0f5b34,#1d7748);
+    border-bottom: 4px solid #d8a728;
+    padding: 12px 20px;
+}
+
+.header img {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    margin: auto;
+}
+
+.page-body {
+    padding: 5px 5px;
+}
+
+.bottom-strip {
+    padding: 25px 35px 35px;
+}
+
+.captcha-box {
+    width: 100%;
+    border: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.welcome-text {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.captcha-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.astric {
+    color: red;
+}
+
+.captcha-box img {
+    border: 1px solid #b5d7b5;
+    border-radius: 4px;
+}
+
+.refresh-btn {
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.login_field,
+input[type=text] {
+    width: 200px !important;
+    height: 42px !important;
+    border: 1px solid #cfcfcf !important;
+    border-radius: 4px !important;
+    padding: 0 12px !important;
+    font-size: 16px !important;
+    margin-top: 10px !important;
+    outline: none !important;
+}
+
+.login_field:focus,
+input[type=text]:focus {
+    border-color: #1d7748 !important;
+    box-shadow: 0 0 5px rgba(29,119,72,.30) !important;
+}
+
+.buttonGo,
+input[type=submit] {
+    width: 200px !important;
+    height: 44px !important;
+    margin-top: 12px !important;
+    background: #c85d32 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 4px !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    cursor: pointer !important;
+    transition: .3s;
+}
+
+.buttonGo:hover,
+input[type=submit]:hover {
+    background: #0f5b34 !important;
+}
+
+.section-title,
+.exam-table,
+.left-info {
+    display: none !important;
+}
+
+@media (max-width:600px) {
+
+    .wrapper {
+        width: 95%;
+    }
+
+    .page-body,
+    .bottom-strip {
+        padding: 20px;
+    }
+
+    .login_field,
+    .buttonGo,
+    input[type=text],
+    input[type=submit] {
+        width: 100% !important;
+    }
+}
+
+    </style>
+
+    <script type="text/javascript">
+
+        document.addEventListener("DOMContentLoaded", function () {
+            document.addEventListener('keydown', function (event) {
+                if (event.key === "Enter") {
+                    event.preventDefault();
+                    document.getElementById('btnSubmit').click();
+                }
+            });
+        });
+
+        function ValidateForm_new(frm) {
+            var captchaInput = document.getElementById('txtCaptchaCode');
+            if (!captchaInput || captchaInput.value.trim() === "") {
+                alert("Please Enter Verification Code");
+                return false;
+            }
+            return true;
+        }
+
+        // Fix for MSCaptcha control - Define the DrawCaptcha function
+        function DrawCaptcha() {
+            // The captcha is already rendered by the server control
+            // This function is called by the control but doesn't need to do anything
+        }
+
     </script>
-    <noscript class="displayNone"></noscript>
-    
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="Content-Script-Type" content="type" /><meta name="format-detection" content="telephone=no" />
-    <!-- Start Viewport -->
-    <meta name="lang" content="en" />
-    
-    <!--<link href="writereaddata/Portal/Design_CSS/14.css" rel="stylesheet" type="text/css" media="print" />-->
-    <!--[if lte IE 8]><![endif]-->
 
+</head>
+<body>
 
-    
-    <link href='/writereaddata/Portal/Design_CSS/1.css' type="text/css" rel="stylesheet" />
-    <meta name="keywords" content='Join Indian Army | Government of India'/>
-    <meta name="title" content='Join Indian Army | Government of India'/>
-    <link rel="shortcut icon" id="lnkFavicon" type="image/x-icon" href='writereaddata/Portal/Page_Icon/5_1_favicon-silvertouch.ico'/>
-    
-
-    
-    <script language="JavaScript" type="text/javascript">
-
-        if (top != self) top.location.replace(location);
-        vesrion = "";
-        prettyPhoto = "3.1.6";
-    </script>
-    <noscript class="displayNone"></noscript>
-    <script src="Javascript/jquery-3.6.1.min.js" type="text/javascript"></script>
-    <noscript class="displayNone"></noscript>
-    <script src="Javascript/jquery-migrate-3.4.0.min.js" type="text/javascript"></script>
-    <noscript class="displayNone"></noscript>
-
-<link href="App_Themes/User/ie9.css" type="text/css" rel="stylesheet" /><link href="App_Themes/User/jquery.ui.autocomplete.css" type="text/css" rel="stylesheet" /><link href="App_Themes/User/jquery.ui.autocomplete.custom.css" type="text/css" rel="stylesheet" /><link href="App_Themes/User/jQueryCalender.css" type="text/css" rel="stylesheet" /><link href="App_Themes/User/prettyPhoto.css" type="text/css" rel="stylesheet" /><link href="App_Themes/User/prettyPhoto-cms.css" type="text/css" rel="stylesheet" /><link href="App_Themes/User/User.css" type="text/css" rel="stylesheet" /></head>
-<body id="bdMainSite" class="noJS" style="font-size:81.3%">
-    <noscript class="noscriptDiv">
-        <div id="scriptOffMsg">
-            <a href="http://enable-javascript.com/" target="_blank"><strong>Some of the functionalities will not work
-                if javascript off. Please enable Javascript for it.</strong></a><a href="http://enable-javascript.com/" target="_blank"><strong>Click Here</strong></a>
-        </div>
-    </noscript>
-    <form method="post" action="/" id="form1" autocomplete="off">
+    <form method="post" action="/" id="form1">
 <div class="aspNetHidden">
 <input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
 <input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
-<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
-<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="7oeXdaK2FRKFbd/sB1LCxP+i3B/owXsbcktvhqLIKUN/+qicpU26GqPmNI2rEyKldZLDz7fPCbfSVUebYK3Yg7a5tLYkFTeqSGoIRO+Alt7EWnnNqN8CLKz8LDsGFMvLXZOiZyYybuRtb7miDoy4ekM2K69qhYPbgswQoBGvUmFuEK+ceSNvDuWp+NNgwFMrCASzl1BzNzi8dxmo2qwkpM6GDF/RROpSzKggdxiRWCmFWvip4kvXGW9ssh5G/+E26LZ9aQ==" />
 </div>
 
 <script type="text/javascript">
@@ -72,1764 +221,128 @@ function __doPostBack(eventTarget, eventArgument) {
 </script><noscript class="displayNone"> This website uses Javascript </noscript>
 
 
+<script src="/WebResource.axd?d=tcQtD9JrU1LJSQFyYvTZl7SFt5QetoEwoax38KnvN5MIrsI0erzQsDlbpwdl5GbJTwhShkukNbQy0N3G4GczMFbqiUo1&amp;t=639191031332169432" type="text/javascript"></script><noscript class="displayNone"> This website uses Javascript </noscript>
+
 <div class="aspNetHidden">
 
-	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334" />
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="8E9ED107" />
 </div>
-        <input type="hidden" name="ctl00$hdnserverip" id="hdnserverip" />
-        <input type="hidden" name="ctl00$CSRF_MY" id="CSRF_MY" value="0562e4d7-8e27-402d-a69d-f94b3698ad9c" />
-        <input type="hidden" name="ctl00$SESSION_MY" id="SESSION_MY" value="12967cc2a03871bd9eef46ed6da69398" />
-        
-        
-        <input type="hidden" name="ctl00$bodyDefaultTextSizehdn" id="bodyDefaultTextSizehdn" value="81.3" />
-        <input type="hidden" name="ctl00$hdnSiteName" id="hdnSiteName" value="vanilla" />
-        <input name="ctl00$RootPathInt" type="hidden" id="RootPathInt" />
-        
-    <input type="hidden" name="ctl00$ContentPlaceHolder1$hdnMultipleButtonTrigger" id="ContentPlaceHolder1_hdnMultipleButtonTrigger" />
-     
-    <div id="ContentPlaceHolder1_mainbody">
-    
-<div class="onLoadPopup displayNone"><span class="loadBg"></span>
-<div class="popupCon" style="margin-top:40px">
-<div class="popupInner"><span class="onLoadPopupClose"><img alt="Close" src="writereaddata/Portal/Images/close-popup.png"/></span></div>
-<div class="popupConAuto">
-<div class="imgTable">
-<p>DATE OF REGISTRATION FOR ONLINE COMMON ENTRANCE EXAMINATION ( RECTRUITING YEAR 2023-24) FOR ALL CATEGORIES OF AGNIVEER, JCO AND OR HAS BEEN EXTENDED UPTO 20 MARCH 2023</p>
-<hr />
-<p>AGE RELAXATION: A ONETIME AGE RELAXATION OF TWO YEARS FOR CANDIDATES APPLYING FOR SEPOY PHARMA AND HAVILDAR (SURVEYOR AUTO CARTOGRAPHER) HAS BEEN GRANTED FOR RECRUITING YEAR 2023-24. THE AGE FOR APPLYING FOR SEPOY PHARMA CATEGORY HAS BEEN INCREASED FROM
- EXISTING 19-25 YEARS TO 19-27 YEARS AND HAVILDAR (SURVEYOR AUTO CARTOGRAPHER) CATEGORY HAS BEEN INCREASED FROM EXISTING 20-25 YEARS TO 20 -27 YEARS</p>
-</div>
-</div>
-</div>
-</div>
-<div id="wrapper">
-<div class="container">
-<div class="topNav cf">
-<ul class="alignLeft topNavLeft">
-<li class="first"><a title="Contact" href="contact-us.htm">Contact</a> </li><li><a title="Feedback" href="contact-us.htm">Feedback</a> </li><li><a title="Sitemap" href="sitemap.htm">Sitemap</a> </li></ul>
-<div class="alignRight topNavRight">
-<ul class="links alignLeft">
-<li class="first"><a title="Skip to Main Content" href="#content">Skip to Main Content</a>
-</li><li><a title="Screen Reader Access" href="screen-reader-access.htm">Screen Reader Access</a>
-</li><li class="fontResize last">
-<!--<script type="text/javascript" src="Javascript/access.js"></script><noscript class="displayNone">
-</noscript>-->
-<script type="text/javascript" language="javascript">
-    function validate() {
-        return false;
-    }
-</script><noscript class="displayNone">
-</noscript>
-<!--[if IE 7]>
-<script type="text/javascript">
-  $.fn.uniform = function() { }
-</script>
-<![endif]-->
-<span id="ContentPlaceHolder1_ChangeSiteStyle1_lblTitle"></span>
 
+        <div class="wrapper">
 
-
-<div class="textResizeWrapper" id="accessControl">
-    <label for="ContentPlaceHolder1_ChangeSiteStyle1_font_normal" style="display:none">
-        font_normal
-    </label>
-    <input type="submit" name="ctl00$ContentPlaceHolder1$ChangeSiteStyle1$font_normal" value="A-" onclick="return validate();" id="ContentPlaceHolder1_ChangeSiteStyle1_font_normal" title="Decrease Font Size" class="fontScaler current normal font-normal" />
-    
-     <label for="ContentPlaceHolder1_ChangeSiteStyle1_font_large" style="display:none">
-         font_large
-    </label>
-    <input type="submit" name="ctl00$ContentPlaceHolder1$ChangeSiteStyle1$font_large" value="A" onclick="return validate();" id="ContentPlaceHolder1_ChangeSiteStyle1_font_large" title="Normal Font Size" class="fontScaler large font-large" />
-    
-     <label for="ContentPlaceHolder1_ChangeSiteStyle1_font_larger" style="display:none">
-         font_larger
-    </label>
-    <input type="submit" name="ctl00$ContentPlaceHolder1$ChangeSiteStyle1$font_larger" value="A+" onclick="return validate();" id="ContentPlaceHolder1_ChangeSiteStyle1_font_larger" title="Increase Font Size" class="fontScaler largest font-largest" />
-    
-     <label for="ContentPlaceHolder1_ChangeSiteStyle1_contrast_wob" style="display:none">
-         contrast_wob
-    </label>
-    <input type="image" name="ctl00$ContentPlaceHolder1$ChangeSiteStyle1$contrast_wob" id="ContentPlaceHolder1_ChangeSiteStyle1_contrast_wob" accesskey="8" title="High Contrast View" class="contrastChanger wob" src="writereaddata/Portal/Images/a-dark.gif" alt="High Contrast View" onclick="return true;" />
-     <label for="ContentPlaceHolder1_ChangeSiteStyle1_contrast_normal"  style="display:none">
-         contrast_normal
-    </label>
-    <input type="image" name="ctl00$ContentPlaceHolder1$ChangeSiteStyle1$contrast_normal" id="ContentPlaceHolder1_ChangeSiteStyle1_contrast_normal" accesskey="7" title="Standard View" class="contrastChanger normal current" src="writereaddata/Portal/Images/a-light.gif" alt="Standard View" onclick="return true;" />
-    
-</div> </li><li class="language last"><span style="font-weight:bold">हिंदी के लिए यहाँ क्लिक करे</span>
-<script language="JavaScript" type="text/javascript">
-    function setVisibility(id, visibility, status) {
-        if (status == "over") {
-            document.getElementById(id).style.display = visibility;
-        }
-        else {
-            document.getElementById(id).style.display = visibility;
-        }
-    }
-</script>
-<noscript></noscript>
-
-<label for="ContentPlaceHolder1_UserLanguageDropdown1_ddlLanguage" style="display:none">
-        Language
-    </label>
-<select name="ctl00$ContentPlaceHolder1$UserLanguageDropdown1$ddlLanguage" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder1$UserLanguageDropdown1$ddlLanguage\&#39;,\&#39;\&#39;)&#39;, 0)" id="ContentPlaceHolder1_UserLanguageDropdown1_ddlLanguage" title="Language" class="customSelectNew12">
-	<option selected="selected" value="1">English</option>
-	<option value="3">हिन्दी</option>
-
-</select>
-      
-
-</li></ul>
-</div>
-</div>
-<div class="cf" id="header">
-<h1 class="alignLeft" id="logo"><a title="Join Indian Army, Government of India" href="index.htm"><img alt="Join Indian Army, Government of India" src="writereaddata/Portal/Images/logo.png" width="370" height="77"/></a>
-<ul class="socialLinks alignRight">
-<li><a href="https://www.facebook.com/" target="_blank"><img src="/writereaddata/Portal/Images/fb-icon.png" title="Facebook : External website that opens in a new window" alt="Facebook : External website that opens in a new window" width="28" height="28"/></a>
-</li><li><a href="https://x.com/directoratertg" target="_blank"><img src="/writereaddata/Portal/Images/twt-icon.png" title="Twitter : External website that opens in a new window" alt="Twitter : External website that opens in a new window" width="28" height="28"/></a>
-</li><li><a href="https://youtube.com/@joinindianarmy_official?si=Z4vwF8Zp7EjlZFXh" target="_blank"><img src="/writereaddata/Portal/Images/video-icon.png" title="Youtube : External website that opens in a new window" alt="Youtube : External website that opens in a new window" width="28" height="28"/></a>
-</li><li><a href="https://www.instagram.com/joinindianarmy_official/# " target="_blank"><img src="/writereaddata/Portal/Images/instagram.png" title="Instagram : External website that opens in a new window" alt="Instagram : External website that opens in a new window" width="28" height="28"/></a>
-</li></ul>
-</h1>
-<div class="headRight alignRight">
-<div class="emblem"><img src="writereaddata/Portal/Images/emblem-logo.png" title="Indian National Emblem" alt="Indian National Emblem" width="40" height="70"/></div>
-<div class="searchBlock alignRight"><input type="hidden" name="ctl00$ContentPlaceHolder1$KeywordSearch1$hdnLanguageID" id="ContentPlaceHolder1_KeywordSearch1_hdnLanguageID" value="1" />
-<input type="hidden" name="ctl00$ContentPlaceHolder1$KeywordSearch1$hdnSiteID" id="ContentPlaceHolder1_KeywordSearch1_hdnSiteID" value="1" />
-<input type="hidden" name="ctl00$ContentPlaceHolder1$KeywordSearch1$hdnInternalMEA" id="ContentPlaceHolder1_KeywordSearch1_hdnInternalMEA" value="0" />
-
-<div id="ContentPlaceHolder1_KeywordSearch1_pnlKeywordSrch" onkeypress="javascript:return WebForm_FireDefaultButton(event, &#39;ContentPlaceHolder1_KeywordSearch1_btnSearch&#39;)">
-	
-
-<label for="ContentPlaceHolder1_KeywordSearch1_txtKeyword" class="displayNone">
-        Search
-    </label>
-
-    <input name="ctl00$ContentPlaceHolder1$KeywordSearch1$txtKeyword" type="text" value="Search" id="ContentPlaceHolder1_KeywordSearch1_txtKeyword" title="Search" class="searchInput" onblur="if (this.value ==&#39;&#39; || this.value==&#39;Enter valid search text&#39;) this.value = this.defaultValue;" onfocus="this.value=&#39;&#39;" />
-
-
-    <div class="searchGo alignLeft">
-        <input type="submit" name="ctl00$ContentPlaceHolder1$KeywordSearch1$btnSearch" value="Search" onclick="return CheckString();" id="ContentPlaceHolder1_KeywordSearch1_btnSearch" title="Minimum 3 character required" class="searchGoBtn" /></div>
-
-
-
-</div>
-<script src="https://www.google.com/jsapi" type="text/javascript"></script>
-<noscript class="displayNone">
-</noscript>
-<script type="text/javascript">
-<!--
-    function CheckString() {
-        var Key = document.getElementById('ContentPlaceHolder1_KeywordSearch1_txtKeyword');
-        if (Key.value.length < 3) {
-            Key.value = "Minimum 3 character required";
-            return false;
-
-        }
-        if (Key.value == Key.defaultValue) {
-            Key.value = "Enter valid search text";
-            return false;
-        }
-
-        if (Key.value == "Minimum 3 character required" || Key.value == "Enter valid search text") {
-            return false;
-        }
-        return true;
-    }
-
-    var hdnLanguageID = document.getElementById('ContentPlaceHolder1_KeywordSearch1_hdnLanguageID');
-//    if (hdnLanguageID.value == '2') {
-//        google.load("elements", "1", { packages: "transliteration" });
-//        function onLoad() {
-//            var options = { sourceLanguage: 'en', destinationLanguage: ['hi'], shortcutKey: 'ctrl+g', transliterationEnabled: true };
-//            var control = new google.elements.transliteration.TransliterationControl(options);
-//            control.makeTransliteratable(['ContentPlaceHolder1_KeywordSearch1_txtKeyword']);
-//        }
-//        google.setOnLoadCallback(onLoad);
-//    }
-
-    /*  Auto Suggestion Script */
-    $(function () {
-
-        $("#ContentPlaceHolder1_KeywordSearch1_txtKeyword").autocomplete({
-            source: function (request, response) {
-                var pID;
-                var hdnSiteID = document.getElementById('ContentPlaceHolder1_KeywordSearch1_hdnSiteID'); ;
-                var hdnLanguageID = document.getElementById('ContentPlaceHolder1_KeywordSearch1_hdnLanguageID');
-                if (hdnSiteID.value == '') pID = 1;
-                else pID = hdnSiteID.value;
-                $.ajax({
-                    url: "AutoCompleteService.asmx/AutoSugessionSiteSearch",
-                    data: "{ 'SearchText': '" + escape(request.term) + "' , 'SiteId':'" + pID + "', 'LanguageId':'" + document.getElementById('ContentPlaceHolder1_KeywordSearch1_hdnLanguageID').value + "', 'TopRecords':'" + '10' + "' }",
-                    dataType: "json",
-                    type: "POST",
-                    contentType: "application/json; charset=utf-8",
-                    dataFilter: function (data) { return data; },
-                    success: function (data) {
-                        response($.map(data.d, function (item) {
-                            var label1 = item.split("::");
-                            return {
-                                value: label1[1] + "::" + label1[2],
-                                label: label1[0]
-                            }
-                        }))
-                    },
-                    error: function (XMLHttpRequest, textStatus, errorThrown) {
-                      //  alert(textStatus);
-                    }
-                });
-            },
-            select: function (event, ui) {
-                $(event.target).val(ui.item.label);
-                var target = ui.item.value.split("::")
-                if (target[1] == "_blank") {
-                    window.open(target[0], '_blank');
-                }
-                else {
-                    //window.location = ui.item.value;
-                    window.location = target[0];
-                }
-                return false;
-            },
-            minLength: 3
-        });
-        /*  Auto Suggestion Script */
-        //-->
-    });
-</script>
-<noscript class="displayNone">
-</noscript> </div>
-</div>
-<div class="mainNavigation" id="mainNav"><div id="ContentPlaceHolder1_UserMenuHorizontal1_divMenu" class="menuPart cf"><ul id="nav"><li class='MenuLi MenuLiFirst MenuLi1'><a class='menuFirstNode' href='/index.htm' target='_self' >Home</a></li><li class='MenuLi MenuLi2'><a class='menuFirstNode'  href='indian-army.htm' target='_self' >About Indian Army</a><ul class='menuSubUl'><li class='firstMenuLi'><a class='firstMenuLiA' href='/how-to-join.htm' target='_self' >How to Join</a></li><li ><a href='/gallantry-awards.htm' target='_self' >Gallantry Awards</a></li><li ><a href='/the-ethos-of-indian-army.htm' target='_self' >The Ethos of Indian Army</a></li><li class='lastMenuLi'><a class='lastMenuLiA' href='http://www.indianarmy.nic.in' target='_blank' >Indian Army Site</a></li></ul></li><li class='MenuLi MenuLi3'><a class='menuFirstNode'  href='life-in-army.htm' target='_self' >Life in Army</a><ul class='menuSubUl'><li class='firstMenuLi'><a class='firstMenuLiA' href='/an-officer-and-gentleman.htm' target='_self' >An Officer and A Gentleman</a></li><li ><a href='/live-a-life-less-ordinary.htm' target='_self' >Live a life less ordinary</a></li><li ><a href='/pay-allowances.htm' target='_self' >Pay &amp; Allowances for Officers</a></li><li ><a href='/pay-allowances-for-jcos-ors.htm' target='_self' >Pay &amp; Allowances for JCO / OR as per 7th Pay Commission</a></li><li class='lastMenuLi'><a class='lastMenuLiA' href='/whats_new_officers_selection.htm' target='_self' >What's New | Officers Selection</a></li></ul></li><li class='MenuLi MenuLi4'><a class='menuFirstNode'  href='/officers-selections.htm' target='_self' >Officers Selection</a><ul class='menuSubUl'><li class='firstMenuLi'><a class='firstMenuLiA' href='/entry-schemes-men.htm' target='_self' >Entry Schemes Men</a></li><li ><a href='/entry-schemes-women.htm' target='_self' >Entry Schemes Women</a></li><li ><a href='/medical-examination.htm' target='_self' >Medical Examination</a></li><li ><a href='/joining-instructions.htm' target='_self' >Joining Instructions</a></li><li ><a href='/selection-centres.htm' target='_self' >Selection Centres</a><ul class='menuSubUl'><li class='firstMenuLi'><a class='firstMenuLiA' href='allahabad-history-of-ssb-centre.htm' target='_self' >Selection Centre East, Allahabad</a></li><li ><a href='bhopal-history-of-ssb-centre.htm' target='_self' >Selection Center Central, Bhopal</a></li><li ><a href='bangalore-history-of-ssb-centre.htm' target='_self' >Selection Centre South, Bangalore</a></li><li class='lastMenuLi'><a class='lastMenuLiA' href='kapurthala-history-of-ssb-centre.htm' target='_self' >Selection Center North, Jalandhar</a></li></ul></li><li ><a href='training-of-academies.htm' target='_self' >Training Academies</a><ul class='menuSubUl'><li class='firstMenuLi'><a class='firstMenuLiA' href='/nda.htm' target='_self' >NDA, Pune</a></li><li ><a href='/ima.htm' target='_self' >IMA, Dehradun</a></li><li ><a href='/ota-chennai.htm' target='_self' >OTA, Chennai</a></li><li ><a href='/ota-gaya.htm' target='_self' >OTA, Gaya</a></li><li ><a href='/cme-pune.htm' target='_self' >CME, Pune</a></li><li ><a href='/mcte-mhow.htm' target='_self' >MCTE, Mhow</a></li><li class='lastMenuLi'><a class='lastMenuLiA' href='/mceme-secunderabad.htm' target='_self' >MCEME, Secunderabad</a></li></ul></li><li ><a href='/document_Online_Application.htm' target='_self' >Documents to be prepared before entering for Online Application</a></li><li ><a href='/SSB_Short_List.htm' target='_self' >Important Notices</a></li><li class='lastMenuLi'><a class='lastMenuLiA' href='/military_nursing_service.htm' target='_self' >Military Nursing Service</a><ul class='menuSubUl'><li class='lastMenuLi'><a class='lastMenuLiA' href='/Eligibility-military-nursing-service.htm' target='_self' >Eligibility: Military Nursing Service</a></li></ul></li></ul></li><li class='MenuLi MenuLi5'><a class='menuFirstNode'  href='javascript:void(0)' target='_parent' >Regular Cadre (JCO/OR)</a><ul class='menuSubUl'><li class='firstMenuLi'><a class='firstMenuLiA' href='/BRAVOApplicantEligibility.htm' target='_self' >Eligibility</a></li><li ><a href='https://joinindianarmy.nic.in/WebControls/BRAVO/BRAVOUserRegCallDigiLocker.aspx' target='_blank' >User Registration</a></li><li ><a href='BRAVOUserLogin.htm' target='_self' >Login/Apply Online</a></li><li ><a href='/OpenRallySchedule.htm' target='_self' >Rally Programme</a></li><li ><a href='/latest-rally-jcos-or.htm' target='_self' >Rally Notification</a></li><li ><a href='https://cdn.digialm.com//EForms/configuredHtml/1258/80992/application.html' target='_blank' >Online CEE Practice Test</a></li><li ><a href='https://www.digialm.com:443//OnlineAssessment/index.html?1258@@M396' target='_blank' >Typing Test Practice</a></li><li ><a href='/eligibility-criteria-for-regularcadre-recruitment-process.htm' target='_self' >Eligibility Criteria for Regular Cadre</a></li><li class='lastMenuLi'><a class='lastMenuLiA' href='https://cdn.digialm.com//EForms/configuredHtml/1258/94827/application.html' target='_blank' >Sample Question Paper</a></li></ul></li><li class='MenuLi MenuLi6'><a class='menuFirstNode'  href='/AgnipathScheme.htm' target='_self' >Agnipath</a><ul class='menuSubUl'><li class='firstMenuLi'><a class='firstMenuLiA' href='/BRAVOApplicantEligibilityAgniveer.htm' target='_self' >Eligibility</a></li><li ><a href='WebControls/BRAVO/BRAVOUserRegCallDigiLocker.aspx' target='_self' >User Registration</a></li><li ><a href='/eligibility-criteria-for-agniveer-recruitment-process.htm' target='_self' >Eligibility Criteria for Agniveer Recruitment</a></li><li ><a href='BRAVOUserLogin.htm' target='_self' >Login In / Apply Online</a></li><li ><a href='/OpenRallyScheduleAgniveer.htm' target='_self' >Rally Programme</a></li><li ><a href='/latest-rally-agniveer-or.htm' target='_self' >Rally Notiifcation</a></li><li ><a href='https://cdn.digialm.com//EForms/configuredHtml/1258/80992/application.html' target='_blank' >Online CEE Practice Test</a></li><li ><a href='/whats_new_jco_or_agniveer.htm' target='_self' >What's New | JCO / OR / Agniveer Selection</a></li><li ><a href='https://www.digialm.com:443//OnlineAssessment/index.html?1258@@M396' target='_blank' >Typing Test Practice</a></li><li class='lastMenuLi'><a class='lastMenuLiA' href='https://cdn.digialm.com//EForms/configuredHtml/1258/94827/application.html' target='_blank' >Sample Question Paper</a></li></ul></li><li style="background:none" class='MenuLi MenuLiLast MenuLi7'><a class='menuFirstNode' href='/contact-us.htm' target='_self' >Contact Us</a></li></ul></div>
-
-
- </div>
-</div>
-<div class="container">
-    <!-- START: Recruitment fraud advisory carousel -->
-    <style type="text/css">
-        #jiaFraudAlert {
-            position: relative;
-            z-index: 1;
-            clear: both;
-            width: 100%;
-            container-type: inline-size;
-            font-family: Carlito,Calibri,"Noto Sans Devanagari","Nirmala UI",Mangal,Arial,sans-serif;
-            text-align: left
-        }
-
-            #jiaFraudAlert * {
-                box-sizing: border-box
-            }
-
-            #jiaFraudAlert .jia-slides {
-                display: grid
-            }
-
-            #jiaFraudAlert .jia-slide {
-                --bg: #a3140f;
-                --fg: #fff;
-                --accent: #ffc423;
-                --note: #ffe9b0;
-                grid-area: 1/1;
-                position: relative;
-                display: flex;
-                flex-direction: column;
-                justify-content: center;
-                min-width: 0;
-                min-height: 196px;
-                min-height: clamp(150px,15.23cqw,196px);
-                margin: 0;
-                padding: 8px 90px 8px 104px;
-                background: var(--bg);
-                color: var(--fg);
-                border-top: 5px solid #ffc423;
-                border-bottom: 5px solid #ffc423;
-                visibility: hidden
-            }
-
-                #jiaFraudAlert .jia-slide.is-active {
-                    visibility: visible
-                }
-
-            #jiaFraudAlert .jia-green {
-                --bg: #1f463d
-            }
-
-            #jiaFraudAlert .jia-maroon {
-                --bg: #8a100c
-            }
-
-            #jiaFraudAlert .jia-navy {
-                --bg: #14213d;
-                --accent: #f2c14e
-            }
-
-            #jiaFraudAlert .jia-yellow {
-                --bg: #ffc423;
-                --fg: #1a1a1a;
-                --accent: #7a0e0a;
-                --note: #3d2a00
-            }
-
-            #jiaFraudAlert .jia-white {
-                --bg: #fff;
-                --fg: #17332c;
-                --accent: #a3140f;
-                --note: #4a5a55
-            }
-
-            #jiaFraudAlert .jia-black {
-                --bg: #111
-            }
-
-            #jiaFraudAlert .jia-icon {
-                position: absolute;
-                left: 22px;
-                top: 50%;
-                width: 60px;
-                height: 52px;
-                margin-top: -26px;
-                color: var(--accent)
-            }
-
-            #jiaFraudAlert p {
-                margin: 0;
-                padding: 0;
-                color: inherit;
-                text-align: left;
-                font-family: inherit
-            }
-
-            #jiaFraudAlert .jia-kicker {
-                color: var(--accent);
-                font-size: 19px;
-                font-size: clamp(14px,1.63cqw,21px);
-                line-height: 1.25;
-                font-weight: 700;
-                letter-spacing: 1px
-            }
-
-            #jiaFraudAlert .jia-title {
-                font-size: 30px;
-                font-size: clamp(19px,2.72cqw,35px);
-                line-height: 1.15;
-                font-weight: 700
-            }
-
-            #jiaFraudAlert .jia-text {
-                font-size: 17px;
-                font-size: clamp(14px,1.55cqw,20px);
-                line-height: 1.4
-            }
-
-            #jiaFraudAlert .jia-hindi {
-                font-size: 16px;
-                font-size: clamp(14px,1.48cqw,19px);
-                line-height: 1.4
-            }
-
-            #jiaFraudAlert .jia-note {
-                color: var(--note);
-                font-size: 13px;
-                font-size: clamp(12px,1.17cqw,15px);
-                line-height: 1.25
-            }
-
-            #jiaFraudAlert .jia-controls {
-                display: none;
-                position: absolute;
-                right: 14px;
-                bottom: 12px;
-                align-items: center;
-                gap: 8px;
-                padding: 3px 5px;
-                border-radius: 18px;
-                background: #222;
-                color: #fff;
-                font-size: 13px;
-                line-height: 1
-            }
-
-            #jiaFraudAlert.is-ready .jia-controls {
-                display: flex
-            }
-
-            #jiaFraudAlert .jia-controls button {
-                display: inline-block;
-                width: 30px;
-                height: 30px;
-                min-width: 0;
-                margin: 0;
-                padding: 0;
-                border: 1px solid #fff;
-                border-radius: 50%;
-                background: #222;
-                color: #fff;
-                font: 18px/1 Arial,sans-serif;
-                cursor: pointer
-            }
-
-                #jiaFraudAlert .jia-controls button:hover {
-                    background: #333;
-                    color: #fff
-                }
-
-            #jiaFraudAlert .jia-controls .jia-toggle {
-                width: 48px;
-                border: 0;
-                border-radius: 4px;
-                font-size: 13px
-            }
-
-            #jiaFraudAlert .jia-controls button:focus {
-                outline: 3px solid #4da3ff;
-                outline-offset: 1px
-            }
-
-        @container (max-width:700px) {
-            #jiaFraudAlert .jia-slide {
-                padding: 12px 14px 56px
-            }
-
-            #jiaFraudAlert .jia-icon {
-                display: none
-            }
-
-            #jiaFraudAlert .jia-controls {
-                right: 50%;
-                transform: translateX(50%);
-                bottom: 12px
-            }
-        }
-    </style>
-    <div id="jiaFraudAlert" role="region" aria-roledescription="carousel" aria-label="Recruitment fraud advisory">
-        <div class="jia-slides">
-            <div class="jia-slide jia-red is-active" role="group" aria-roledescription="slide" aria-label="1 of 7">
-                <svg class="jia-icon" viewBox="0 0 60 52" aria-hidden="true" focusable="false">
-                    <path d="M30 3 L57 49 H3 Z" fill="none" stroke="currentColor" stroke-width="4" />
-                    <path d="M30 18 V33 M30 38 V43" stroke="currentColor" stroke-width="5" />
-                </svg>
-                <p class="jia-kicker">BEWARE OF TOUTS &amp; FRAUDULENT AGENTS</p>
-                <p class="jia-title">DO NOT PAY ANYONE FOR ARMY RECRUITMENT.</p>
-                <p class="jia-text">Selection is fair, transparent and purely merit-based. No agent or middleman can influence it or guarantee recruitment.</p>
-                <p class="jia-hindi" lang="hi">सेना भर्ती के लिए किसी को पैसे न दें। कोई दलाल आपका चयन नहीं करा सकता।</p>
-                <p class="jia-note">Official fees, where applicable, are payable only through this website.</p>
+            <!-- ── HEADER ── -->
+            <div class="header">
+                <a href="index.htm">
+                    <img src="writereaddata/Portal/Images/logo.png"
+                        alt="Join Indian Army"
+                        title="Join Indian Army"
+                        border="0" />
+                </a>
             </div>
-            <div class="jia-slide jia-green" role="group" aria-roledescription="slide" aria-label="2 of 7">
-                <svg class="jia-icon" viewBox="0 0 60 52" aria-hidden="true" focusable="false">
-                    <path d="M30 3 L57 49 H3 Z" fill="none" stroke="currentColor" stroke-width="4" />
-                    <path d="M30 18 V33 M30 38 V43" stroke="currentColor" stroke-width="5" />
-                </svg>
-                <p class="jia-kicker">FAIR AND TRANSPARENT SELECTION</p>
-                <p class="jia-title">YOUR MERIT IS YOUR ONLY RECOMMENDATION.</p>
-                <p class="jia-text">Do not pay anyone for Army recruitment. No agent can buy you a place.</p>
-                <p class="jia-hindi" lang="hi">आपकी योग्यता ही आपकी एकमात्र सिफारिश है। सेना भर्ती के लिए किसी को पैसे न दें।</p>
-                <p class="jia-note">Official fees, where applicable, are payable only through this website.</p>
+
+            <!-- ── PAGE BODY ── -->
+            <div class="page-body">
+
+              
+
+                <!-- Section heading -->
+                <div class="section-title" style="display:none;">
+                    ISSUE OF ADMIT CARD &amp; SCH OF EXAM FOR ONLINE COMMON ENTRANCE EXAM 2026
+                </div>
+
+                <!-- Exam schedule table -->
+                <table class="exam-table" style="display:none;">
+                    <thead>
+                        <tr>
+                            <th>Post / Category Name</th>
+                            <th>Exam Date</th>
+                            <th>Admit Card Live Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="r1">
+                            <td>JCO RT;&nbsp; SEPOY (PHARMA);&nbsp; Havildar Education</td>
+                            <td class="date-col">11-Jun-2026</td>
+                            <td class="live-col">15-May-2026 (Evening)</td>
+                        </tr>
+                        <tr class="r2">
+                            <td>Agniveer (General Duty);&nbsp; Agniveer Tradesmen (10TH)</td>
+                            <td class="date-col">01 &amp; 02-Jun-2026</td>
+                            <td class="live-col">18-May-2026 (Evening)</td>
+                        </tr>
+                        <tr class="r3">
+                            <td>Agniveer (General Duty);&nbsp; Agniveer Tradesmen (10TH);&nbsp; Agniveer Tech</td>
+                            <td class="date-col">03 &amp; 04-Jun-2026</td>
+                            <td class="live-col">19-May-2026 (Evening)</td>
+                        </tr>
+                        <tr class="r4">
+                            <td>Agniveer (General Duty);&nbsp; Agniveer Tradesmen (10TH);&nbsp; Agniveer Tech</td>
+                            <td class="date-col">05 &amp; 08-Jun-2026</td>
+                            <td class="live-col">20-May-2026 (Evening)</td>
+                        </tr>
+                        <tr class="r5">
+                            <td>
+                                <b>Remaining category:</b><br />
+                                Agniveer (General Duty);&nbsp; Agniveer Tradesmen (8TH);&nbsp; SOL TECH (NA);<br />
+                                Agniveer GD (Women Military Police);&nbsp; Agniveer (Clerk and SKT)
+                            </td>
+                            <td class="date-col">09, 10, 12-Jun-2026</td>
+                            <td class="live-col">21-May-2026 (Evening)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
             </div>
-            <div class="jia-slide jia-maroon" role="group" aria-roledescription="slide" aria-label="3 of 7">
-                <svg class="jia-icon" viewBox="0 0 60 52" aria-hidden="true" focusable="false">
-                    <path d="M30 3 L57 49 H3 Z" fill="none" stroke="currentColor" stroke-width="4" />
-                    <path d="M30 18 V33 M30 38 V43" stroke="currentColor" stroke-width="5" />
-                </svg>
-                <p class="jia-kicker">WARNING: RECRUITMENT FRAUD</p>
-                <p class="jia-title">ANYONE ASKING MONEY FOR AN ARMY JOB IS CHEATING YOU.</p>
-                <p class="jia-text">No person can influence selection or guarantee recruitment. Do not pay. Report.</p>
-                <p class="jia-hindi" lang="hi">सेना में नौकरी के नाम पर पैसे मांगने वाला आपको धोखा दे रहा है। पैसे न दें, शिकायत करें।</p>
-                <p class="jia-note">Official fees, where applicable, are payable only through this website.</p>
+
+            <!-- ── BOTTOM STRIP ── -->
+            <div class="bottom-strip">
+
+                <!-- Left: download + helpline -->
+                <div class="left-info" style="display:none;">
+                    <a class="download-btn"
+                        href="https://cdn.digialm.com/EForms/configuredHtml/1258/2000519/login.html"
+                        target="_blank">
+                        &#8659;&nbsp; Download CEE Admit Card
+                    </a>
+                    <div class="contact-box">
+                        <strong>Helpline For Queries &mdash; Online CEE-2026</strong>
+                        &#128222;&nbsp; Phone No: +91 9513252885<br />
+                        &#9993;&nbsp; Email: Indianarmycee2026[at]gmail[dot]com
+                    </div>
+                </div>
+
+                <!-- Right: captcha + submit -->
+                <div class="captcha-box">
+                      <!-- Welcome message -->
+                <div class="welcome-text">
+                    <span id="Label1">Welcome to Join Indian Army website. Please write text as shown in following image to enter into the website.</span>
+                </div>
+                    <div class="captcha-label">
+                        <span id="Label2">Captcha</span>
+                        <span class="astric">*</span>
+                    </div>
+
+                    <div style='background-color:White;' ><img src="CaptchaImage.axd?guid=96321a09-32a5-44e0-b61b-156574ab27f7" border="0" alt="Captcha" width="160" height="44" /></div>
+
+                    <input type="image" name="imgRefresh" id="imgRefresh" class="refresh-btn" src="Images/verification-code-refresh.gif" alt="Refresh" />
+
+                    <input name="txtCaptchaCode" type="text" id="txtCaptchaCode" class="login_field BDC_TextUppercase" autocomplete="off" />
+
+                    <input type="submit" name="btnSubmit" value="ENTER WEBSITE" onclick="javascript:return ValidateForm_new(this.form);WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;btnSubmit&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, false))" id="btnSubmit" class="buttonGo" name="btnSubmit" />
+
+                </div>
+
             </div>
-            <div class="jia-slide jia-navy" role="group" aria-roledescription="slide" aria-label="4 of 7">
-                <svg class="jia-icon" viewBox="0 0 60 52" aria-hidden="true" focusable="false">
-                    <path d="M30 3 L57 49 H3 Z" fill="none" stroke="currentColor" stroke-width="4" />
-                    <path d="M30 18 V33 M30 38 V43" stroke="currentColor" stroke-width="5" />
-                </svg>
-                <p class="jia-kicker">SERVE WITH HONOUR</p>
-                <p class="jia-title">EARN THE UNIFORM. NEVER BUY IT.</p>
-                <p class="jia-text">Do not pay any agent or middleman. The Army selects on merit alone.</p>
-                <p class="jia-hindi" lang="hi">वर्दी मेहनत से मिलती है, पैसों से नहीं। किसी एजेंट या बिचौलिए को पैसे न दें।</p>
-                <p class="jia-note">Official fees, where applicable, are payable only through this website.</p>
-            </div>
-            <div class="jia-slide jia-yellow" role="group" aria-roledescription="slide" aria-label="5 of 7">
-                <svg class="jia-icon" viewBox="0 0 60 52" aria-hidden="true" focusable="false">
-                    <path d="M30 3 L57 49 H3 Z" fill="none" stroke="currentColor" stroke-width="4" />
-                    <path d="M30 18 V33 M30 38 V43" stroke="currentColor" stroke-width="5" />
-                </svg>
-                <p class="jia-kicker">STAY ALERT, STAY SAFE</p>
-                <p class="jia-title">PROTECT YOUR DREAM AND YOUR MONEY.</p>
-                <p class="jia-text">Say no to touts and fake agents. Your preparation decides your selection.</p>
-                <p class="jia-hindi" lang="hi">अपने सपने और पैसे की रक्षा करें। दलालों और फर्जी एजेंटों को ना कहें।</p>
-                <p class="jia-note">Official fees, where applicable, are payable only through this website.</p>
-            </div>
-            <div class="jia-slide jia-white" role="group" aria-roledescription="slide" aria-label="6 of 7">
-                <svg class="jia-icon" viewBox="0 0 60 52" aria-hidden="true" focusable="false">
-                    <path d="M30 3 L57 49 H3 Z" fill="none" stroke="currentColor" stroke-width="4" />
-                    <path d="M30 18 V33 M30 38 V43" stroke="currentColor" stroke-width="5" />
-                </svg>
-                <p class="jia-kicker">VERIFY BEFORE YOU TRUST</p>
-                <p class="jia-title">PARENTS, BEWARE OF FALSE PROMISES.</p>
-                <p class="jia-text">Do not pay anyone to get your child into the Army. No one can guarantee it.</p>
-                <p class="jia-hindi" lang="hi">अभिभावक झूठे वादों से सावधान रहें। बच्चे की भर्ती के लिए किसी को पैसे न दें।</p>
-                <p class="jia-note">Official fees, where applicable, are payable only through this website.</p>
-            </div>
-            <div class="jia-slide jia-black" role="group" aria-roledescription="slide" aria-label="7 of 7">
-                <svg class="jia-icon" viewBox="0 0 60 52" aria-hidden="true" focusable="false">
-                    <path d="M30 3 L57 49 H3 Z" fill="none" stroke="currentColor" stroke-width="4" />
-                    <path d="M30 18 V33 M30 38 V43" stroke="currentColor" stroke-width="5" />
-                </svg>
-                <p class="jia-kicker">BEWARE OF TOUTS</p>
-                <p class="jia-title">NO AGENTS. NO BRIBES. ONLY MERIT.</p>
-                <p class="jia-text">Do not pay anyone for Army recruitment.</p>
-                <p class="jia-hindi" lang="hi">न एजेंट, न रिश्वत, केवल योग्यता। सेना भर्ती के लिए किसी को पैसे न दें।</p>
-                <p class="jia-note">Official fees, where applicable, are payable only through this website.</p>
-            </div>
+
         </div>
-        <div class="jia-controls">
-            <button type="button" class="jia-prev" aria-label="Previous message">&#8249;</button>
-            <span class="jia-count">1 / 7</span>
-            <button type="button" class="jia-toggle" aria-label="Pause messages">Pause</button>
-            <button type="button" class="jia-next" aria-label="Next message">&#8250;</button>
-        </div>
-    </div>
-    <script type="text/javascript">
-        (function () {
-            "use strict";
-            var DELAY_MS = 5000;
-            var root = document.getElementById("jiaFraudAlert");
-            if (!root || root.className.indexOf("is-ready") !== -1) { return; }
 
-            var slides = root.querySelectorAll(".jia-slide");
-            var list = root.querySelector(".jia-slides");
-            var count = root.querySelector(".jia-count");
-            var toggle = root.querySelector(".jia-toggle");
-            var motionQuery = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
-            var current = 0;
-            var timer = null;
-            var paused = !!(motionQuery && motionQuery.matches); /* user's choice */
-            var hovered = false;
-            var focused = false;
-
-            function show(index) {
-                slides[current].classList.remove("is-active");
-                current = (index + slides.length) % slides.length;
-                slides[current].classList.add("is-active");
-                count.textContent = (current + 1) + " / " + slides.length;
-            }
-
-            /* Restarts the timer so that every slide gets the full delay. */
-            function schedule() {
-                window.clearInterval(timer);
-                toggle.textContent = paused ? "Play" : "Pause";
-                toggle.setAttribute("aria-label", paused ? "Play messages" : "Pause messages");
-                list.setAttribute("aria-live", paused ? "polite" : "off");
-                if (!paused && !hovered && !focused) {
-                    timer = window.setInterval(function () { show(current + 1); }, DELAY_MS);
-                }
-            }
-
-            function move(step) { show(current + step); schedule(); }
-
-            root.querySelector(".jia-prev").addEventListener("click", function () { move(-1); });
-            root.querySelector(".jia-next").addEventListener("click", function () { move(1); });
-            toggle.addEventListener("click", function () {
-                paused = !paused;
-                /* An explicit Play must start even while the pointer or focus is on the button. */
-                if (!paused) { hovered = false; focused = false; }
-                schedule();
-            });
-            root.addEventListener("mouseenter", function () { hovered = true; schedule(); });
-            root.addEventListener("mouseleave", function () { hovered = false; schedule(); });
-            root.addEventListener("focusin", function (event) {
-                /* Pause for keyboard users only, not after a mouse click. */
-                try { focused = event.target.matches(":focus-visible"); } catch (e) { focused = true; }
-                schedule();
-            });
-            root.addEventListener("focusout", function (event) {
-                if (!root.contains(event.relatedTarget)) { focused = false; schedule(); }
-            });
-            root.addEventListener("keydown", function (event) {
-                if (event.key === "ArrowLeft") { event.preventDefault(); move(-1); }
-                if (event.key === "ArrowRight") { event.preventDefault(); move(1); }
-            });
-
-            root.className += " is-ready";
-            schedule();
-        }());
-    </script>
-    <!-- END: Recruitment fraud advisory carousel -->
-
-</div>
-<div class="indexBanner cf">
-<ul id="sldier">
     
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_0">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_Banner_1_1_imgpsh_fullsize__4_.png'
-                    alt='' title='' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_1">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_Banner_1_1_helicopter.jpg'
-                    alt='' title='' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_2">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_Join-Indian-Army-Banner-01.jpg'
-                    alt='Agnipath Scheme' title='Agnipath Scheme' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_3">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_Join-Indian-Army-Banner-02.jpg'
-                    alt='Agnipath Scheme' title='Agnipath Scheme' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_4">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_Join-Indian-Army-Banner-03.jpg'
-                    alt='Agnipath Scheme' title='Agnipath Scheme' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_5">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_Join-Indian-Army-Banner-04.jpg'
-                    alt='Agnipath Scheme' title='Agnipath Scheme' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_6">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_Join-Indian-Army-Banner-05-new.jpg'
-                    alt='Agnipath Scheme' title='Agnipath Scheme' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_7">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_Join-Indian-Army-Banner-06-new.jpg'
-                    alt='Agnipath Scheme' title='Agnipath Scheme' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_8">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_Join-Indian-Army-Banner-07-new.jpg'
-                    alt='Agnipath Scheme' title='Agnipath Scheme' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_9">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_imgpsh_fullsize345346.jpg'
-                    alt='Join Indian Army' title='Join Indian Army' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_10">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_imgpsh_fullsize67.jpg'
-                    alt='Join Indian Army' title='Join Indian Army' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_11">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_imgpsh_fullsize__4_.png'
-                    alt='Join Indian Army' title='Join Indian Army' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_12">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_imgpsh_fullsize34125234.jpg'
-                    alt='Join Indian Army' title='Join Indian Army' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_13">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_helicopter.jpg'
-                    alt='Helicopter' title='Helicopter' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_14">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_imgpsh_fullsize3215.jpg'
-                    alt='Join Indian Army' title='Join Indian Army' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_15">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_imgpsh_fullsize_5555.jpg'
-                    alt='Join Indian Army' title='Join Indian Army' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_16">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_imgpsh_fullsize_567856.jpg'
-                    alt='Join Indian Army' title='Join Indian Army' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_17">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_imgpsh_fullsizegre.png'
-                    alt='Join Indian Army' title='Join Indian Army' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-            <li id="ContentPlaceHolder1_TemplateScriptBanner1_rptbanner_s1_18">
-            	<img src='/writereaddata/Portal/Template_ScriptBanner/Banner_1_1_tank.jpg'
-                    alt='Tank' title='Tank' height='350'
-                    width='1170' />
-                
-            	
-                	
-                	
-                    
-                
-            </li>
-        
-</ul>
-</div>
-<div id="content">
-<div class="introText cf">This website helps you in joining the Indian Army as an Officer or Junior Commissioned Officer or, as an Other Rank depending on your qualification and aptitude. You can click "Officer Selection" in case you want to join as an
- Officer or Click "JCO / OR Enrolment" in case you want to join in this category.</div>
-<div class="notificationBlock cf officerNotification"><input type="hidden" name="ctl00$ContentPlaceHolder1$NotificationScroller1$hdnInternalMEA" id="ContentPlaceHolder1_NotificationScroller1_hdnInternalMEA" value="0" />
-<div id="notificationScrollingAlfa" class="cf alignLeft">
-    <ul id="js_Notification" class="cf marquee">
-        
-                <li id="sAlfa_0" class="cf">
-                    <div class="notifBlock">
-                        
-                        <div class="text" style="display: none;">
-                            TES-56 (Jan 2027) Course: Merit list for TES-56 course has been published. TES-56 (जनवरी 2027) कोर्स: TES-56 कोर्स के लिए मेरिट लिस्ट जारी कर दी गई ह...
-                        </div>
-                        <a id="lnkReadMoreNoNOti_0" title="TES-56 (Jan 2027) Course: Merit list for TES-56 course has been published. TES-56 (जनवरी 2027) कोर्स: TES-56 कोर्स के लिए मेरिट लिस्ट जारी कर दी गई है।" class="title" href="http://joinindianarmy.nic.in/Notificationdetail.htm?1442" target="_self">TES-56 (Jan 2027) Course: Merit list for TES-56 course has been published. TES-56 (जनवरी 2027) कोर्स: TES-56 कोर्स के लिए मेरिट लिस्ट जारी कर दी गई ह...</a>
-                        
-                    </div>
-                </li>
-            
-    </ul>
-</div>
 
-
-<div class="viewAllBlock alignRight"><span style="font-size:10pt"><a class="btnPause btnPause1" href="">Pause</a><span style="font-weight:bold"><a title="View All Notifications" href="notifications.htm">Flash</a></span></span></div>
-</div>
-<div class="applyOnline cf">
-<div class="applyBlock officersSelection cf">
-<h2 class="alignLeft"><span class="bg"><a title="Officers Selection" href="officers-selections.htm">Officers Selection</a></span></h2>
-<ul class="alignLeft">
-<li class="first apLi1"><a title="Notifications" href="officers-notifications.htm">Notifications</a></li><li class="apLi2"><a title="SSB Interview" href="ssb-interview-dates.htm">SSB Dates<br />
-All Entries</a></li><li class="apLi3"><a title="Merit Lists, Joining Letter Status" href="merit-lists.htm">Merit Lists<br />
-(Less UPSC / <br />
-Departmental Entries) </a></li><li class="apLi4"><a title="Check Eligibility" href="eligibility.htm">Check <br />
-Eligibility<br />
-</a></li><li class="apLi5"><a title="What's New" href="whats_new_officers_selection.htm">What's New<br />
-</a></li><li class="apLi6"><a title="Apply / Login" class="btnApply" href="login.htm">Officers Entry<span class="applyLink">Apply / Login</span></a></li></ul>
-<ul class="alignRight">
-<li class="apLi1"><a title="Notices For RVC, TA &amp; MNS Entries" href="ssb-interview-centre-allotment.htm ">Notices For RVC,<br />
-TA &amp; MNS Entries<br />
-</a></li><li class="apLi2"><a title="SSB Dates UPSC Entries" href="SSB_Short_List.htm ">Important<br />
-Notices<br />
-</a></li><li class="apLi3"><a title="Academy Joining Instructions" href="joining-instructions.htm">Academy Joining<br />
-Instructions</a></li><li class="apLi5"><a title="Medical Examination" href="medical-examination.htm">Medical<br />
-Examination<br />
-</a></li><li class="apLi5"><a title="Instructions for Applying Online" href="officers-instructions-for-applying-online.htm ">Instructions<br />
-for Applying <br />
-Online</a></li></ul>
-<ul class="alignRight">
-<li class="apLi1"><a href="https://www.youtube.com/watch?si=xajUMX7XupxzUpEV&amp;v=7Q63UvNr4PQ&amp;feature=youtu.be" target="_blank" title="Services selection Board (SSB)-Guide for Preparation (English)">Services selection Board (SSB)-Guide for Preparation<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi2"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/Services_selection_Board_SSB_Guide_for_Preparation1.pptx" target="_blank" title="Services selection Board (SSB)-Guide for Preparation (English)">Services selection Board
- (SSB)-Guide for Preparation (English)<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi2"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/Services_selection_Board_SSB_Guide_for_Preparation2.pptx" target="_blank" title="Services selection Board (SSB)-Guide for Preparation (Hindi)">Services selection Board
- (SSB)-Guide for Preparation (Hindi)<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi2"><a href="https://joinindianarmy.nic.in/preparation-links.htm" target="_blank" title="Services selection Board (SSB)-Guide for Preparation (Hindi)">Services selection Board (SSB)-Guide for Preparation - Links<br />
-</a></li></ul>
-</div>
-<div class="notificationBlock cf jcoNotification"><input type="hidden" name="ctl00$ContentPlaceHolder1$NotificaitonScrollerJCO_UC1$hdnInternalMEA" id="ContentPlaceHolder1_NotificaitonScrollerJCO_UC1_hdnInternalMEA" value="0" />
-<div id="notificationScrollingJCO" class="cf alignLeft">
-    <ul id="js_Notification_JCO" class="cf marqueeNew">
-        
-    </ul>
-</div>
-
-
-<div class="viewAllBlock alignRight"><a class="btnPause btnPause2" href="">Pause</a><a title="View All Notifications" href="notifications.htm?isjco=1">View All</a></div>
-</div>
-<div class="applyBlock jcoSelection tooltip cf">
-<div class="">
-<h2 class="alignLeft"><span class="bg"><a title="JCO / OR Enrolment" href="jco-or-enrollment.htm">JCO / OR / Agniveer Enrolment</a></span></h2>
-<ul class="alignLeft">
-<li class="first apLi1"><a title="Notifications" href="latest-rally-jcos-or.htm">Rally Notifications</a></li><li class="apLi2"><a title="Zonal Recruitment Office" href="OpenRallySchedule.htm">Rally Programme</a></li><li class="apLi6"><a title="CEE Results" href="cee-result.htm">CEE Results</a></li><li class="apLi3"><a title="Final Results" href="final-result.htm">Final Results</a></li><li class="apLi4"><a title="Check Eligibility" href="BRAVOApplicantEligibility.htm">Check Eligibility</a></li><li class="apLi5"><a title="What's New" href="whats_new_jco_or_agniveer.htm">What's New</a></li><li class="apLi4"><a title="Direct Entry(Sports)" href="DirectEntrySports.htm">Direct Entry<br />
-(Sports)</a></li><li class="apLi6 displayNone"><a title="" href="https://cdn.digialm.com//EForms/configuredHtml/1258/80992/application.html" target="_blank">Practice Test</a></li><li class="last btns"><a title="Apply Online" class="btnApply" href="BRAVOUserLogin.htm">JCO / OR / Agniveer<span class="applyLink">Apply / Login</span></a></li><li class="apLi4"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/Changed_Procedure_VID-20230203-WA0000.mp4" target="_blank" title="Changed Procedure">Changed<br />
-Procedure<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi4"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/Hindi_HowtoRegisterandApplyonJoinIndianArmy_2Feb23_V19.mp4" target="_blank" title="How to Register &amp; Apply (Hindi)">How to Register &amp; Apply (Hindi)<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi4"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/English_HowtoRegisterandApplyonJoinIndianArmy_2Feb23_V1.mp4" target="_blank" title="How to Register &amp; Apply (English)">How to Register &amp; Apply (English)<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi4"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/INDIANARMYExamDayVideo_Hindi_Merged_4Jan2023_V.mp4" target="_blank" title="How to Appear in Online CEE (Hindi)">How to Appear in Online CEE (Hindi)<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi4"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/INDIANARMYExamDayVideo_English_Merged_4Jan2023_V.mp4" target="_blank" title="How to Appear in Online CEE (English)">How to Appear in Online CEE (English)<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi4"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/English_Typing_Test_on_Candidate_System_V1_1_1.mp4" target="_blank" title="Demo on Typing Test">Demo on Typing Test (English)<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi4"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/Hindi_Typing_Test_on_Candidate_System_V1_1_1.mp4" target="_blank" title="Demo on Typing Test">Demo on Typing Test (Hindi)<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi4"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/Documents_Require_Telegu.mp4" target="_blank" title="Documents Require (Telugu)">Documents Require (Telugu)<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi4"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/Documents_Require_Tamil.mp4" target="_blank" title="Documents Require (Tamil)">Documents Require (Tamil)<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li><li class="apLi4"><a href="https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/RecruitmentinIndianArmy.pptx" target="_blank" title="Recruitment in Indian Army">Recruitment in Indian Army<br />
-<img src="writereaddata/Portal/Images/video-icon.png" alt="Video"/></a></li></ul>
-<p><a class="viewAllVideos" href="guidance-video.htm" title="View All Videos">View All Videos</a></p>
-</div>
-</div>
-</div>
-<div class="homeContent">
-<div class="row">
-<div class="block currentOpportunities ticker"><a title="Pause" class="playPause stop" href="">Pause</a>
-<h3><span style="color:#9e2500; line-height:18px">Officers Entry :<br />
-Application(s) Open</span></h3>
-<div class="tickerDivBlock"><div id="ContentPlaceHolder1_HomeOfficerOpportunity1_divli">
-<ul id="ContentPlaceHolder1_HomeOfficerOpportunity1_ulList" class="bulletText">
-    
-<li><div class="sliderText cf"><a href="writereaddata/Portal/NotificationPDF/NOTIFICATION_OF_TES-57.pdf" target="_blank" title="TES">TES (10+2) - 57</a><img class="pdfIcon" src="writereaddata/Portal/Images/PDF-icon.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><img class="pdfIcon" src="writereaddata/Portal/Images/flashnews.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><span></span></div></li><li><div class="sliderText cf"><a href="writereaddata/Portal/NotificationPDF/WOMEN_NOTIFICATION_FOR_NCC_SPL_ENTRY_125_COURSE_APR_2027.pdf" target="_blank" title="SSCW(NCC)">Short Service Commission NCC (Spl) Entry Women - 125</a><img class="pdfIcon" src="writereaddata/Portal/Images/PDF-icon.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><img class="pdfIcon" src="writereaddata/Portal/Images/flashnews.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><span></span></div></li><li><div class="sliderText cf"><a href="writereaddata/Portal/NotificationPDF/NOTIFICATION_FOR_NCC_SPL_ENTRY_125_MEN_COURSE_APR_2027.pdf" target="_blank" title="SSC(NCC)">Short Service Commission NCC (Spl) Entry Men - 125</a><img class="pdfIcon" src="writereaddata/Portal/Images/PDF-icon.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><img class="pdfIcon" src="writereaddata/Portal/Images/flashnews.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><span></span></div></li><li><div class="sliderText cf"><a href="writereaddata/Portal/NotificationPDF/Notification_for_JAG_Entry_Scheme_125th_Course_Apr_2027.pdf" target="_blank" title="SSC(JAG)">JAG - 125</a><img class="pdfIcon" src="writereaddata/Portal/Images/PDF-icon.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><img class="pdfIcon" src="writereaddata/Portal/Images/flashnews.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><span></span></div></li><li><div class="sliderText cf"><a href="writereaddata/Portal/NotificationPDF/webadvertisement_14_07_2026.pdf" target="_blank" title="BSc NURSING">BSc NURSING - 2026</a><img class="pdfIcon" src="writereaddata/Portal/Images/PDF-icon.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><img class="pdfIcon" src="writereaddata/Portal/Images/flashnews.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><span></span></div></li><li><div class="sliderText cf"><a href="writereaddata/Portal/NotificationPDF/Short_Service_Commission_Men_in_RVC.pdf" target="_blank" title="RVC">Short Service Commission RVC (Men) - 95</a><img class="pdfIcon" src="writereaddata/Portal/Images/PDF-icon.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><img class="pdfIcon" src="writereaddata/Portal/Images/flashnews.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><span></span></div></li><li><div class="sliderText cf"><a href="writereaddata/Portal/NotificationPDF/Short_Service_Commission_Women_in_RVC.pdf" target="_blank" title="RVCW">Short Service Commission RVC (Women) - 95</a><img class="pdfIcon" src="writereaddata/Portal/Images/PDF-icon.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><img class="pdfIcon" src="writereaddata/Portal/Images/flashnews.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><span></span></div></li><li><div class="sliderText cf"><a href="writereaddata/Portal/NotificationPDF/Website_SSC_2017.pdf" target="_blank" title="SSC NURSING">SSC in MNS - 2017</a><img class="pdfIcon" src="writereaddata/Portal/Images/PDF-icon.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><img class="pdfIcon" src="writereaddata/Portal/Images/flashnews.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><span></span></div></li><li><div class="sliderText cf"><a href="writereaddata/Portal/NotificationPDF/TA_Notification.pdf" target="_blank" title="TA">TERRITORIAL ARMY - 17</a><img class="pdfIcon" src="writereaddata/Portal/Images/PDF-icon.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><img class="pdfIcon" src="writereaddata/Portal/Images/flashnews.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><span></span></div></li><li><div class="sliderText cf"><a href="writereaddata/Portal/NotificationPDF/Detailed_Notification_for_UES_27.pdf" target="_blank" title="UES">University Entry Scheme - 27</a><img class="pdfIcon" src="writereaddata/Portal/Images/PDF-icon.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><img class="pdfIcon" src="writereaddata/Portal/Images/flashnews.gif" alt="PDF file that opens in new window. To know how to open PDF file refer Help section located at bottom of the site." /><span></span></div></li></ul>
-</div> </div>
-<div class="viewMoreDiv"><a title="View All" class="viewMore" href="officers-notifications.htm">View All</a></div>
-</div>
-<div class="galleryBlock">
-<h3>Videos</h3>
-<div class="blockImg">
-    <ul class="latestHomeGallery">
-        
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_0" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=9&amp;GalleryID=1&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_0" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Media Interaction">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_0" title="Media Interaction" src="/writereaddata/Portal/Video_Gallery/1_9/1_video-thumb.png" alt="Media Interaction" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_0">Media Interaction</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_1" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=14&amp;GalleryID=1&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_1" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="DGR_SSB">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_1" title="DGR_SSB" src="/writereaddata/Portal/Video_Gallery/1_14/1_thumbnailDGR_SSB.png" alt="DGR_SSB" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_1">DGR_SSB</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_2" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=1&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_2" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Comman Mistake">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_2" title="Comman Mistake" src="/writereaddata/Portal/Video_Gallery/1_15/1_CommanMistake.png" alt="Comman Mistake" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_2">Comman Mistake</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_3" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=3&amp;GalleryID=2&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_3" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Indian Military Academy Passing Out Parade 2010">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_3" title="Indian Military Academy Passing Out Parade 2010" src="/writereaddata/Portal/Video_Gallery/1_3/2_Indian_Military_Academy_Passing_Out_Parade_2010.jpg" alt="Indian Military Academy Passing Out Parade 2010" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_3">Indian Military Academy Passing Out Parade 2010</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_4" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=4&amp;GalleryID=2&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_4" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Morals Values Traditions Ethics of Indian Army">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_4" title="Morals Values Traditions Ethics of Indian Army" src="/writereaddata/Portal/Video_Gallery/1_4/2_Morals_Values_Traditions_Ethics_of_Indian_Army.jpg" alt="Morals Values Traditions Ethics of Indian Army" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_4">Morals Values Traditions Ethics of Indian Army</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_5" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=9&amp;GalleryID=2&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_5" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Media Interaction">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_5" title="Media Interaction" src="/writereaddata/Portal/Video_Gallery/1_9/2_video-thumb.png" alt="Media Interaction" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_5">Media Interaction</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_6" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=14&amp;GalleryID=2&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_6" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="SSB STAGE 2 INTERVIEW PREPARATION">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_6" title="SSB STAGE 2 INTERVIEW PREPARATION" src="/writereaddata/Portal/Video_Gallery/1_14/2_SSB_STAGE_2.png" alt="SSB STAGE 2 INTERVIEW PREPARATION" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_6">SSB STAGE 2 INTERVIEW PREPARATION</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_7" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=2&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_7" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="height_n_weight measure">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_7" title="height_n_weight measure" src="/writereaddata/Portal/Video_Gallery/1_15/2_height_n_weight_measure.png" alt="height_n_weight measure" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_7">height_n_weight measure</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_8" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=3&amp;GalleryID=3&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_8" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Army Day Ad 2014 30 Sec">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_8" title="Army Day Ad 2014 30 Sec" src="/writereaddata/Portal/Video_Gallery/1_3/3_Army_Day_Ad_2014_30_Sec.jpg" alt="Army Day Ad 2014 30 Sec" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_8">Army Day Ad 2014 30 Sec</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_9" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=14&amp;GalleryID=3&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_9" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="DGR_SSB_02">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_9" title="DGR_SSB_02" src="/writereaddata/Portal/Video_Gallery/1_14/3_thumbnailDGR_SSB.png" alt="DGR_SSB_02" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_9">DGR_SSB_02</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_10" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=3&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_10" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Phyiscal test START">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_10" title="Phyiscal test START" src="/writereaddata/Portal/Video_Gallery/1_15/3_phyiscal_test_START.png" alt="Phyiscal test START" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_10">Phyiscal test START</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_11" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=14&amp;GalleryID=4&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_11" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Preparation for SSB">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_11" title="Preparation for SSB" src="/writereaddata/Portal/Video_Gallery/1_14/4_SSB_STAGE_2.png" alt="Preparation for SSB" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_11">Preparation for SSB</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_12" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=4&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_12" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Physical Examination">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_12" title="Physical Examination" src="/writereaddata/Portal/Video_Gallery/1_15/4_Physical_examination.png" alt="Physical Examination" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_12">Physical Examination</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_13" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=4&amp;GalleryID=5&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_13" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Indian Army - Special Forces">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_13" title="Indian Army - Special Forces" src="/writereaddata/Portal/Video_Gallery/1_4/5_img_108.JPG" alt="Indian Army - Special Forces" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_13">Indian Army - Special Forces</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_14" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=14&amp;GalleryID=5&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_14" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="TGC">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_14" title="TGC" src="/writereaddata/Portal/Video_Gallery/1_14/5_TGC_145.png" alt="TGC" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_14">TGC</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_15" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=5&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_15" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="pull_ups">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_15" title="pull_ups" src="/writereaddata/Portal/Video_Gallery/1_15/5_pull_ups.png" alt="pull_ups" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_15">pull_ups</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_16" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=4&amp;GalleryID=6&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_16" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="live a life less ordinary">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_16" title="live a life less ordinary" src="/writereaddata/Portal/Video_Gallery/1_4/6_imgpsh_fullsize.jpg" alt="live a life less ordinary" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_16">live a life less ordinary</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_17" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=6&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_17" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Rally_documents">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_17" title="Rally_documents" src="/writereaddata/Portal/Video_Gallery/1_15/6_Rally_documents.png" alt="Rally_documents" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_17">Rally_documents</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_18" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=4&amp;GalleryID=7&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_18" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Indian Army - Techie">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_18" title="Indian Army - Techie" src="/writereaddata/Portal/Video_Gallery/1_4/7_thumb_3.jpg" alt="Indian Army - Techie" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_18">Indian Army - Techie</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_19" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=7&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_19" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Ready_for_Medical Exam_02">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_19" title="Ready_for_Medical Exam_02" src="/writereaddata/Portal/Video_Gallery/1_15/7_Ready_for_Medical_Exam_02.png" alt="Ready_for_Medical Exam_02" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_19">Ready_for_Medical Exam_02</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_20" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=4&amp;GalleryID=8&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_20" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Indian Army - Tankman">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_20" title="Indian Army - Tankman" src="/writereaddata/Portal/Video_Gallery/1_4/8_thumb_6.jpg" alt="Indian Army - Tankman" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_20">Indian Army - Tankman</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_21" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=8&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_21" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Reel_3_New_Hindi">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_21" title="Reel_3_New_Hindi" src="/writereaddata/Portal/Video_Gallery/1_15/8_Reel_3_New_Hindi.png" alt="Reel_3_New_Hindi" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_21">Reel_3_New_Hindi</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_22" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=4&amp;GalleryID=9&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_22" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Indian Army - Soldier">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_22" title="Indian Army - Soldier" src="/writereaddata/Portal/Video_Gallery/1_4/9_thumb_4.jpg" alt="Indian Army - Soldier" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_22">Indian Army - Soldier</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_23" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=9&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_23" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="tattoo policy">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_23" title="tattoo policy" src="/writereaddata/Portal/Video_Gallery/1_15/9_tattoo_policy.png" alt="tattoo policy" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_23">tattoo policy</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_24" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=4&amp;GalleryID=10&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_24" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Indian Army - Second Career">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_24" title="Indian Army - Second Career" src="/writereaddata/Portal/Video_Gallery/1_4/10_thumb_1.jpg" alt="Indian Army - Second Career" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_24">Indian Army - Second Career</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_25" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=10&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_25" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="zig zag balance">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_25" title="zig zag balance" src="/writereaddata/Portal/Video_Gallery/1_15/10_zig_zag_balance.png" alt="zig zag balance" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_25">zig zag balance</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_26" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=4&amp;GalleryID=11&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_26" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Indian Army - Climber">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_26" title="Indian Army - Climber" src="/writereaddata/Portal/Video_Gallery/1_4/11_thumb_2.jpg" alt="Indian Army - Climber" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_26">Indian Army - Climber</span></strong>
-                    
-                </li>
-            
-                <li>
-                    <div id="ContentPlaceHolder1_LatestVideo1_dlMedia_ImageTable_27" class="latestVideoImg">
-                        <a href="PlayAlbumVideo.aspx?AlbumID=15&amp;GalleryID=11&amp;iframe=true&amp;width=910&amp;height=555" id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgZoom_27" rel="prettyPhoto[iframe]" class="prettyPhoto_iFrame" title="Start Preparation from Today">
-                            <img id="ContentPlaceHolder1_LatestVideo1_dlMedia_imgPlayVideo_27" title="Start Preparation from Today" src="/writereaddata/Portal/Video_Gallery/1_15/11_Start_Priperation_from_Today.png" alt="Start Preparation from Today" />
-                            <span class="videoPlay">Play</span>
-                        </a>
-                    </div>
-                    <strong style="display:none">
-                        <span id="ContentPlaceHolder1_LatestVideo1_dlMedia_lblCaption_27">Start Preparation from Today</span></strong>
-                    
-                </li>
-            
-    </ul>
-</div>
-<div class="viewMoreDiv"><a title="View All Videos" class="viewMore" href="video-gallery.htm">View All Videos</a></div>
-</div>
-<div class="galleryBlock">
-<h3>Photo Gallery</h3>
-<div class="blockImg">
-<ul class="latestHomeGallery">
-    
-            <li id="ContentPlaceHolder1_LatestPhoto1_dlMedia_ImageTable_0">
-                        <a href="/writereaddata/Portal/Photo_Gallery/3/13_cce-1.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom1_0" rel="prettyPhoto[gallery2]">
-                            <img id="ContentPlaceHolder1_LatestPhoto1_dlMedia_img1_0" src="/writereaddata/Portal/Photo_Gallery/3/t_13_cce-1.jpg" alt="Common Entrance Examination" /></a>
-                <div class="galleryImgZoom" style="display:none">
-                        <a href="/writereaddata/Portal/Photo_Gallery/3/t_13_cce-1.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom_0" rel="prettyPhoto[gallery1]">
-                            <img src="Images/zoom-tool.gif" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_zoom_0" alt="Common Entrance Examination" /></a></div>
-                <div class="galleryCaption"  style="display:none">
-                    <span id="ContentPlaceHolder1_LatestPhoto1_dlMedia_lblCaption_0" title="Common Entrance Examination">Common Entrance Examination</span>
-                </div>
-            </li>
-        
-            <li id="ContentPlaceHolder1_LatestPhoto1_dlMedia_ImageTable_1">
-                        <a href="/writereaddata/Portal/Photo_Gallery/9/12_130MM_FD_GUN__3_.JPG" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom1_1" rel="prettyPhoto[gallery2]">
-                            <img id="ContentPlaceHolder1_LatestPhoto1_dlMedia_img1_1" src="/writereaddata/Portal/Photo_Gallery/9/t_12_130MM_FD_GUN__3_.JPG" alt="photo" /></a>
-                <div class="galleryImgZoom" style="display:none">
-                        <a href="/writereaddata/Portal/Photo_Gallery/9/t_12_130MM_FD_GUN__3_.JPG" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom_1" rel="prettyPhoto[gallery1]">
-                            <img src="Images/zoom-tool.gif" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_zoom_1" alt="photo" /></a></div>
-                <div class="galleryCaption"  style="display:none">
-                    <span id="ContentPlaceHolder1_LatestPhoto1_dlMedia_lblCaption_1" title="photo">photo</span>
-                </div>
-            </li>
-        
-            <li id="ContentPlaceHolder1_LatestPhoto1_dlMedia_ImageTable_2">
-                        <a href="/writereaddata/Portal/Photo_Gallery/9/11_tk53.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom1_2" rel="prettyPhoto[gallery2]">
-                            <img id="ContentPlaceHolder1_LatestPhoto1_dlMedia_img1_2" src="/writereaddata/Portal/Photo_Gallery/9/t_11_tk53.jpg" alt="Army in Action" /></a>
-                <div class="galleryImgZoom" style="display:none">
-                        <a href="/writereaddata/Portal/Photo_Gallery/9/t_11_tk53.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom_2" rel="prettyPhoto[gallery1]">
-                            <img src="Images/zoom-tool.gif" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_zoom_2" alt="Army in Action" /></a></div>
-                <div class="galleryCaption"  style="display:none">
-                    <span id="ContentPlaceHolder1_LatestPhoto1_dlMedia_lblCaption_2" title="Army in Action">Army in Action</span>
-                </div>
-            </li>
-        
-            <li id="ContentPlaceHolder1_LatestPhoto1_dlMedia_ImageTable_3">
-                        <a href="/writereaddata/Portal/Photo_Gallery/10/8_row5.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom1_3" rel="prettyPhoto[gallery2]">
-                            <img id="ContentPlaceHolder1_LatestPhoto1_dlMedia_img1_3" src="/writereaddata/Portal/Photo_Gallery/10/t_8_row5.jpg" alt="Sports" /></a>
-                <div class="galleryImgZoom" style="display:none">
-                        <a href="/writereaddata/Portal/Photo_Gallery/10/t_8_row5.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom_3" rel="prettyPhoto[gallery1]">
-                            <img src="Images/zoom-tool.gif" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_zoom_3" alt="Sports" /></a></div>
-                <div class="galleryCaption"  style="display:none">
-                    <span id="ContentPlaceHolder1_LatestPhoto1_dlMedia_lblCaption_3" title="Sports">Sports</span>
-                </div>
-            </li>
-        
-            <li id="ContentPlaceHolder1_LatestPhoto1_dlMedia_ImageTable_4">
-                        <a href="/writereaddata/Portal/Photo_Gallery/9/8_Print-_w-24_inch_x_14_inch_.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom1_4" rel="prettyPhoto[gallery2]">
-                            <img id="ContentPlaceHolder1_LatestPhoto1_dlMedia_img1_4" src="/writereaddata/Portal/Photo_Gallery/9/t_8_Print-_w-24_inch_x_14_inch_.jpg" alt="Army in Action" /></a>
-                <div class="galleryImgZoom" style="display:none">
-                        <a href="/writereaddata/Portal/Photo_Gallery/9/t_8_Print-_w-24_inch_x_14_inch_.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom_4" rel="prettyPhoto[gallery1]">
-                            <img src="Images/zoom-tool.gif" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_zoom_4" alt="Army in Action" /></a></div>
-                <div class="galleryCaption"  style="display:none">
-                    <span id="ContentPlaceHolder1_LatestPhoto1_dlMedia_lblCaption_4" title="Army in Action">Army in Action</span>
-                </div>
-            </li>
-        
-            <li id="ContentPlaceHolder1_LatestPhoto1_dlMedia_ImageTable_5">
-                        <a href="/writereaddata/Portal/Photo_Gallery/10/7_ef68aee12368de46f7a95ef29ed6b1a4-getty-asiad-2010-box-men-in.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom1_5" rel="prettyPhoto[gallery2]">
-                            <img id="ContentPlaceHolder1_LatestPhoto1_dlMedia_img1_5" src="/writereaddata/Portal/Photo_Gallery/10/t_7_ef68aee12368de46f7a95ef29ed6b1a4-getty-asiad-2010-box-men-in.jpg" alt="Sports" /></a>
-                <div class="galleryImgZoom" style="display:none">
-                        <a href="/writereaddata/Portal/Photo_Gallery/10/t_7_ef68aee12368de46f7a95ef29ed6b1a4-getty-asiad-2010-box-men-in.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom_5" rel="prettyPhoto[gallery1]">
-                            <img src="Images/zoom-tool.gif" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_zoom_5" alt="Sports" /></a></div>
-                <div class="galleryCaption"  style="display:none">
-                    <span id="ContentPlaceHolder1_LatestPhoto1_dlMedia_lblCaption_5" title="Sports">Sports</span>
-                </div>
-            </li>
-        
-            <li id="ContentPlaceHolder1_LatestPhoto1_dlMedia_ImageTable_6">
-                        <a href="/writereaddata/Portal/Photo_Gallery/9/6_p41.JPG" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom1_6" rel="prettyPhoto[gallery2]">
-                            <img id="ContentPlaceHolder1_LatestPhoto1_dlMedia_img1_6" src="/writereaddata/Portal/Photo_Gallery/9/t_6_p41.JPG" alt="Army in Action" /></a>
-                <div class="galleryImgZoom" style="display:none">
-                        <a href="/writereaddata/Portal/Photo_Gallery/9/t_6_p41.JPG" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom_6" rel="prettyPhoto[gallery1]">
-                            <img src="Images/zoom-tool.gif" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_zoom_6" alt="Army in Action" /></a></div>
-                <div class="galleryCaption"  style="display:none">
-                    <span id="ContentPlaceHolder1_LatestPhoto1_dlMedia_lblCaption_6" title="Army in Action">Army in Action</span>
-                </div>
-            </li>
-        
-            <li id="ContentPlaceHolder1_LatestPhoto1_dlMedia_ImageTable_7">
-                        <a href="/writereaddata/Portal/Photo_Gallery/10/5_DSC00339.JPG" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom1_7" rel="prettyPhoto[gallery2]">
-                            <img id="ContentPlaceHolder1_LatestPhoto1_dlMedia_img1_7" src="/writereaddata/Portal/Photo_Gallery/10/t_5_DSC00339.JPG" alt="Sports" /></a>
-                <div class="galleryImgZoom" style="display:none">
-                        <a href="/writereaddata/Portal/Photo_Gallery/10/t_5_DSC00339.JPG" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom_7" rel="prettyPhoto[gallery1]">
-                            <img src="Images/zoom-tool.gif" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_zoom_7" alt="Sports" /></a></div>
-                <div class="galleryCaption"  style="display:none">
-                    <span id="ContentPlaceHolder1_LatestPhoto1_dlMedia_lblCaption_7" title="Sports">Sports</span>
-                </div>
-            </li>
-        
-            <li id="ContentPlaceHolder1_LatestPhoto1_dlMedia_ImageTable_8">
-                        <a href="/writereaddata/Portal/Photo_Gallery/10/3_archery3.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom1_8" rel="prettyPhoto[gallery2]">
-                            <img id="ContentPlaceHolder1_LatestPhoto1_dlMedia_img1_8" src="/writereaddata/Portal/Photo_Gallery/10/t_3_archery3.jpg" alt="Sports" /></a>
-                <div class="galleryImgZoom" style="display:none">
-                        <a href="/writereaddata/Portal/Photo_Gallery/10/t_3_archery3.jpg" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom_8" rel="prettyPhoto[gallery1]">
-                            <img src="Images/zoom-tool.gif" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_zoom_8" alt="Sports" /></a></div>
-                <div class="galleryCaption"  style="display:none">
-                    <span id="ContentPlaceHolder1_LatestPhoto1_dlMedia_lblCaption_8" title="Sports">Sports</span>
-                </div>
-            </li>
-        
-            <li id="ContentPlaceHolder1_LatestPhoto1_dlMedia_ImageTable_9">
-                        <a href="/writereaddata/Portal/Photo_Gallery/11/2_DSC00214.JPG" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom1_9" rel="prettyPhoto[gallery2]">
-                            <img id="ContentPlaceHolder1_LatestPhoto1_dlMedia_img1_9" src="/writereaddata/Portal/Photo_Gallery/11/t_2_DSC00214.JPG" alt="CEE 30 Aug 2015 of ZRO Jaipur declared 2" /></a>
-                <div class="galleryImgZoom" style="display:none">
-                        <a href="/writereaddata/Portal/Photo_Gallery/11/t_2_DSC00214.JPG" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_imgZoom_9" rel="prettyPhoto[gallery1]">
-                            <img src="Images/zoom-tool.gif" id="ContentPlaceHolder1_LatestPhoto1_dlMedia_zoom_9" alt="CEE 30 Aug 2015 of ZRO Jaipur declared 2" /></a></div>
-                <div class="galleryCaption"  style="display:none">
-                    <span id="ContentPlaceHolder1_LatestPhoto1_dlMedia_lblCaption_9" title="CEE 30 Aug 2015 of ZRO Jaipur declared 2">CEE 30 Aug 2015 of ZRO Jaipur declared 2</span>
-                </div>
-            </li>
-        
-</ul>
-</div>
-<div class="viewMoreDiv"><a title="View All Photos" class="viewMore" href="photo-gallery.htm">View All Photos</a></div>
-</div>
-<div class="block latestRally ticker last"><a title="Pause" class="playPause stop" href="">Pause</a>
-<h3>JCO/ OR / AGNIPATH Entry</h3>
-<div class="tickerDivBlock"><ul id="ContentPlaceHolder1_ScrollingRallyControl1_ulList" class="bulletText"></ul>
-</div>
-<div class="viewMoreDiv"><a title="View All" class="viewMore" href="latest-rally-agniveer-or.htm">View All</a></div>
-</div>
-</div>
-</div>
- 
- <script type="text/javascript" src="BotResources/BotService.js"></script>
-
-<!--<div class="botPopOpen">
-  <div class="chatSmlPop">
-    <div class="chatSmlPopTitle">
-      <h3>Welcome to JIA</h3>
-    </div>
-    <div class="chatSmlPopText">
-      <p>I can help with answering your queries</p>
-      <a href="javascript:void(0);" class="chatBotClick">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18">
-        <g id="Group_28034" data-name="Group 28034" transform="translate(-0.051)">
-          <g id="Ellipse_4189" data-name="Ellipse 4189" transform="translate(0.052)" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="9" cy="9" r="9" stroke="none"/>
-            <circle cx="9" cy="9" r="8" fill="none"/>
-          </g>
-          <path id="Polygon_11" data-name="Polygon 11" d="M4,0,8,5H0Z" transform="translate(12.052 5) rotate(90)" fill="currentColor"/>
-        </g>
-      </svg>
-      <span class="startBot">Start the bot</span> </a> </div>
-  </div>
-</div> -->
-<div class="botPop"><img src="BotResources/chat-icon-jia.png" id="concerto-cb__chat-icon" ></div>
-
-
-<script>
-    $(document).ready(function () {
-
-        /*$(".botPopOpen").fadeToggle();*/
-        $(".botPop").mouseenter(function () {
-            /*$(".botPopOpen").show();*/
-            const botFrame = document.getElementById("bot-container");
-            const launchButton = document.getElementById("bot-launch-button");
-
-            if (botFrame.classList.contains("bot-frame-hidden")) {
-                botFrame.classList.remove("bot-frame-hidden");
-                launchButton.style.display = "block";
-            } else {
-                //botFrame.classList.add("bot-frame-hidden");
-            }
-        });
-        //$(".botPop").click(function () {
-        //    $(".botPopOpen").fadeToggle();
-        //});
-        //$(".botPopOpen").click(function () {
-        //    $(".botPopOpen").hide();
-        //});
-
-        //$("#bot-input-box").hide();
-        //$("#bot-send-button").hide();
-        //$("#bot-launch-button").hide();
-
-        const urlParams = new URLSearchParams(window.location.search);
-        const myParam = urlParams.get('allowmobile');
-        if (myParam != null && myParam == "true") {
-            const botFrame = document.getElementById("bot-container");
-            const launchButton = document.getElementById("bot-launch-button");
-
-            botFrame.classList.remove("bot-frame-hidden");
-            launchButton.style.display = "block";
-            $(".chatBotClick").hide();
-
-            setTimeout(function () {
-                $(".chatBotClick").trigger("click");
-                $("#bot-title-grid").hide();
-                $("#bot-message-grid").height("90%");
-            }, 100);
-        }
-        $(".chatBotClick").click(function () {
-
-
-            const botFrame = document.getElementById("bot-container");
-            const launchButton = document.getElementById("bot-launch-button");
-
-            if (botFrame.classList.contains("bot-frame-hidden")) {
-                botFrame.classList.remove("bot-frame-hidden");
-                launchButton.style.display = "block";
-            } else {
-                botFrame.classList.add("bot-frame-hidden");
-            }
-
-            if (botScript.registerMutationCheck) {
-                botScript.registerMutationCheck = false;
-                var frameMutationObserver = new MutationObserver(function (mutationList) {
-                    if (botScript.debugMode) console.log(mutationList);
-                    for (let mutation of mutationList) {
-                        if (mutation.type === "attributes" && mutation.target.isSameNode(botFrame)) {
-                            if (botFrame.classList.contains("bot-frame-hidden")) {
-                                launchButton.style.display = "block";
-                            } else if (botFrame.classList.contains("bot-ready")) {
-                                launchButton.style.display = "none";
-                            }
-                        }
-                    }
-                });
-
-                frameMutationObserver.observe(botFrame, {
-                    'attributes': true
-                });
-            }
-        });
-    });
-</script> </div>
-<div class="cf" id="footer">
-<div class="footerLink cf">
-<div class="border cf">
-<ul class="first">
-<li><a title="Tenders" href="tenders.htm">Tenders</a> </li></ul>
-<ul>
-<li><a title="FAQ's" href="faqs.htm">FAQ's</a> </li></ul>
-<ul>
-<li><a title="Policies" href="policies.htm">Policies</a> </li></ul>
-<ul>
-<li><a title="Archives" href="archives.htm">Archives</a> </li></ul>
-<ul class="last">
-<li class="last"><a title="Downloads" href="downloads.htm">Downloads</a> </li></ul>
-</div>
-</div>
-<div class="footerBottom cf">
-<div class="footerBottomLt alignLeft">
-<ul class="bottomLinks">
-<li class="first"><a title="Terms &amp; Conditions" href="terms-and-conditions.htm">Terms &amp; Conditions</a>
-</li><li><a title="Privacy Policy" href="privacy-policy.htm">Privacy Policy</a> </li><li><a title="Copyright Policy" href="copyright-policy.htm">Copyright Policy</a> </li><li><a title="Hyperlinking Policy" href="hyperlink-policy.htm">Hyperlinking Policy</a>
-</li><li><a title="Accessibility Statement" href="accessibility-statement.htm">Accessibility Statement</a>
-</li><li class="last"><a title="Help" href="help.htm">Help</a> </li></ul>
-<p>Copyright © 2019 Join Indian Army, Government of India. All Rights Reserved.</p>
-<div class="cf">
-<div class="validateBlock alignLeft"><a title="Valid XHTML 1.0 Transitional : External website that opens in a new window" href="http://validator.w3.org/check?uri=referer" target="_blank"><img alt="Valid XHTML 1.0 Transitional : External website that opens in a new window" src="writereaddata/Portal/Images/html-validation-logo.png" width="56" height="21"/></a><a title="Valid CSS! : External website that opens in a new window" class="padL10" href="http://jigsaw.w3.org/css-validator/check/referer" target="_blank"><img alt="Valid CSS! : External website that opens in a new window" src="writereaddata/Portal/Images/css-validation-logo.png" width="58" height="21"/></a></div>
-<div class="alignLeft">
-<ul class="socialLinks">
-<li><a href="https://www.facebook.com/" target="_blank"><img src="/writereaddata/Portal/Images/fb-icon.png" title="Facebook : External website that opens in a new window" alt="Facebook : External website that opens in a new window" width="28" height="28"/></a>
-</li><li><a href="https://x.com/directoratertg" target="_blank"><img src="/writereaddata/Portal/Images/twt-icon.png" title="Twitter : External website that opens in a new window" alt="Twitter : External website that opens in a new window" width="28" height="28"/></a>
-</li><li><a href="https://youtube.com/@joinindianarmy_official?si=Z4vwF8Zp7EjlZFXh" target="_blank"><img src="/writereaddata/Portal/Images/video-icon.png" title="Youtube : External website that opens in a new window" alt="Youtube : External website that opens in a new window" width="28" height="28"/></a>
-</li><li><a href="https://www.instagram.com/joinindianarmy_official/# " target="_blank"><img src="/writereaddata/Portal/Images/instagram.png" title="Instagram : External website that opens in a new window" alt="Instagram : External website that opens in a new window" width="28" height="28"/></a>
-</li></ul>
-</div>
-</div>
-</div>
-<div class="multiLang">
-<script type="text/javascript" language="javascript">
- <!--
-    function Validate_Subscribe() {
-        if (!Page_ClientValidate())
-        { return false; }
-        var obj2 = document.getElementById('ctl00_ContentPlaceHolder1_UserSignup1_txtEmail')
-        var chkNewsLetter = document.getElementById('ctl00_ContentPlaceHolder1_UserSignup1_chkNewsLetter')
-        var chkSpecialOffer = document.getElementById('ctl00_ContentPlaceHolder1_UserSignup1_chkSpecialOffer')
-        var objRegExp = /^[a-z0-9]([a-z0-9_\-\.]*)@([a-z0-9_\-\.]*)(\.[a-z]{2,3}(\.[a-z]{2}){0,2})$/i;
-        if (obj2.value == '' || obj2.value == 'Enter Your E-mail') {
-            alert('Enter Email');
-            obj2.focus();
-            return false;
-        }
-        else {
-            if (!objRegExp.test(obj2.value)) {
-                alert('Enter Valid Email');
-                obj2.focus();
-                return false;
-            }
-        }
-        if (!(chkNewsLetter.checked) & !(chkSpecialOffer.checked)) {
-            alert('Subscribe For Atleast One');
-            chkNewsLetter.focus();
-            return false;
-        }
-    }
-    //-->
-</script><noscript class="displayNone">
-</noscript>
-
-<div class="newsletterSignUp">
-    <div class="subscribeBox cf" style="display:none">
-        <label class="displayNone" for="ContentPlaceHolder1_UserSignup1_txtEmail">
-            Email Id :
-        </label>
-        <input name="ctl00$ContentPlaceHolder1$UserSignup1$txtEmail" type="text" id="ContentPlaceHolder1_UserSignup1_txtEmail" class="box" />
-        
-                
-        <input type="submit" name="ctl00$ContentPlaceHolder1$UserSignup1$btnOK" value="Subscribe" onclick="return Validate_Subscribe();" id="ContentPlaceHolder1_UserSignup1_btnOK" title="Subscribe" class="button" />    
-            
-            
-
-    </div>
-   
-        
-        
-   
-    <div class="cf">
-        
-    </div>
-</div> 
-<div id="google_translate_element">
-</div>
 <script type="text/javascript">
-    function googleTranslateElementInit() {
-        new google.translate.TranslateElement({ pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, 'google_translate_element');
-    }
+//<![CDATA[
+DrawCaptcha()//]]>
 </script>
-<noscript class="displayNone">
-</noscript>
-<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-<noscript class="displayNone">
-</noscript>
-</div>
-<div class="footerBottomRt alignRight">
-<p class="marginBottomNone"><img src="writereaddata/Portal/Images/jia-stqc-certificate.jpg" alt="Certified by Directorate of STQC"/></p>
-<div class="govIndia"><a title="http://www.india.gov.in, The National Portal of India : External website that opens in a new window" href="http://www.india.gov.in/" target="_blank"><img alt="http://www.india.gov.in, The National Portal of India : External website that opens in a new window" src="writereaddata/Portal/Images/india-gov-logo.jpg" width="168" height="52"/></a></div>
-<div class="visitorCount"><span id="ContentPlaceHolder1_UserPageLastUpdateDate1_lblPageLastUpdateDate">Page last updated on: <strong>17/12/2026</strong></span> <span id="ContentPlaceHolder1_UserHitCounter1_lblHitCount">Visitors: <strong>52446720</strong></span></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-     <script src="https://maps.googleapis.com/maps/api/js?v=3.exp&sensor=false" type="text/javascript"></script>  
-    <script type="text/javascript" language="javascript">
-
-	
-        //<![CDATA[
-        var geocoder;
-        var map;
-        var lat;
-        var long;
-        function initialize() {
-            geocoder = new google.maps.Geocoder();
-            var latlng = new google.maps.LatLng(-34.397, 150.644);
-            var mapOptions = {
-                zoom: 8,
-                center: latlng
-            }
-            map = new google.maps.Map(document.getElementById('map'), mapOptions);
-        }
-        if (navigator.geolocation) {
-            navigator.geolocation.getCurrentPosition(success);
-        } else {
-            alert("There is Some Problem on your current browser to get Geo Location!");
-        }
-
-        function success(position) {
-            lat = position.coords.latitude;
-             long = position.coords.longitude;
-             callApi(lat, long);
-          //  https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=37.42159&longitude=-122.0837&localityLanguage=en
-        }
-        async function callApi(lat, long, callback) {
-
-            let response =await fetch("https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=" + lat + "&longitude=" + long +"&localityLanguage=en");
-            let data = await response.json();
-            if (data != null) {
-               // alert(data.countryCode)
-            }
-            return data;
-
-        }
-        $(".datepicker").keypress(function (event) {
-            if (event.keyCode != "46" && event.keyCode != "9") {
-                event.preventDefault();
-            }
-        });
-        $(document).keydown(function (e) {
-            return (e.which || e.keyCode) != 116;
-        });
-        $(".timePicker").keypress(function (event) {
-            if (event.keyCode != "46" && event.keyCode != "9") {
-                event.preventDefault();
-            }
-        });
-        $(document).keydown(function (e) {
-            return (e.which || e.keyCode) != 116;
-        });
-        //]]>
-    </script>
- <script>
-        var urlParams = new URLSearchParams(window.location.search);
-        var myParam = urlParams.get('allowmobile');
-        if (myParam != null && myParam == "true") {
-            $('head').append('<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />');
-        }
-    </script>
-    <noscript class="displayNone"></noscript>
-    
-    <script type="text/javascript" language="javascript">
-        (function (i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date(); a = s.createElement(o),
-  m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-
-        ga('create', 'UA-64310203-1', 'auto');
-        ga('send', 'pageview');
-
-    </script>
-    <noscript class="displayNone"></noscript>
-
-
-
-        <a accesskey="3" id="backToTop" title="Go to Navigation" href="#wrapper">Go to Navigation</a>
-    
-<script src="/WebResource.axd?d=P1MJ3FZZUFynE_ji1--qqmhptXRr4XUO42D90hJDkmabwJZK5TMvpDpEVZkqDjVgCt7MmQ8TCrkGI4rr_tnxlucmZl01&amp;t=639191031332169432" type="text/javascript"></script><noscript class="displayNone"> This website uses Javascript </noscript>
 </form>
-    <script src="Javascript/functions.js" type="text/javascript"></script>
-    <noscript class="displayNone">
-    </noscript>
-    <script src="Javascript/jquery.prettyPhoto.js" type="text/javascript"></script>
-    <noscript class="displayNone">
-    </noscript>
-    <script src="Javascript/jquery.cluetip.min.js" type="text/javascript"></script>
-    <noscript class="displayNone">
-    </noscript>
-    <script src="Javascript/general.js" type="text/javascript"></script>
-    <noscript class="displayNone">
-    </noscript>
-    
-    <script src="Javascript/jquery.datepick.js" type="text/javascript"></script>
-    <noscript class="displayNone">
-    </noscript>
-    <script language="JavaScript" type="text/javascript">
-        var urlParams = new URLSearchParams(window.location.search);
-        var myParam = urlParams.get('allowmobile');
-        $(document).ready(function () {
 
-            meacmscall();
-            $('input[type=text]').keyup(function () {
-                CheckKeyWord(this)
-            });
-            if (myParam != null && myParam == "true") {
-                $('head').append('<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" /> <link href="writereaddata/Portal/Design_CSS/5.css" rel="stylesheet" type="text/css" media="all" />');
-            }
-        });
-
-        function meacmscall() {
-            var meacms = window.location;
-
-            if (meacms == "https://admin.joinindianarmy.nic.in/index.htm" || meacms == "https://admin.joinindianarmy.nic.in/default.aspx" || meacms == "https://admin.joinindianarmy.nic.in") {
-                window.location = "https://joinindianarmy.nic.in";
-                return;
-            }
-
-        }
-        function CheckKeyWord(obj) {
-            var word = ["DECLARE", "CAST", "EXEC"];
-            var text = $('#' + obj.id).val();
-            var returnval = false;
-            $.each(word, function (index, val) {
-                if (text.toUpperCase().indexOf(val) >= 0) {
-                    returnval = true;
-                }
-            });
-            if (returnval) {
-                alert('Invalid Text');
-                $('#' + obj.id).val("");
-            }
-        }
-
-        function CheckKeyWord(obj) {
-            var word = ["DECLARE", "CAST", "EXEC"];
-            var text = $('#' + obj.id).val();
-            var returnval = false;
-            $.each(word, function (index, val) {
-                if (text.toUpperCase().indexOf(val) >= 0) {
-                    returnval = true;
-                }
-            });
-            if (returnval) {
-                alert('Invalid');
-                $('#' + obj.id).val("");
-            }
-        }
-    </script>
-    <noscript class="displayNone">
-    </noscript>
 </body>
 </html>
